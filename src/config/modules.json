@@ -1,0 +1,72 @@
+[
+  {
+    "id": "dashboard",
+    "title": "Dashboard",
+    "subtitle": "Roadmap & Target",
+    "icon": "home",
+    "path": "./src/modules/dashboard/index.js",
+    "enabled": true,
+    "core": true,
+    "order": 1
+  },
+  {
+    "id": "curriculum",
+    "title": "Kurikulum",
+    "subtitle": "Buku Teks & N5–N1",
+    "icon": "map",
+    "path": "./src/modules/curriculum/index.js",
+    "enabled": true,
+    "core": false,
+    "order": 2
+  },
+  {
+    "id": "kanji-dojo",
+    "title": "Kanji Dojo",
+    "subtitle": "SRS, Font & Goresan",
+    "icon": "book-open",
+    "path": "./src/modules/kanji-dojo/index.js",
+    "enabled": true,
+    "core": false,
+    "order": 3
+  },
+  {
+    "id": "kanji-writing",
+    "title": "Studio Tulis & Ketik",
+    "subtitle": "KanjiVG & Kalimat IME",
+    "icon": "pen",
+    "path": "./src/modules/kanji-writing/index.js",
+    "enabled": true,
+    "core": false,
+    "order": 4
+  },
+  {
+    "id": "kaiwa-dojo",
+    "title": "Lab Percakapan",
+    "subtitle": "Keigo ↔ Kasual & Slang",
+    "icon": "messageCircle",
+    "path": "./src/modules/kaiwa-dojo/index.js",
+    "enabled": true,
+    "core": false,
+    "order": 5
+  },
+  {
+    "id": "quiz-arena",
+    "title": "Arena & Games",
+    "subtitle": "Kuis, JLPT & Mini-Games",
+    "icon": "zap",
+    "path": "./src/modules/quiz-arena/index.js",
+    "enabled": true,
+    "core": false,
+    "order": 6
+  },
+  {
+    "id": "settings",
+    "title": "Pengaturan",
+    "subtitle": "Modul & Backup",
+    "icon": "settings",
+    "path": "./src/modules/settings/index.js",
+    "enabled": true,
+    "core": true,
+    "order": 7
+  }
+]

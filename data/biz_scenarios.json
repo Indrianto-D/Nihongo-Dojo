@@ -1,0 +1,709 @@
+[
+  {
+    "id": "biz-horenso-01",
+    "category": "horenso",
+    "difficulty": "N4-N3",
+    "register_target": "kenjougo",
+    "title_id": "Melaporkan Keterlambatan Progres ke Atasan",
+    "context_id": "Laporan mingguan Anda terlambat 2 jam karena masih menunggu verifikasi data dari tim produksi. Manajer (Tanaka-buchō) menghampiri meja Anda.",
+    "npc_role": "Tanaka-buchō (Manajer)",
+    "npc_line_ruby": "あ、ちょうどよかった。<ruby>週次<rt>しゅうじ</rt></ruby><ruby>報告<rt>ほうこく</rt></ruby>はもう<ruby>終<rt>お</rt></ruby>わった？",
+    "npc_line_id": "Oh, pas sekali. Laporan mingguannya sudah selesai?",
+    "choices": [
+      {
+        "id": "a",
+        "text_ruby": "すみません、まだです。データ<ruby>待<rt>ま</rt></ruby>ちです。",
+        "politeness": "too_casual",
+        "score": 40,
+        "feedback_id": "Terlalu singkat dan terkesan melempar tanggung jawab. Tidak menyebutkan estimasi waktu selesai (hal wajib dalam Hōrensō)."
+      },
+      {
+        "id": "b",
+        "text_ruby": "<ruby>申<rt>もう</rt></ruby>し<ruby>訳<rt>わけ</rt></ruby>ございません。<ruby>現在<rt>げんざい</rt></ruby>データを<ruby>確認中<rt>かくにんちゅう</rt></ruby>でして、15<ruby>時<rt>じ</rt></ruby>までに<ruby>提出<rt>ていしゅつ</rt></ruby>いたします。",
+        "politeness": "optimal",
+        "score": 100,
+        "feedback_id": "Sempurna! Menggunakan Kenjōgo (申し訳ございません / 提出いたします), menjelaskan status saat ini, dan memberi tenggat jelas (15:00)."
+      },
+      {
+        "id": "c",
+        "text_ruby": "<ruby>今<rt>いま</rt></ruby><ruby>作<rt>つく</rt></ruby>っていますので、もう<ruby>少<rt>すこ</rt></ruby>しお<ruby>待<rt>ま</rt></ruby>ちください。",
+        "politeness": "acceptable",
+        "score": 70,
+        "feedback_id": "Cukup sopan dengan Teineigo, tetapi kurang proaktif karena tidak meminta maaf atas keterlambatan dan tidak memberi estimasi jam pasti."
+      },
+      {
+        "id": "d",
+        "text_ruby": "<ruby>大変<rt>たいへん</rt></ruby><ruby>恐縮<rt>きょうしゅく</rt></ruby>の<ruby>極<rt>きわ</rt></ruby>みでございますが、お<ruby>提出<rt>ていしゅつ</rt></ruby>にならせていただきます。",
+        "politeness": "over_polite",
+        "score": 35,
+        "feedback_id": "Terlalu berbelit dan salah gramatikal Keigo (お〜になる adalah Sonkeigo untuk atasan, bukan untuk tindakan diri sendiri)."
+      }
+    ],
+    "key_vocab": ["申し訳ございません", "確認中", "提出いたします"]
+  },
+  {
+    "id": "biz-horenso-02",
+    "category": "horenso",
+    "difficulty": "N3",
+    "register_target": "teineigo",
+    "title_id": "Meminta Waktu Konsultasi (Sōdan) Sebelum Masalah Membesar",
+    "context_id": "Anda menemukan potensi perbedaan spesifikasi pada desain modul dan ingin berkonsultasi singkat selama 5 menit dengan Kepala Seksi (Satō-kachō).",
+    "npc_role": "Satō-kachō (Kepala Seksi)",
+    "npc_line_ruby": "ん？どうしたの？<ruby>今<rt>いま</rt></ruby>ちょっといいよ。",
+    "npc_line_id": "Hm? Ada apa? Sekarang saya ada waktu sebentar.",
+    "choices": [
+      {
+        "id": "a",
+        "text_ruby": "<ruby>仕様<rt>しよう</rt></ruby>がおかしいんですけど、どうすればいいですか。",
+        "politeness": "too_casual",
+        "score": 45,
+        "feedback_id": "Terlalu blak-blakan (おかしい) dan hanya melempar pertanyaan tanpa menyiapkan opsi solusi (Sōdan yang baik sebaiknya membawa ringkasan/opsi)."
+      },
+      {
+        "id": "b",
+        "text_ruby": "お<ruby>忙<rt>いそが</rt></ruby>しいところ<ruby>恐<rt>おそ</rt></ruby>れ<ruby>入<rt>い</rt></ruby>ります。<ruby>仕様<rt>しよう</rt></ruby>の<ruby>件<rt>けん</rt></ruby>で5<ruby>分<rt>ふん</rt></ruby>ほどご<ruby>相談<rt>そうだん</rt></ruby>よろしいでしょうか。<ruby>案<rt>あん</rt></ruby>を2つ<ruby>用意<rt>ようい</rt></ruby>いたしました。",
+        "politeness": "optimal",
+        "score": 100,
+        "feedback_id": "Luar biasa! Membuka dengan frasa tenggang rasa (お忙しいところ恐れ入ります), menyebutkan durasi (5 menit), dan sudah menyiapkan 2 opsi."
+      },
+      {
+        "id": "c",
+        "text_ruby": "<ruby>仕様<rt>しよう</rt></ruby>について<ruby>相談<rt>そうだん</rt></ruby>したいことがあります。<ruby>確認<rt>かくにん</rt></ruby>してもらえますか。",
+        "politeness": "acceptable",
+        "score": 72,
+        "feedback_id": "Isi sudah jelas, tetapi してもらえますか kurang sopan untuk atasan—lebih baik いただけますでしょうか."
+      }
+    ],
+    "key_vocab": ["お忙しいところ恐れ入ります", "ご相談", "案を用意いたしました"]
+  },
+  {
+    "id": "biz-horenso-03",
+    "category": "horenso",
+    "difficulty": "N3-N2",
+    "register_target": "kenjougo",
+    "title_id": "Melaporkan Penyelesaian Tugas & Langkah Selanjutnya",
+    "context_id": "Anda baru saja menyelesaikan pengecekan 50 dokumen kontrak dan melaporkannya ke manajer sebelum pulang.",
+    "npc_role": "Tanaka-buchō (Manajer)",
+    "npc_line_ruby": "<ruby>契約書<rt>けいやくしょ</rt></ruby>のチェック、お<ruby>疲<rt>つか</rt></ruby>れさま。<ruby>結果<rt>けっか</rt></ruby>はどうだった？",
+    "npc_line_id": "Terima kasih atas kerja keras mengecek kontrak. Bagaimana hasilnya?",
+    "choices": [
+      {
+        "id": "a",
+        "text_ruby": "<ruby>全部<rt>ぜんぶ</rt></ruby><ruby>終<rt>お</rt></ruby>わりました。2<ruby>件<rt>けん</rt></ruby>ミスがありました。",
+        "politeness": "too_casual",
+        "score": 50,
+        "feedback_id": "Sudah menyampaikan fakta, tetapi belum menyebutkan tindakan lanjutan yang sudah/akan Anda lakukan untuk 2 temuan tersebut."
+      },
+      {
+        "id": "b",
+        "text_ruby": "<ruby>全<rt>ぜん</rt></ruby>50<ruby>件<rt>けん</rt></ruby>の<ruby>確認<rt>かくにん</rt></ruby>が<ruby>完了<rt>かんりょう</rt></ruby>いたしました。2<ruby>件<rt>けん</rt></ruby>の<ruby>修正点<rt>しゅうせいてん</rt></ruby>は<ruby>赤字<rt>あかじ</rt></ruby>でまとめ、共有フォルダに<ruby>格納<rt>かくのう</rt></ruby>しております。",
+        "politeness": "optimal",
+        "score": 100,
+        "feedback_id": "Sangat profesional! Menggunakan prinsip kesimpulan dulu (結論ファースト), angka presisi, dan status tindak lanjut jelas."
+      },
+      {
+        "id": "c",
+        "text_ruby": "50<ruby>件<rt>けん</rt></ruby><ruby>確認<rt>かくにん</rt></ruby>しました。2<ruby>件<rt>けん</rt></ruby><ruby>修正<rt>しゅうせい</rt></ruby>が<ruby>必要<rt>ひつよう</rt></ruby>ですので、フォルダに<ruby>入<rt>い</rt></ruby>れました。",
+        "politeness": "acceptable",
+        "score": 80,
+        "feedback_id": "Jelas dan informatif. Menggunakan 完了いたしました dan 格納しております akan membuatnya lebih natural di lingkungan kantor Jepang."
+      }
+    ],
+    "key_vocab": ["完了いたしました", "修正点", "格納しております"]
+  },
+  {
+    "id": "biz-horenso-04",
+    "category": "horenso",
+    "difficulty": "N4-N3",
+    "register_target": "kenjougo",
+    "title_id": "Mengabarkan Keterlambatan Masuk Kerja (Renraku)",
+    "context_id": "Kereta pagi mengalami gangguan sinyal sehingga Anda diperkirakan terlambat 20 menit ke kantor. Anda menelepon atasan.",
+    "npc_role": "Satō-kachō (Kepala Seksi)",
+    "npc_line_ruby": "はい、<ruby>佐藤<rt>さとう</rt></ruby>です。どうかしましたか？",
+    "npc_line_id": "Ya, dengan Sato. Ada apa?",
+    "choices": [
+      {
+        "id": "a",
+        "text_ruby": "<ruby>電車<rt>でんしゃ</rt></ruby>が<ruby>遅<rt>おく</rt></ruby>れているので、20<ruby>分<rt>ぷん</rt></ruby>ぐらい<ruby>遅<rt>おく</rt></ruby>れます。",
+        "politeness": "too_casual",
+        "score": 45,
+        "feedback_id": "Tidak diawali salam pagi, tidak menyebutkan nama diri saat menelepon, dan tidak ada permintaan maaf atas gangguan jadwal."
+      },
+      {
+        "id": "b",
+        "text_ruby": "おはようございます。<ruby>〇〇<rt>まるまる</rt></ruby>です。<ruby>電車<rt>でんしゃ</rt></ruby><ruby>遅延<rt>ちえん</rt></ruby>のため、20<ruby>分<rt>ぷん</rt></ruby>ほど<ruby>遅刻<rt>ちこく</rt></ruby>いたします。9<ruby>時<rt>じ</rt></ruby>20<ruby>分<rt>ぷん</rt></ruby>には<ruby>到着<rt>とうちゃく</rt></ruby><ruby>予定<rt>よてい</rt></ruby>です。<ruby>申<rt>もう</rt></ruby>し<ruby>訳<rt>わけ</rt></ruby>ございません。",
+        "politeness": "optimal",
+        "score": 100,
+        "feedback_id": "Tepat sekali! Etiket telepon bisnis: salam + sebut nama + alasan ringkas + jam tiba pasti + permintaan maaf."
+      },
+      {
+        "id": "c",
+        "text_ruby": "おはようございます。<ruby>電車<rt>でんしゃ</rt></ruby>が<ruby>止<rt>と</rt></ruby>まってしまい、すみません。<ruby>着<rt>つ</rt></ruby>いたらまた<ruby>連絡<rt>れんらく</rt></ruby>します。",
+        "politeness": "acceptable",
+        "score": 70,
+        "feedback_id": "Sudah sopan, tetapi estimasi jam kedatangan sangat penting agar tim bisa menyesuaikan rapat pagi."
+      }
+    ],
+    "key_vocab": ["電車遅延", "到着予定", "遅刻いたします"]
+  },
+  {
+    "id": "biz-horenso-05",
+    "category": "horenso",
+    "difficulty": "N2",
+    "register_target": "kenjougo",
+    "title_id": "Menyampaikan Risiko Kualitas Lebih Awal (Bad News First)",
+    "context_id": "Hasil pengujian sampel menunjukkan tingkat error 3%, melampaui batas toleransi 1%. Anda segera melapor sebelum pengiriman massal.",
+    "npc_role": "Yamada-buchō (Manajer Kualitas)",
+    "npc_line_ruby": "<ruby>急<rt>いそ</rt></ruby>ぎの<ruby>報告<rt>ほうこく</rt></ruby>って、<ruby>何<rt>なに</rt></ruby>かトラブルかな？",
+    "npc_line_id": "Laporan mendadak ya, apakah ada masalah?",
+    "choices": [
+      {
+        "id": "a",
+        "text_ruby": "はい。<ruby>検査<rt>けんさ</rt></ruby>でエラー<ruby>率<rt>りつ</rt></ruby>が3%と<ruby>基準<rt>きじゅん</rt></ruby>を<ruby>超<rt>こ</rt></ruby>えました。<ruby>出荷<rt>しゅっか</rt></ruby>を<ruby>一時<rt>いちじ</rt></ruby><ruby>保留<rt>ほりゅう</rt></ruby>とし、<ruby>原因<rt>げんいん</rt></ruby><ruby>調査<rt>ちょうさ</rt></ruby>を<ruby>開始<rt>かいし</rt></ruby>しております。",
+        "politeness": "optimal",
+        "score": 100,
+        "feedback_id": "Brilian! Prinsip 'Bad News First' dijalankan sempurna: langsung data faktual (3% > standar), tindakan penahanan (保留), dan investigasi berjalan."
+      },
+      {
+        "id": "b",
+        "text_ruby": "ちょっと<ruby>気<rt>き</rt></ruby>になることがあって…まだ<ruby>確定<rt>かくてい</rt></ruby>じゃないんですが、エラーが多めかもしれません。",
+        "politeness": "too_casual",
+        "score": 40,
+        "feedback_id": "Terlalu kabur tanpa angka dan tanpa langkah pencegahan. Dalam manajemen kualitas Jepang, data objektif harus disampaikan di awal."
+      },
+      {
+        "id": "c",
+        "text_ruby": "エラーが3%<ruby>出<rt>で</rt></ruby>ました。<ruby>出荷<rt>しゅっか</rt></ruby>は<ruby>止<rt>と</rt></ruby>めたほうがいいでしょうか。",
+        "politeness": "acceptable",
+        "score": 74,
+        "feedback_id": "Data sudah jelas, tetapi jauh lebih baik jika Anda mengusulkan penahanan sementara dan memulai investigasi sambil meminta konfirmasi."
+      }
+    ],
+    "key_vocab": ["基準を超える", "一時保留", "原因調査"]
+  },
+  {
+    "id": "biz-meetings-01",
+    "category": "meetings",
+    "difficulty": "N4-N3",
+    "register_target": "sonkeigo",
+    "title_id": "Membuka Rapat Internal sebagai Moderator",
+    "context_id": "Jam menunjukkan pukul 10:00 tepat dan seluruh peserta rapat mingguan sudah hadir di ruang rapat.",
+    "npc_role": "Peserta Rapat Tim",
+    "npc_line_ruby": "（<ruby>全員<rt>ぜんいん</rt></ruby>が<ruby>着席<rt>ちゃくせき</rt></ruby>し、<ruby>静<rt>しず</rt></ruby>かに<ruby>待<rt>ま</rt></ruby>っている）",
+    "npc_line_id": "(Semua peserta sudah duduk dan menunggu rapat dimulai)",
+    "choices": [
+      {
+        "id": "a",
+        "text_ruby": "じゃあ、10<ruby>時<rt>じ</rt></ruby>なので<ruby>始<rt>はじ</rt></ruby>めますね。",
+        "politeness": "too_casual",
+        "score": 45,
+        "feedback_id": "Terlalu kasual untuk rapat yang dihadiri atasan. Gunakan frasa pembuka standar bisnis."
+      },
+      {
+        "id": "b",
+        "text_ruby": "<ruby>定刻<rt>ていこく</rt></ruby>となりましたので、<ruby>本日<rt>ほんじつ</rt></ruby>の<ruby>会議<rt>かいぎ</rt></ruby>を<ruby>開始<rt>かいし</rt></ruby>いたします。<ruby>議題<rt>ぎだい</rt></ruby>は3<ruby>点<rt>てん</rt></ruby>ございます。",
+        "politeness": "optimal",
+        "score": 100,
+        "feedback_id": "Mantap! Frasa 定刻となりましたので (karena sudah tepat waktu) + 開始いたします + ringkasan agenda adalah standar profesional di Jepang."
+      },
+      {
+        "id": "c",
+        "text_ruby": "それでは<ruby>時間<rt>じかん</rt></ruby>になりましたので、<ruby>会議<rt>かいぎ</rt></ruby>を<ruby>始<rt>はじ</rt></ruby>めましょう。",
+        "politeness": "acceptable",
+        "score": 78,
+        "feedback_id": "Cukup sopan untuk rapat tim internal santai, tetapi kurang formal jika ada manajer senior atau lintas divisi."
+      }
+    ],
+    "key_vocab": ["定刻", "開始いたします", "議題"]
+  },
+  {
+    "id": "biz-meetings-02",
+    "category": "meetings",
+    "difficulty": "N3",
+    "register_target": "teineigo",
+    "title_id": "Menyampaikan Pendapat Berbeda Secara Diplomatis",
+    "context_id": "Rekan senior mengusulkan jadwal peluncuran minggu depan, tetapi Anda tahu tim QA butuh waktu uji tambahan 3 hari.",
+    "npc_role": "Suzuki-senpai (Senior)",
+    "npc_line_ruby": "<ruby>来週<rt>らいしゅう</rt></ruby>の<ruby>月曜<rt>げつよう</rt></ruby>にリリースすれば<ruby>一番<rt>いちばん</rt></ruby><ruby>早<rt>はや</rt></ruby>いと思うんだけど、どうかな？",
+    "npc_line_id": "Kalau kita rilis Senin minggu depan itu paling cepat menurutku, bagaimana?",
+    "choices": [
+      {
+        "id": "a",
+        "text_ruby": "それは<ruby>無理<rt>むり</rt></ruby>です。テストが<ruby>全然<rt>ぜんぜん</rt></ruby><ruby>間<rt>ま</rt></ruby>に<ruby>合<rt>あ</rt></ruby>いません。",
+        "politeness": "too_casual",
+        "score": 35,
+        "feedback_id": "Menolak secara frontal (無理です) bisa menciptakan suasana defensif di rapat Jepang. Gunakan cushion words (クッション言葉)."
+      },
+      {
+        "id": "b",
+        "text_ruby": "<ruby>早<rt>はや</rt></ruby>めのリリースは<ruby>賛成<rt>さんせい</rt></ruby>なのですが、<ruby>品質<rt>ひんしつ</rt></ruby><ruby>確認<rt>かくにん</rt></ruby>に3<ruby>日<rt>か</rt></ruby><ruby>必要<rt>ひつよう</rt></ruby>なため、<ruby>木曜<rt>もくよう</rt></ruby>リリースではいかがでしょうか。",
+        "politeness": "optimal",
+        "score": 100,
+        "feedback_id": "Sangat elegan! Mengakui maksud baik lawan bicara terlebih dahulu, memberi alasan objektif (kualitas), lalu mengajukan alternatif konstruktif (〜ではいかがでしょうか)."
+      },
+      {
+        "id": "c",
+        "text_ruby": "すみません、<ruby>月曜<rt>げつよう</rt></ruby>は<ruby>少<rt>すこ</rt></ruby>し<ruby>厳<rt>きび</rt></ruby>しいと<ruby>思<rt>おも</rt></ruby>います。",
+        "politeness": "acceptable",
+        "score": 72,
+        "feedback_id": "Sudah cukup halus, namun lebih kuat jika dilengkapi usulan tanggal pengganti."
+      }
+    ],
+    "key_vocab": ["賛成なのですが", "品質確認", "いかがでしょうか"]
+  },
+  {
+    "id": "biz-meetings-03",
+    "category": "meetings",
+    "difficulty": "N3-N2",
+    "register_target": "sonkeigo",
+    "title_id": "Menjadwal Ulang Rapat (Reschedule) dengan Sopan",
+    "context_id": "Rapat koordinasi dengan divisi lain bentrok dengan kunjungan klien mendadak. Anda meminta perubahan waktu rapat.",
+    "npc_role": "Watanabe-san (Divisi Penjualan)",
+    "npc_line_ruby": "<ruby>明日<rt>あした</rt></ruby>の14<ruby>時<rt>じ</rt></ruby>の<ruby>打<rt>う</rt></ruby>ち<ruby>合<rt>あ</rt></ruby>わせ、そのままの<ruby>予定<rt>よてい</rt></ruby>で<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>ですか？",
+    "npc_line_id": "Rapat koordinasi besok jam 14:00, aman sesuai jadwal ya?",
+    "choices": [
+      {
+        "id": "a",
+        "text_ruby": "<ruby>急<rt>きゅう</rt></ruby>に<ruby>予定<rt>よてい</rt></ruby>が<ruby>入<rt>はい</rt></ruby>ったので、<ruby>別<rt>べつ</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>にしてください。",
+        "politeness": "too_casual",
+        "score": 40,
+        "feedback_id": "Terdengar memerintah (〜してください) dan tidak menawarkan kandidat jadwal alternatif."
+      },
+      {
+        "id": "b",
+        "text_ruby": "<ruby>大変<rt>たいへん</rt></ruby><ruby>恐縮<rt>きょうしゅく</rt></ruby>ですが、<ruby>急遽<rt>きゅうきょ</rt></ruby><ruby>顧客<rt>こきゃく</rt></ruby><ruby>対応<rt>たいおう</rt></ruby>が<ruby>入<rt>はい</rt></ruby>ってしまいました。16<ruby>時<rt>じ</rt></ruby>または<ruby>明後日<rt>あさって</rt></ruby>10<ruby>時<rt>じ</rt></ruby>へのご<ruby>変更<rt>へんこう</rt></ruby>は<ruby>可能<rt>かのう</rt></ruby>でしょうか。",
+        "politeness": "optimal",
+        "score": 100,
+        "feedback_id": "Tepat sekali! Mengawali dengan 大変恐縮ですが, menjelaskan alasan profesional, dan langsung menyediakan 2 slot pengganti agar mudah dipilih."
+      },
+      {
+        "id": "c",
+        "text_ruby": "すみません、<ruby>明日<rt>あした</rt></ruby>14<ruby>時<rt>じ</rt></ruby>は<ruby>難<rt>むずか</rt></ruby>しくなりました。いつが空いていますか？",
+        "politeness": "acceptable",
+        "score": 68,
+        "feedback_id": "Cukup sopan, tapi di budaya kerja Jepang pihak yang meminta reschedule sebaiknya mengajukan 2–3 opsi waktu lebih dulu."
+      }
+    ],
+    "key_vocab": ["大変恐縮ですが", "急遽", "ご変更は可能でしょうか"]
+  },
+  {
+    "id": "biz-meetings-04",
+    "category": "meetings",
+    "difficulty": "N3",
+    "register_target": "kenjougo",
+    "title_id": "Memastikan Pemahaman & Menutup Rapat dengan Action Items",
+    "context_id": "Rapat telah mencapai kesepakatan. Anda merangkum keputusan akhir sebelum menutup rapat.",
+    "npc_role": "Tanaka-buchō (Manajer)",
+    "npc_line_ruby": "よし、だいたい<ruby>方向性<rt>ほうこうせい</rt></ruby>は<ruby>決<rt>き</rt></ruby>まったね。",
+    "npc_line_id": "Oke, arahnya kurang lebih sudah diputuskan ya.",
+    "choices": [
+      {
+        "id": "a",
+        "text_ruby": "はい、では<ruby>今日<rt>きょう</rt></ruby>はこれで<ruby>終<rt>お</rt></ruby>わります。お<ruby>疲<rt>つか</rt></ruby>れさまでした。",
+        "politeness": "acceptable",
+        "score": 68,
+        "feedback_id": "Sopan, tetapi belum mengonfirmasi siapa mengerjakan apa dan kapan notulen dikirim."
+      },
+      {
+        "id": "b",
+        "text_ruby": "<ruby>最後<rt>さいご</rt></ruby>に<ruby>決定事項<rt>けっていじこう</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>いたします。<ruby>議事録<rt>ぎじろく</rt></ruby>は<ruby>本日中<rt>ほんじつちゅう</rt></ruby>に<ruby>共有<rt>きょうゆう</rt></ruby>いたします。お<ruby>時間<rt>じかん</rt></ruby>いただきありがとうございました。",
+        "politeness": "optimal",
+        "score": 100,
+        "feedback_id": "Sangat rapi! Merangkum keputusan (決定事項), menjanjikan notulen (議事録) hari ini juga, dan mengucapkan terima kasih atas waktu peserta."
+      },
+      {
+        "id": "c",
+        "text_ruby": "わかりました！じゃあ<ruby>各自<rt>かくじ</rt></ruby>よろしくお<ruby>願<rt>ねが</rt></ruby>いします！",
+        "politeness": "too_casual",
+        "score": 40,
+        "feedback_id": "Terlalu santai untuk rapat formal; tidak ada konfirmasi keputusan tertulis."
+      }
+    ],
+    "key_vocab": ["決定事項", "議事録", "本日中に共有いたします"]
+  },
+  {
+    "id": "biz-meetings-05",
+    "category": "meetings",
+    "difficulty": "N2",
+    "register_target": "sonkeigo",
+    "title_id": "Meminta Konfirmasi Saat Kurang Jelas Mendengar Penjelasan",
+    "context_id": "Dalam rapat online, suara Direktur (Shachō) sempat terputus saat menyebutkan angka target kuartal berikutnya.",
+    "npc_role": "Nakamura-shachō (Direktur)",
+    "npc_line_ruby": "……ということで、<ruby>来期<rt>らいき</rt></ruby>の<ruby>目標<rt>もくひょう</rt></ruby>は（<ruby>音声<rt>おんせい</rt></ruby>が<ruby>途切<rt>とぎ</rt></ruby>れた）パーセントを<ruby>目指<rt>めざ</rt></ruby>します。",
+    "npc_line_id": "...dengan demikian, target kuartal depan adalah [suara putus] persen.",
+    "choices": [
+      {
+        "id": "a",
+        "text_ruby": "すみません、<ruby>聞<rt>き</rt></ruby>こえませんでした。もう<ruby>一度<rt>いちど</rt></ruby><ruby>言<rt>い</rt></ruby>ってください。",
+        "politeness": "too_casual",
+        "score": 45,
+        "feedback_id": "言ってください terlalu langsung untuk seorang Direktur. Gunakan bentuk hormat おっしゃる / いただけますでしょうか."
+      },
+      {
+        "id": "b",
+        "text_ruby": "<ruby>恐<rt>おそ</rt></ruby>れ<ruby>入<rt>い</rt></ruby>ります。<ruby>音声<rt>おんせい</rt></ruby>が<ruby>少<rt>すこ</rt></ruby>し<ruby>途切<rt>とぎ</rt></ruby>れてしまいまして、<ruby>来期<rt>らいき</rt></ruby>の<ruby>目標<rt>もくひょう</rt></ruby><ruby>数値<rt>すうち</rt></ruby>をもう<ruby>一度<rt>いちど</rt></ruby>お<ruby>伺<rt>うかが</rt></ruby>いできますでしょうか。",
+        "politeness": "optimal",
+        "score": 100,
+        "feedback_id": "Sempurna! Menggabungkan 恐れ入ります + menjelaskan kendala teknis secara netral + Kenjōgo お伺いできますでしょうか."
+      },
+      {
+        "id": "c",
+        "text_ruby": "すみません、<ruby>通信<rt>つうしん</rt></ruby>が<ruby>悪<rt>わる</rt></ruby>かったようです。<ruby>数字<rt>すうじ</rt></ruby>をもう<ruby>一度<rt>いちど</rt></ruby><ruby>教<rt>おし</rt></ruby>えていただけますか。",
+        "politeness": "acceptable",
+        "score": 80,
+        "feedback_id": "Cukup sopan dan jelas. Untuk level Direktur, 恐れ入ります + お伺いできますでしょうか lebih ideal."
+      }
+    ],
+    "key_vocab": ["音声が途切れる", "目標数値", "お伺いできますでしょうか"]
+  },
+  {
+    "id": "biz-apologies-01",
+    "category": "apologies",
+    "difficulty": "N3",
+    "register_target": "kenjougo",
+    "title_id": "Meminta Maaf Karena Salah Melampirkan File Email",
+    "context_id": "Anda baru sadar file penawaran yang dikirim ke klien tadi adalah versi lama. Anda segera mengirim email/telepon ralat.",
+    "npc_role": "Klien (Kobayashi-sama)",
+    "npc_line_ruby": "さきほどの<ruby>見積書<rt>みつもりしょ</rt></ruby>ですが、<ruby>日付<rt>ひづけ</rt></ruby>が<ruby>先月<rt>せんげつ</rt></ruby>のものになっていますよ？",
+    "npc_line_id": "Penawaran harga yang tadi, tanggalnya kok masih bulan lalu ya?",
+    "choices": [
+      {
+        "id": "a",
+        "text_ruby": "あ、すみません！<ruby>間違<rt>まちが</rt></ruby>えました。<ruby>今<rt>いま</rt></ruby>すぐ<ruby>正<rt>ただ</rt></ruby>しいのを<ruby>送<rt>おく</rt></ruby>ります。",
+        "politeness": "too_casual",
+        "score": 35,
+        "feedback_id": "Terlalu santai terhadap klien eksternal (あ、すみません / 正しいの). Tidak cocok untuk komunikasi B2B."
+      },
+      {
+        "id": "b",
+        "text_ruby": "<ruby>大変<rt>たいへん</rt></ruby><ruby>申<rt>もう</rt></ruby>し<ruby>訳<rt>わけ</rt></ruby>ございません。わたくしの<ruby>確認<rt>かくにん</rt></ruby><ruby>不足<rt>ぶそく</rt></ruby>で<ruby>旧版<rt>きゅうはん</rt></ruby>を<ruby>添付<rt>てんぷ</rt></ruby>してしまいました。<ruby>直<rt>ただ</rt></ruby>ちに<ruby>最新版<rt>さいしんばん</rt></ruby>をお<ruby>送<rt>おく</rt></ruby>りいたします。",
+        "politeness": "optimal",
+        "score": 100,
+        "feedback_id": "Tepat sekali! Meminta maaf tulus (大変申し訳ございません), mengakui kesalahan tanpa berdalih (確認不足), dan langsung bertindak (直ちに最新版をお送りいたします)."
+      },
+      {
+        "id": "c",
+        "text_ruby": "<ruby>申<rt>もう</rt></ruby>し<ruby>訳<rt>わけ</rt></ruby>ありません。<ruby>最新版<rt>さいしんばん</rt></ruby>を<ruby>再送<rt>さいそう</rt></ruby>します。ご<ruby>確認<rt>かくにん</rt></ruby>ください。",
+        "politeness": "acceptable",
+        "score": 72,
+        "feedback_id": "Cukup sopan, tapi terhadap klien lebih baik gunakan ございません serta お送りいたします."
+      }
+    ],
+    "key_vocab": ["大変申し訳ございません", "確認不足", "直ちに最新版をお送りいたします"]
+  },
+  {
+    "id": "biz-apologies-02",
+    "category": "apologies",
+    "difficulty": "N3-N2",
+    "register_target": "kenjougo",
+    "title_id": "Menangani Keluhan Keterlambatan Pengiriman Barang",
+    "context_id": "Klien menelepon karena pesanan mereka belum tiba sesuai jadwal akibat kendala logistik.",
+    "npc_role": "Klien (Takahashi-sama)",
+    "npc_line_ruby": "<ruby>本日<rt>ほんじつ</rt></ruby><ruby>午前<rt>ごぜん</rt></ruby><ruby>到着<rt>とうちゃく</rt></ruby>の<ruby>約束<rt>やくそく</rt></ruby>でしたが、まだ<ruby>届<rt>とど</rt></ruby>いていませんよ！",
+    "npc_line_id": "Janjinya tiba pagi ini, tapi barangnya masih belum sampai lho!",
+    "choices": [
+      {
+        "id": "a",
+        "text_ruby": "<ruby>配送<rt>はいそう</rt></ruby><ruby>業者<rt>ぎょうしゃ</rt></ruby>が<ruby>遅<rt>おく</rt></ruby>れているだけなので、うちは<ruby>既<rt>すで</rt></ruby>に<ruby>出荷<rt>しゅっか</rt></ruby>しました。",
+        "politeness": "too_casual",
+        "score": 20,
+        "feedback_id": "Fatal! Menyalahkan pihak ketiga dan bersikap defensif memperburuk komplain klien di Jepang."
+      },
+      {
+        "id": "b",
+        "text_ruby": "ご<ruby>迷惑<rt>めいわく</rt></ruby>をおかけし、<ruby>大変<rt>たいへん</rt></ruby><ruby>申<rt>もう</rt></ruby>し<ruby>訳<rt>わけ</rt></ruby>ございません。<ruby>至急<rt>しきゅう</rt></ruby><ruby>配送<rt>はいそう</rt></ruby><ruby>状況<rt>じょうきょう</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>し、15<ruby>分<rt>ふん</rt></ruby><ruby>以内<rt>いない</rt></ruby>に<ruby>折<rt>お</rt></ruby>り<ruby>返<rt>かえ</rt></ruby>しご<ruby>連絡<rt>れんらく</rt></ruby>いたします。",
+        "politeness": "optimal",
+        "score": 100,
+        "feedback_id": "Penanganan krisis bintang 5! Meminta maaf atas ketidaknyamanan dulu, lalu menjanjikan pengecekan segera + waktu callback pasti (15 menit)."
+      },
+      {
+        "id": "c",
+        "text_ruby": "<ruby>申<rt>もう</rt></ruby>し<ruby>訳<rt>わけ</rt></ruby>ございません。<ruby>調<rt>しら</rt></ruby>べてから<ruby>後<rt>あと</rt></ruby>でご<ruby>連絡<rt>れんらく</rt></ruby>します。",
+        "politeness": "acceptable",
+        "score": 68,
+        "feedback_id": "Sudah meminta maaf, tetapi kata 後で (nanti) membuat klien makin cemas. Selalu sebutkan tenggat waktu callback."
+      }
+    ],
+    "key_vocab": ["ご迷惑をおかけし", "至急確認", "折り返しご連絡いたします"]
+  },
+  {
+    "id": "biz-apologies-03",
+    "category": "apologies",
+    "difficulty": "N3",
+    "register_target": "kenjougo",
+    "title_id": "Meminta Maaf atas Kesalahan Data di Presentasi Internal",
+    "context_id": "Atasan menyadari ada angka grafik di slide 4 yang tertukar dengan data bulan lalu saat rapat berlangsung.",
+    "npc_role": "Tanaka-buchō (Manajer)",
+    "npc_line_ruby": "あれ、4ページの<ruby>売上<rt>うりあげ</rt></ruby><ruby>数字<rt>すうじ</rt></ruby>、<ruby>先月<rt>せんげつ</rt></ruby>のと<ruby>同<rt>おな</rt></ruby>じになってない？",
+    "npc_line_id": "Lho, angka penjualan di halaman 4 kok sama dengan bulan lalu?",
+    "choices": [
+      {
+        "id": "a",
+        "text_ruby": "ご<ruby>指摘<rt>してき</rt></ruby>ありがとうございます。<ruby>申<rt>もう</rt></ruby>し<ruby>訳<rt>わけ</rt></ruby>ございません。<ruby>正<rt>ただ</rt></ruby>しい<ruby>数値<rt>すうち</rt></ruby>は120%です。<ruby>会議後<rt>かいぎご</rt></ruby>すぐに<ruby>修正版<rt>しゅうせいばん</rt></ruby>を<ruby>共有<rt>きょうゆう</rt></ruby>いたします。",
+        "politeness": "optimal",
+        "score": 100,
+        "feedback_id": "Sangat tenang dan profesional! Mengucapkan terima kasih atas koreksi (ご指摘ありがとうございます), meminta maaf, memberi angka benar, dan menjamin revisi."
+      },
+      {
+        "id": "b",
+        "text_ruby": "あ、<ruby>本当<rt>ほんとう</rt></ruby>ですね。<ruby>昨日<rt>きのう</rt></ruby><ruby>遅<rt>おそ</rt></ruby>くまで<ruby>作<rt>つく</rt></ruby>っていたので<ruby>間違<rt>まちが</rt></ruby>えました。",
+        "politeness": "too_casual",
+        "score": 40,
+        "feedback_id": "Jangan membuat alasan pribadi (lembur/lelah) saat dikoreksi di rapat. Fokus pada perbaikan data."
+      },
+      {
+        "id": "c",
+        "text_ruby": "すみません、<ruby>後<rt>あと</rt></ruby>で<ruby>直<rt>なお</rt></ruby>しておきます。",
+        "politeness": "acceptable",
+        "score": 60,
+        "feedback_id": "Terlalu singkat dan tidak langsung meluruskan angka yang benar untuk peserta rapat."
+      }
+    ],
+    "key_vocab": ["ご指摘ありがとうございます", "正しい数値", "修正版を共有いたします"]
+  },
+  {
+    "id": "biz-apologies-04",
+    "category": "apologies",
+    "difficulty": "N2",
+    "register_target": "kenjougo",
+    "title_id": "Meminta Maaf Karena Terlambat Membalas Email Klien",
+    "context_id": "Anda baru sempat membalas email pertanyaan klien setelah 2 hari karena sedang dinas luar kota.",
+    "npc_role": "Klien (Itō-sama)",
+    "npc_line_ruby": "（2<ruby>日前<rt>ふつかまえ</rt></ruby>に<ruby>見積<rt>みつも</rt></ruby>りの<ruby>質問<rt>しつもん</rt></ruby>メールを<ruby>受信<rt>じゅしん</rt></ruby>していた）",
+    "npc_line_id": "(Anda menerima email pertanyaan penawaran dari klien 2 hari lalu)",
+    "choices": [
+      {
+        "id": "a",
+        "text_ruby": "<ruby>返信<rt>へんしん</rt></ruby>が<ruby>遅<rt>おく</rt></ruby>くなり、<ruby>大変<rt>たいへん</rt></ruby><ruby>申<rt>もう</rt></ruby>し<ruby>訳<rt>わけ</rt></ruby>ございません。ご<ruby>質問<rt>しつもん</rt></ruby>の<ruby>件<rt>けん</rt></ruby>につきまして、<ruby>以下<rt>いか</rt></ruby>のとおりご<ruby>回答<rt>かいとう</rt></ruby>いたします。",
+        "politeness": "optimal",
+        "score": 100,
+        "feedback_id": "Sempurna! Frasa 返信が遅くなり大変申し訳ございません adalah kalimat pembuka email bisnis yang wajib dikuasai."
+      },
+      {
+        "id": "b",
+        "text_ruby": "<ruby>出張<rt>しゅっちょう</rt></ruby>で<ruby>忙<rt>いそが</rt></ruby>しかったので<ruby>今<rt>いま</rt></ruby><ruby>返信<rt>へんしん</rt></ruby>します。ご<ruby>質問<rt>しつもん</rt></ruby>の<ruby>答<rt>こた</rt></ruby>えはこちらです。",
+        "politeness": "too_casual",
+        "score": 30,
+        "feedback_id": "Mengatakan 'sibuk' ke klien terkesan tidak memprioritaskan mereka. Langsung minta maaf atas keterlambatan dan berikan jawaban."
+      },
+      {
+        "id": "c",
+        "text_ruby": "お<ruby>待<rt>ま</rt></ruby>たせしました。<ruby>回答<rt>かいとう</rt></ruby>を<ruby>送<rt>おく</rt></ruby>ります。",
+        "politeness": "acceptable",
+        "score": 65,
+        "feedback_id": "Terlalu ringkas untuk email klien yang menunggu 2 hari."
+      }
+    ],
+    "key_vocab": ["返信が遅くなり", "以下のとおり", "ご回答いたします"]
+  },
+  {
+    "id": "biz-client-01",
+    "category": "client-keigo",
+    "difficulty": "N4-N3",
+    "register_target": "sonkeigo",
+    "title_id": "Menyambut Tamu Klien di Ruang Resepsionis",
+    "context_id": "Tamu dari perusahaan mitra (Yamamoto-sama) tiba untuk rapat pukul 14:00. Anda mempersilakan beliau menuju ruang rapat.",
+    "npc_role": "Yamamoto-sama (Klien)",
+    "npc_line_ruby": "こんにちは、14<ruby>時<rt>じ</rt></ruby>にお<ruby>約束<rt>やくそく</rt></ruby>しております<ruby>山本<rt>やまもと</rt></ruby>と<ruby>申<rt>もう</rt></ruby>します。",
+    "npc_line_id": "Halo, saya Yamamoto yang memiliki janji pukul 14:00.",
+    "choices": [
+      {
+        "id": "a",
+        "text_ruby": "お待ちしていました！こちらへ<ruby>来<rt>き</rt></ruby>てください。",
+        "politeness": "too_casual",
+        "score": 45,
+        "feedback_id": "来てください kurang hormat untuk tamu bisnis. Gunakan ご案内いたします (Kenjōgo) atau こちらへどうぞ."
+      },
+      {
+        "id": "b",
+        "text_ruby": "<ruby>山本<rt>やまもと</rt></ruby><ruby>様<rt>さま</rt></ruby>、いつもお<ruby>世話<rt>せわ</rt></ruby>になっております。<ruby>会議室<rt>かいぎしつ</rt></ruby>へご<ruby>案内<rt>あんない</rt></ruby>いたしますので、こちらへどうぞ。",
+        "politeness": "optimal",
+        "score": 100,
+        "feedback_id": "Sempurna! Menggunakan panggilan 様, salam bisnis いつもお世話になっております, dan ご案内いたします."
+      },
+      {
+        "id": "c",
+        "text_ruby": "<ruby>山本<rt>やまもと</rt></ruby>さん、いらっしゃいませ。<ruby>会議室<rt>かいぎしつ</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きましょう。",
+        "politeness": "too_casual",
+        "score": 35,
+        "feedback_id": "いらっしゃいませ dipakai di toko/restoran, bukan kantor B2B; さん juga kurang formal dibanding 様."
+      }
+    ],
+    "key_vocab": ["いつもお世話になっております", "ご案内いたします", "こちらへどうぞ"]
+  },
+  {
+    "id": "biz-client-02",
+    "category": "client-keigo",
+    "difficulty": "N3-N2",
+    "register_target": "kenjougo",
+    "title_id": "Menolak Permintaan Diskon Ekstrem Secara Halus",
+    "context_id": "Klien meminta diskon 40%, padahal batas maksimal kebijakan perusahaan hanya 10%.",
+    "npc_role": "Klien (Morita-sama)",
+    "npc_line_ruby": "なんとか40%<ruby>割引<rt>わりびき</rt></ruby>にしてもらえないでしょうか。",
+    "npc_line_id": "Apakah tidak bisa diusahakan diskon 40%?",
+    "choices": [
+      {
+        "id": "a",
+        "text_ruby": "40%は<ruby>絶対<rt>ぜったい</rt></ruby>にできません。<ruby>赤字<rt>あかじ</rt></ruby>になります。",
+        "politeness": "too_casual",
+        "score": 30,
+        "feedback_id": "Terlalu keras dan kaku. Penolakan dalam bisnis Jepang harus menggunakan pola halus seperti 〜かねます + alternatif."
+      },
+      {
+        "id": "b",
+        "text_ruby": "<ruby>大変<rt>たいへん</rt></ruby><ruby>恐縮<rt>きょうしゅく</rt></ruby>ですが、40%の<ruby>割引<rt>わりびき</rt></ruby>は<ruby>対応<rt>たいおう</rt></ruby>いたしかねます。<ruby>年間<rt>ねんかん</rt></ruby><ruby>契約<rt>けいやく</rt></ruby>でしたら10%<ruby>割引<rt>わりびき</rt></ruby>をご<ruby>提案<rt>ていあん</rt></ruby><ruby>可能<rt>かのう</rt></ruby>です。",
+        "politeness": "optimal",
+        "score": 100,
+        "feedback_id": "Negosiasi berkelas! Menggunakan 大変恐縮ですが + 対応いたしかねます (penolakan halus N2) dan langsung memberi win-win alternative (10% untuk kontrak tahunan)."
+      },
+      {
+        "id": "c",
+        "text_ruby": "すみません、それは<ruby>難<rt>むずか</rt></ruby>しいです。10%までなら<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>です。",
+        "politeness": "acceptable",
+        "score": 72,
+        "feedback_id": "Makna tersampaikan cukup sopan, tetapi pemakaian いたしかねます dan ご提案可能です membuat posisi perusahaan jauh lebih profesional."
+      }
+    ],
+    "key_vocab": ["対応いたしかねます", "年間契約", "ご提案可能です"]
+  },
+  {
+    "id": "biz-client-03",
+    "category": "client-keigo",
+    "difficulty": "N3",
+    "register_target": "kenjougo",
+    "title_id": "Menjawab Telepon Klien Saat Manajer Sedang Keluar (Uchi-Soto)",
+    "context_id": "Klien menelepon mencari Manajer Tanaka (atasan Anda), namun beliau sedang keluar kantor. Ingat aturan Uchi-Soto (jangan pakai さん/部長 untuk orang kantor sendiri ke klien!).",
+    "npc_role": "Klien (Aoki-sama)",
+    "npc_line_ruby": "もしもし、<ruby>田中<rt>たなか</rt></ruby><ruby>部長<rt>ぶちょう</rt></ruby>はいらっしゃいますか？",
+    "npc_line_id": "Halo, apakah Pak Manajer Tanaka ada di tempat?",
+    "choices": [
+      {
+        "id": "a",
+        "text_ruby": "<ruby>田中<rt>たなか</rt></ruby><ruby>部長<rt>ぶちょう</rt></ruby>は<ruby>今<rt>いま</rt></ruby>お<ruby>出<rt>で</rt></ruby>かけになっています。",
+        "politeness": "over_polite",
+        "score": 30,
+        "feedback_id": "Kesalahan klasik Uchi-Soto! Jangan gunakan gelar 部長 atau Sonkeigo (お出かけになる) untuk atasan sendiri saat berbicara dengan klien eksternal."
+      },
+      {
+        "id": "b",
+        "text_ruby": "<ruby>申<rt>もう</rt></ruby>し<ruby>訳<rt>わけ</rt></ruby>ございません。<ruby>田中<rt>たなか</rt></ruby>は<ruby>只今<rt>ただいま</rt></ruby><ruby>外出<rt>がいしゅつ</rt></ruby>しております。16<ruby>時<rt>じ</rt></ruby>ごろ<ruby>戻<rt>もど</rt></ruby>る<ruby>予定<rt>よてい</rt></ruby>ですが、いかがいたしましょうか。",
+        "politeness": "optimal",
+        "score": 100,
+        "feedback_id": "Sempurna! Menguasai konsep Uchi-Soto: menyebut atasan tanpa gelar (田中), memakai Kenjōgo (外出しております), dan menawarkan pesan/callback."
+      },
+      {
+        "id": "c",
+        "text_ruby": "<ruby>田中<rt>たなか</rt></ruby>は<ruby>今<rt>いま</rt></ruby>いません。あとでかけ<ruby>直<rt>なお</rt></ruby>してください。",
+        "politeness": "too_casual",
+        "score": 35,
+        "feedback_id": "Menyuruh klien menelepon ulang (かけ直してください) tidak sopan. Seharusnya kita menawarkan untuk menelepon balik."
+      }
+    ],
+    "key_vocab": ["只今外出しております", "戻る予定です", "いかがいたしましょうか"]
+  },
+  {
+    "id": "biz-client-04",
+    "category": "client-keigo",
+    "difficulty": "N3-N2",
+    "register_target": "sonkeigo",
+    "title_id": "Menanyakan Apakah Klien Sudah Melihat Dokumen Proposal",
+    "context_id": "Anda menghubungi klien untuk menindaklanjuti proposal yang dikirim kemarin.",
+    "npc_role": "Klien (Fujita-sama)",
+    "npc_line_ruby": "お<ruby>電話<rt>でんわ</rt></ruby>ありがとうございます。<ruby>先日<rt>せんじつ</rt></ruby>の<ruby>件<rt>けん</rt></ruby>ですね。",
+    "npc_line_id": "Terima kasih sudah menelepon. Mengenai hal kemarin ya.",
+    "choices": [
+      {
+        "id": "a",
+        "text_ruby": "はい、<ruby>昨日<rt>きのう</rt></ruby>お<ruby>送<rt>おく</rt></ruby>りした<ruby>提案書<rt>ていあんしょ</rt></ruby>はもう<ruby>拝見<rt>はいけん</rt></ruby>されましたか？",
+        "politeness": "over_polite",
+        "score": 35,
+        "feedback_id": "Hati-hati! 拝見 adalah Kenjōgo (untuk diri sendiri), TIDAK boleh dipakai untuk tindakan klien. Bentuk Sonkeigo dari 見る adalah ご覧になる."
+      },
+      {
+        "id": "b",
+        "text_ruby": "はい。<ruby>昨日<rt>きのう</rt></ruby>お<ruby>送<rt>おく</rt></ruby>りいたしました<ruby>提案書<rt>ていあんしょ</rt></ruby>は、すでにご<ruby>覧<rt>らん</rt></ruby>いただけましたでしょうか。",
+        "politeness": "optimal",
+        "score": 100,
+        "feedback_id": "Tepat 100%! Memadukan お送りいたしました (Kenjōgo untuk aksi kita) dan ご覧いただけましたでしょうか (Sonkeigo untuk aksi klien)."
+      },
+      {
+        "id": "c",
+        "text_ruby": "<ruby>昨日<rt>きのう</rt></ruby><ruby>送<rt>おく</rt></ruby>った<ruby>資料<rt>しりょう</rt></ruby>はもう<ruby>見<rt>み</rt></ruby>ましたか？",
+        "politeness": "too_casual",
+        "score": 40,
+        "feedback_id": "Terlalu biasa untuk klien bisnis; terkesan menagih."
+      }
+    ],
+    "key_vocab": ["お送りいたしました", "提案書", "ご覧いただけましたでしょうか"]
+  },
+  {
+    "id": "biz-client-05",
+    "category": "client-keigo",
+    "difficulty": "N4-N3",
+    "register_target": "kenjougo",
+    "title_id": "Mengonfirmasi Kunjungan ke Kantor Klien (Ukagau)",
+    "context_id": "Klien mengundang Anda datang ke kantor mereka besok jam 15:00 untuk demo produk.",
+    "npc_role": "Klien (Endō-sama)",
+    "npc_line_ruby": "では、<ruby>明日<rt>あした</rt></ruby>15<ruby>時<rt>じ</rt></ruby>に<ruby>弊社<rt>へいしゃ</rt></ruby>までお<ruby>越<rt>こ</rt></ruby>しいただけますか？",
+    "npc_line_id": "Kalau begitu, bisakah Anda datang ke perusahaan kami besok pukul 15:00?",
+    "choices": [
+      {
+        "id": "a",
+        "text_ruby": "はい、<ruby>承知<rt>しょうち</rt></ruby>いたしました。<ruby>明日<rt>あした</rt></ruby>15<ruby>時<rt>じ</rt></ruby>に<ruby>御社<rt>おんしゃ</rt></ruby>へ<ruby>伺<rt>うかが</rt></ruby>います。",
+        "politeness": "optimal",
+        "score": 100,
+        "feedback_id": "Mantap! 承知いたしました (sangat sopan) + 御社 (lisan untuk perusahaan klien) + 伺います (Kenjōgo dari 行く/訪問する)."
+      },
+      {
+        "id": "b",
+        "text_ruby": "<ruby>了解<rt>りょうかい</rt></ruby>です！<ruby>明日<rt>あした</rt></ruby>15<ruby>時<rt>じ</rt></ruby>に<ruby>行<rt>い</rt></ruby>きます。",
+        "politeness": "too_casual",
+        "score": 30,
+        "feedback_id": "了解 hanya untuk rekan sejawat atau bawahan—jangan pernah dipakai untuk atasan atau klien!"
+      },
+      {
+        "id": "c",
+        "text_ruby": "わかりました。<ruby>明日<rt>あした</rt></ruby>15<ruby>時<rt>じ</rt></ruby>に<ruby>訪問<rt>ほうもん</rt></ruby>します。",
+        "politeness": "acceptable",
+        "score": 70,
+        "feedback_id": "Cukup sopan, tapi 承知いたしました dan 伺います jauh lebih alami dalam bisnis Jepang."
+      }
+    ],
+    "key_vocab": ["承知いたしました", "御社", "伺います"]
+  },
+  {
+    "id": "biz-client-06",
+    "category": "client-keigo",
+    "difficulty": "N2",
+    "register_target": "kenjougo",
+    "title_id": "Mengucapkan Terima Kasih Setelah Kerja Sama Proyek Selesai",
+    "context_id": "Proyek implementasi 3 bulan bersama klien baru saja rampung dengan hasil memuaskan. Anda menyampaikan penutup formal.",
+    "npc_role": "Klien (Sakurai-buchō)",
+    "npc_line_ruby": "<ruby>今回<rt>こんかい</rt></ruby>のプロジェクト、<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>助<rt>たす</rt></ruby>かりました。ありがとう！",
+    "npc_line_id": "Proyek kali ini benar-benar sangat membantu kami. Terima kasih!",
+    "choices": [
+      {
+        "id": "a",
+        "text_ruby": "こちらこそ、<ruby>大変<rt>たいへん</rt></ruby>お<ruby>世話<rt>せわ</rt></ruby>になりました。<ruby>今後<rt>こんご</rt></ruby>ともどうぞよろしくお<ruby>願<rt>ねが</rt></ruby>いいたします。",
+        "politeness": "optimal",
+        "score": 100,
+        "feedback_id": "Klasik dan penuh wibawa! こちらこそ membalas pujian dengan rendah hati, lalu menutup dengan harapan kerja sama berkelanjutan (今後ともよろしくお願いいたします)."
+      },
+      {
+        "id": "b",
+        "text_ruby": "どういたしまして！また<ruby>何<rt>なに</rt></ruby>かあったら<ruby>言<rt>い</rt></ruby>ってください。",
+        "politeness": "too_casual",
+        "score": 45,
+        "feedback_id": "どういたしまして terasa agak merendahkan posisi lawan bicara jika dipakai ke klien/atasan. Gunakan こちらこそ atau とんでもございません."
+      },
+      {
+        "id": "c",
+        "text_ruby": "ありがとうございます。また<ruby>次<rt>つぎ</rt></ruby>もよろしくお<ruby>願<rt>ねが</rt></ruby>いします。",
+        "politeness": "acceptable",
+        "score": 75,
+        "feedback_id": "Ramah dan sopan, namun frasa こちらこそ + 今後ともよろしくお願いいたします lebih berkesan secara profesional."
+      }
+    ],
+    "key_vocab": ["こちらこそ", "大変お世話になりました", "今後ともよろしくお願いいたします"]
+  }
+]

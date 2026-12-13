@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect width="128" height="128" rx="28" fill="#0F766E"/>
+  <rect x="10" y="10" width="108" height="108" rx="22" fill="none" stroke="rgba(255,255,255,0.18)" stroke-width="2"/>
+  <path d="M24 38h80v10H24zM32 54h64v8H32zM40 62v38h10V62zM78 62v38h10V62z" fill="#F8FAFC"/>
+  <circle cx="96" cy="94" r="15" fill="#D9483B"/>
+  <text x="96" y="99" text-anchor="middle" font-family="serif" font-size="14" font-weight="700" fill="#FFFFFF">道</text>
+</svg>

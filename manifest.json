@@ -1,0 +1,30 @@
+{
+  "name": "Nihongo Dojo",
+  "short_name": "NihongoDojo",
+  "description": "Aplikasi belajar bahasa Jepang responsif (Desktop & Mobile) untuk Kanji SD–SMA, JLPT N5–N1, Kurikulum Praktis, Studio Tulis/Ketik, dan Keigo Bisnis.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#F8FAFC",
+  "theme_color": "#0F766E",
+  "icons": [
+    {
+      "src": "./assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

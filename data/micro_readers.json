@@ -1,0 +1,206 @@
+[
+  {
+    "id": "mr-n5-01",
+    "level": "N5",
+    "category": "Kehidupan Sehari-hari",
+    "title_id": "Pagi Hari Menuju Stasiun",
+    "title_jp": "<ruby>朝<rt>あさ</rt></ruby>の<ruby>駅<rt>えき</rt></ruby>まで",
+    "segments": [
+      { "text": "私は" },
+      { "text": "<ruby>毎日<rt>まいにち</rt></ruby>", "word": "毎日", "reading": "まいにち", "meaning_id": "setiap hari", "note": "Kata keterangan waktu tanpa partikel に.", "kanji_chars": ["毎", "日"] },
+      { "text": "七時に" },
+      { "text": "<ruby>家<rt>いえ</rt></ruby>", "word": "家", "reading": "いえ", "meaning_id": "rumah", "note": "Dipakai bersama を untuk menyatakan keluar dari rumah.", "kanji_chars": ["家"] },
+      { "text": "を出ます。" },
+      { "text": "<ruby>駅<rt>えき</rt></ruby>", "word": "駅", "reading": "えき", "meaning_id": "stasiun", "note": "Titik keberangkatan kereta.", "kanji_chars": ["駅"] },
+      { "text": "まで歩いて十分かかります。電車の中でいつも" },
+      { "text": "<ruby>漢字<rt>かんじ</rt></ruby>", "word": "漢字", "reading": "かんじ", "meaning_id": "huruf Kanji", "note": "Aksara logografik Jepang.", "kanji_chars": ["漢", "字"] },
+      { "text": "のアプリを見ます。" }
+    ],
+    "questions": [
+      { "question_id": "Jam berapa penulis keluar dari rumah?", "options": ["Pukul 06.00", "Pukul 07.00", "Pukul 08.00", "Pukul 10.00"], "answer_index": 1, "explanation_id": "Tertulis 七時に家を出ます (keluar rumah pukul 7)." },
+      { "question_id": "Apa yang dilakukan penulis di dalam kereta?", "options": ["Tidur pulas", "Melihat aplikasi Kanji", "Membaca koran", "Sarapan"], "answer_index": 1, "explanation_id": "Tertulis 電車の中でいつも漢字のアプリを見ます." }
+    ]
+  },
+  {
+    "id": "mr-n5-02",
+    "level": "N5",
+    "category": "Kantor & Makan Siang",
+    "title_id": "Istirahat Siang Bersama Rekan",
+    "title_jp": "<ruby>同僚<rt>どうりょう</rt></ruby>との<ruby>昼休<rt>ひるやす</rt></ruby>み",
+    "segments": [
+      { "text": "十二時から一時まで" },
+      { "text": "<ruby>昼休<rt>ひるやす</rt></ruby>み", "word": "昼休み", "reading": "ひるやすみ", "meaning_id": "istirahat makan siang", "note": "Gabungan 昼 (siang) + 休み (istirahat).", "kanji_chars": ["昼", "休"] },
+      { "text": "です。今日、会社の近くの" },
+      { "text": "<ruby>食堂<rt>しょくどう</rt></ruby>", "word": "食堂", "reading": "しょくどう", "meaning_id": "kantin / ruang makan", "note": "Tempat makan bersama di kantor atau sekolah.", "kanji_chars": ["食", "堂"] },
+      { "text": "でカレーを食べました。安くてとても" },
+      { "text": "<ruby>美味<rt>おい</rt></ruby>しかった", "word": "美味しい", "reading": "おいしい", "meaning_id": "enak / lezat", "note": "Kata sifat-i bentuk lampau.", "kanji_chars": ["美", "味"] },
+      { "text": "です。" }
+    ],
+    "questions": [
+      { "question_id": "Berapa lama jam istirahat siang penulis?", "options": ["30 menit", "1 jam (12.00–13.00)", "2 jam", "45 menit"], "answer_index": 1, "explanation_id": "十二時から一時まで (dari pukul 12 sampai pukul 1)." },
+      { "question_id": "Bagaimana kesan penulis terhadap kari yang dimakan?", "options": ["Mahal dan pedas", "Murah dan sangat enak", "Dingin dan asin", "Biasa saja"], "answer_index": 1, "explanation_id": "安くてとても美味しかったです (murah dan sangat lezat)." }
+    ]
+  },
+  {
+    "id": "mr-n4-01",
+    "level": "N4",
+    "category": "Persiapan Kerja",
+    "title_id": "Persiapan Sebelum Rapat Mingguan",
+    "title_jp": "<ruby>会議<rt>かいぎ</rt></ruby>の<ruby>準備<rt>じゅんび</rt></ruby>",
+    "segments": [
+      { "text": "明日の午前十時に大事な" },
+      { "text": "<ruby>会議<rt>かいぎ</rt></ruby>", "word": "会議", "reading": "かいぎ", "meaning_id": "rapat / pertemuan", "note": "Kata kerja: 会議をする / 開く.", "kanji_chars": ["会", "議"] },
+      { "text": "があります。ですから、今日のうちに" },
+      { "text": "<ruby>資料<rt>しりょう</rt></ruby>", "word": "資料", "reading": "しりょう", "meaning_id": "materi / dokumen rapat", "note": "Sering muncul dalam frasa 資料を準備しておく.", "kanji_chars": ["資", "料"] },
+      { "text": "を五部印刷して" },
+      { "text": "<ruby>おきます<rt>おきます</rt></ruby>", "word": "〜ておく", "reading": "ておく", "meaning_id": "melakukan terlebih dahulu (persiapan)", "note": "Menekankan persiapan sebelum rapat berlangsung.", "kanji_chars": ["置"] },
+      { "text": "。プロジェクターの動作もちゃんと" },
+      { "text": "<ruby>確認<rt>かくにん</rt></ruby>", "word": "確認", "reading": "かくにん", "meaning_id": "konfirmasi / pengecekan", "note": "Salah satu kanji bisnis paling wajib.", "kanji_chars": ["確", "認"] },
+      { "text": "しました。" }
+    ],
+    "questions": [
+      { "question_id": "Mengapa penulis mencetak dokumen hari ini?", "options": ["Karena mesin printer besok rusak", "Sebagai persiapan untuk rapat besok pukul 10", "Karena disuruh pulang cepat", "Untuk dibagikan ke sekolah"], "answer_index": 1, "explanation_id": "明日の午前十時に大事な会議があります... 印刷しておきます." },
+      { "question_id": "Berapa rangkap materi yang dicetak?", "options": ["3 rangkap", "5 rangkap (五部)", "10 rangkap", "Tidak dicetak"], "answer_index": 1, "explanation_id": "Tertulis 五部印刷しておきます (mencetak 5 rangkap)." }
+    ]
+  },
+  {
+    "id": "mr-n4-02",
+    "level": "N4",
+    "category": "Transportasi",
+    "title_id": "Salah Naik Kereta Ekspres",
+    "title_jp": "<ruby>電車<rt>でんしゃ</rt></ruby>の<ruby>乗<rt>の</rt></ruby>り<ruby>間違<rt>まちが</rt></ruby>え",
+    "segments": [
+      { "text": "昨日、" },
+      { "text": "<ruby>急<rt>いそ</rt></ruby>いでいた", "word": "急ぐ", "reading": "いそぐ", "meaning_id": "bergegas / terburu-buru", "note": "Godan verb bentuk 〜ていた.", "kanji_chars": ["急"] },
+      { "text": "ので、確認せずに急行電車に" },
+      { "text": "<ruby>乗<rt>の</rt></ruby>ってしまいました", "word": "乗ってしまう", "reading": "のってしまう", "meaning_id": "terlanjur naik (menyesal)", "note": "〜てしまう menyatakan penyesalan tidak sengaja.", "kanji_chars": ["乗"] },
+      { "text": "。降りる駅を通り過ぎて、" },
+      { "text": "<ruby>約<rt>やく</rt></ruby>", "word": "約", "reading": "やく", "meaning_id": "kira-kira / sekitar", "note": "Dipakai di depan angka atau durasi.", "kanji_chars": ["約"] },
+      { "text": "十五分遅れました。" }
+    ],
+    "questions": [
+      { "question_id": "Mengapa penulis salah naik kereta?", "options": ["Karena jadwal berubah", "Karena terburu-buru tanpa memeriksa (確認せずに)", "Karena tertidur", "Karena hujan"], "answer_index": 1, "explanation_id": "急いでいたので、確認せずに (terburu-buru sehingga tanpa mengecek)." },
+      { "question_id": "Berapa lama keterlambatannya?", "options": ["5 menit", "10 menit", "Sekitar 15 menit", "30 menit"], "answer_index": 2, "explanation_id": "約十五分遅れました (terlambat sekitar 15 menit)." }
+    ]
+  },
+  {
+    "id": "mr-n3-01",
+    "level": "N3",
+    "category": "Budaya Kerja",
+    "title_id": "Pentingnya Kebiasaan Hōrensō",
+    "title_jp": "<ruby>報連相<rt>ほうれんそう</rt></ruby>の<ruby>大切<rt>たいせつ</rt></ruby>さ",
+    "segments": [
+      { "text": "日本の職場では、「報告・連絡・相談」すなわち" },
+      { "text": "<ruby>報連相<rt>ほうれんそう</rt></ruby>", "word": "報連相", "reading": "ほうれんそう", "meaning_id": "Lapor, Hubungi, Konsultasi", "note": "Tiga pilar komunikasi kantor Jepang.", "kanji_chars": ["報", "連", "相"] },
+      { "text": "が重視されます。問題が小さくて自分で" },
+      { "text": "<ruby>解決<rt>かいけつ</rt></ruby>", "word": "解決", "reading": "かいけつ", "meaning_id": "penyelesaian masalah", "note": "Sering dipasangkan dengan できる / する.", "kanji_chars": ["解", "決"] },
+      { "text": "できそうなときでも、早めに先輩へ" },
+      { "text": "<ruby>共有<rt>きょうゆう</rt></ruby>", "word": "共有", "reading": "きょうゆう", "meaning_id": "berbagi informasi", "note": "Sangat sering dipakai di tim teknik & bisnis.", "kanji_chars": ["共", "有"] },
+      { "text": "しておくことで、大きな" },
+      { "text": "<ruby>トラブル<rt>とらぶる</rt></ruby>", "word": "トラブル", "reading": "とらぶる", "meaning_id": "kendala / masalah teknis", "note": "Kata serapan dari bahasa Inggris 'trouble'.", "kanji_chars": [] },
+      { "text": "を防げます。" }
+    ],
+    "questions": [
+      { "question_id": "Apa arti dari 報連相?", "options": ["Istirahat, Makan, Pulang", "Lapor, Hubungi, Konsultasi", "Cepat, Tepat, Hemat", "Rapat, Email, Telepon"], "answer_index": 1, "explanation_id": "報告 (lapor)・連絡 (hubungi)・相談 (konsultasi)." },
+      { "question_id": "Apa manfaat berbagi info lebih awal kepada senior?", "options": ["Mendapat bonus lembur", "Mencegah masalah besar sejak dini", "Mengurangi jumlah rapat", "Menggantikan manajer"], "answer_index": 1, "explanation_id": "早めに先輩へ共有しておくことで、大きなトラブルを防げます." }
+    ]
+  },
+  {
+    "id": "mr-n3-02",
+    "level": "N3",
+    "category": "Gaya Hidup",
+    "title_id": "Belajar Konsisten 20 Menit Sehari",
+    "title_jp": "<ruby>毎日<rt>まいにち</rt></ruby>の<ruby>積<rt>つ</rt></ruby>み<ruby>重<rt>かさ</rt></ruby>ね",
+    "segments": [
+      { "text": "週末にまとめて三時間勉強するより、毎日二十分ずつ" },
+      { "text": "こつこつ", "word": "こつこつ", "reading": "こつこつ", "meaning_id": "tekun sedikit demi sedikit", "note": "Onomatope kerja konsisten.", "kanji_chars": [] },
+      { "text": "<ruby>続<rt>つづ</rt></ruby>ける", "word": "続ける", "reading": "つづける", "meaning_id": "melanjutkan / mempertahankan", "note": "Kata kerja Ichidan.", "kanji_chars": ["続"] },
+      { "text": "ほうが記憶に残りやすいと言われています。最初は" },
+      { "text": "<ruby>慣<rt>な</rt></ruby>れなくて", "word": "慣れる", "reading": "なれる", "meaning_id": "terbiasa", "note": "Negatif bentuk te: belum terbiasa.", "kanji_chars": ["慣"] },
+      { "text": "も、一ヶ月後には" },
+      { "text": "<ruby>習慣<rt>しゅうかん</rt></ruby>", "word": "習慣", "reading": "しゅうかん", "meaning_id": "kebiasaan", "note": "Target akhir dari latihan harian.", "kanji_chars": ["習", "慣"] },
+      { "text": "になります。" }
+    ],
+    "questions": [
+      { "question_id": "Cara belajar mana yang lebih mudah bertahan di ingatan?", "options": ["Belajar sekaligus 3 jam di akhir pekan", "Tekun 20 menit setiap hari", "Hanya belajar sebelum ujian", "Menghafal tanpa mengulang"], "answer_index": 1, "explanation_id": "毎日二十分ずつこつこつ続けるほうが記憶に残りやすい." }
+    ]
+  },
+  {
+    "id": "mr-n2-01",
+    "level": "N2",
+    "category": "Ekonomi & Tren",
+    "title_id": "Dampak Kerja Jarak Jauh",
+    "title_jp": "リモートワークの<ruby>普及<rt>ふきゅう</rt></ruby>",
+    "segments": [
+      { "text": "近年、IT企業を中心に在宅勤務が急速に" },
+      { "text": "<ruby>普及<rt>ふきゅう</rt></ruby>", "word": "普及", "reading": "ふきゅう", "meaning_id": "penyebaran luas / adopsi massal", "note": "Kosakata berita & bisnis N2.", "kanji_chars": ["普", "及"] },
+      { "text": "しました。" },
+      { "text": "<ruby>通勤時間<rt>つうきんじかん</rt></ruby>", "word": "通勤時間", "reading": "つうきんじかん", "meaning_id": "waktu perjalanan pulang-pergi kerja", "note": "Komponen: 通 (lalu-lalang) + 勤 (tugas kerja).", "kanji_chars": ["通", "勤", "時", "間"] },
+      { "text": "が減るという" },
+      { "text": "<ruby>利点<rt>りてん</rt></ruby>", "word": "利点", "reading": "りてん", "meaning_id": "keunggulan / poin plus", "note": "Lawan kata dari 欠点 (kekurangan).", "kanji_chars": ["利", "点"] },
+      { "text": "がある一方、雑談を通じた" },
+      { "text": "<ruby>意思疎通<rt>いしそつう</rt></ruby>", "word": "意思疎通", "reading": "いしそつう", "meaning_id": "saling pengertian / komunikasi tim", "note": "Yojijukugo bisnis yang sangat umum.", "kanji_chars": ["意", "思"] },
+      { "text": "が難しくなるという課題も指摘されています。" }
+    ],
+    "questions": [
+      { "question_id": "Apa tantangan yang muncul dari kerja jarak jauh menurut bacaan?", "options": ["Biaya listrik meningkat", "Sulitnya komunikasi/saling pengertian lewat obrolan ringan", "Jam tidur berkurang", "Tidak ada laptop"], "answer_index": 1, "explanation_id": "雑談を通じた意思疎通が難しくなるという課題も指摘されています." }
+    ]
+  },
+  {
+    "id": "mr-n2-02",
+    "level": "N2",
+    "category": "Manajemen Proyek",
+    "title_id": "Menyeimbangkan Kualitas dan Tenggat",
+    "title_jp": "<ruby>品質<rt>ひんしつ</rt></ruby>と<ruby>納期<rt>のうき</rt></ruby>の両立",
+    "segments": [
+      { "text": "開発の現場では、製品の" },
+      { "text": "<ruby>品質<rt>ひんしつ</rt></ruby>", "word": "品質", "reading": "ひんしつ", "meaning_id": "kualitas produk", "note": "Sering dipadukan dengan 管理 (manajemen) atau 向上 (peningkatan).", "kanji_chars": ["品", "質"] },
+      { "text": "を高く保ちながら、" },
+      { "text": "<ruby>納期<rt>のうき</rt></ruby>", "word": "納期", "reading": "のうき", "meaning_id": "tenggat penyerahan / deadline pengiriman", "note": "Istilah wajib industri manufaktur & IT.", "kanji_chars": ["納", "期"] },
+      { "text": "を厳守することが求められます。作業に遅れが生じた場合は、" },
+      { "text": "<ruby>速<rt>すみ</rt></ruby>やかに", "word": "速やかに", "reading": "すみやかに", "meaning_id": "dengan segera / cepat tanggap", "note": "Adverb formal N2 untuk situasi darurat/bisnis.", "kanji_chars": ["速"] },
+      { "text": "代替案を提案する姿勢が不可欠です。" }
+    ],
+    "questions": [
+      { "question_id": "Apa yang wajib segera dilakukan jika terjadi keterlambatan?", "options": ["Menunggu sampai tenggat lewat", "Mengusulkan rencana alternatif dengan segera", "Menghapus fitur secara diam-diam", "Meminta libur"], "answer_index": 1, "explanation_id": "速やかに代替案を提案する姿勢が不可欠です (sikap segera mengusulkan rencana alternatif sangat penting)." }
+    ]
+  },
+  {
+    "id": "mr-work-01",
+    "level": "Bisnis",
+    "category": "Email Resmi",
+    "title_id": "Email Pengiriman Jadwal Proyek",
+    "title_jp": "【<ruby>ご送付<rt>ごそうふ</rt></ruby>】スケジュール案の件",
+    "segments": [
+      { "text": "株式会社さくら・佐藤様\nいつも" },
+      { "text": "<ruby>お世話<rt>おせわ</rt></ruby>になっております", "word": "お世話になっております", "reading": "おせわになっております", "meaning_id": "Terima kasih atas kerja samanya selama ini", "note": "Salam pembuka mutlak di setiap email bisnis B2B.", "kanji_chars": ["世", "話"] },
+      { "text": "。先日のお打ち合わせに基づき、来月の" },
+      { "text": "<ruby>予定表<rt>よていひょう</rt></ruby>", "word": "予定表", "reading": "よていひょう", "meaning_id": "tabel jadwal", "note": "Dokumen jadwal resmi.", "kanji_chars": ["予", "定", "表"] },
+      { "text": "を添付にてお送りいたします。お手数ですが、金曜日までに" },
+      { "text": "<ruby>ご確認<rt>ごかくにん</rt></ruby>", "word": "ご確認", "reading": "ごかくにん", "meaning_id": "pemeriksaan (bentuk sopan ご〜)", "note": "Prefix ご mengubah kata benda kango menjadi sopan.", "kanji_chars": ["確", "認"] },
+      { "text": "いただけますと幸いです。" }
+    ],
+    "questions": [
+      { "question_id": "Kapan paling lambat penerima diminta mengecek lampiran?", "options": ["Hari Senin", "Hari Jumat", "Akhir bulan", "Kapan saja"], "answer_index": 1, "explanation_id": "Tertulis 金曜日までにご確認いただけますと幸いです." }
+    ]
+  },
+  {
+    "id": "mr-work-02",
+    "level": "Bisnis",
+    "category": "Memo Pabrik / Kantor",
+    "title_id": "Pengumuman Pemeliharaan Server",
+    "title_jp": "<ruby>定期<rt>ていき</rt></ruby>メンテナンスのお知らせ",
+    "segments": [
+      { "text": "社員各位\nシステム" },
+      { "text": "<ruby>保守<rt>ほしゅ</rt></ruby>", "word": "保守", "reading": "ほしゅ", "meaning_id": "pemeliharaan / maintenance sistem", "note": "Istilah umum pengumuman IT.", "kanji_chars": ["保", "守"] },
+      { "text": "のため、今週土曜日の深夜一時より四時まで社内サーバーを" },
+      { "text": "<ruby>停止<rt>ていし</rt></ruby>", "word": "停止", "reading": "ていし", "meaning_id": "penghentian sementara", "note": "Dipakai untuk sistem, mesin, maupun layanan.", "kanji_chars": ["停", "止"] },
+      { "text": "いたします。対象時間帯はファイルの" },
+      { "text": "<ruby>保存<rt>ほぞん</rt></ruby>", "word": "保存", "reading": "ほぞん", "meaning_id": "penyimpanan data/file", "note": "Wajib dikenal saat bekerja dengan komputer.", "kanji_chars": ["保", "存"] },
+      { "text": "ができませんので、金曜日の終業前に作業を完了してください。" }
+    ],
+    "questions": [
+      { "question_id": "Kapan server kantor dihentikan sementara?", "options": ["Sabtu dini hari pukul 01.00–04.00", "Jumat siang", "Minggu malam", "Senin pagi"], "answer_index": 0, "explanation_id": "今週土曜日の深夜一時より四時まで (Sabtu larut malam/dini hari pukul 1 sampai 4)." }
+    ]
+  }
+]

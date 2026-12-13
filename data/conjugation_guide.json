@@ -1,0 +1,143 @@
+{
+  "patterns": [
+    {
+      "id": "pat-tai",
+      "pattern": "V-ます形 + たい",
+      "title_id": "Keinginan Pribadi ('Ingin melakukan...')",
+      "formula": "V-stem (buang ます) + たい / たくない / たかった",
+      "nuance_id": "Dipakai untuk keinginan pembicara sendiri (saya) atau bertanya langsung kepada lawan bicara. Untuk orang ketiga, ubah menjadi 〜たがっている.",
+      "examples": [
+        { "ruby": "<ruby>日本<rt>にほん</rt></ruby>の<ruby>会社<rt>かいしゃ</rt></ruby>で<ruby>働<rt>はたら</rt></ruby>きたいです。", "id": "Saya ingin bekerja di perusahaan Jepang." },
+        { "ruby": "<ruby>今日<rt>きょう</rt></ruby>は<ruby>早<rt>はや</rt></ruby>く<ruby>帰<rt>かえ</rt></ruby>りたくないですか。", "id": "Apakah hari ini Anda tidak ingin pulang cepat?" }
+      ]
+    },
+    {
+      "id": "pat-naizu",
+      "pattern": "〜ない vs 〜ずに",
+      "title_id": "Negatif Biasa vs Tanpa Melakukan (Formal/Tertulis)",
+      "formula": "V-ない形 (ubah ない → ず / ずに) · Khusus する → せず(に)",
+      "nuance_id": "〜ないで lebih umum dipakai dalam percakapan sehari-hari. 〜ずに terdengar lebih rapi/formal dan sering muncul di memo bisnis atau tulisan.",
+      "examples": [
+        { "ruby": "<ruby>メモ<rt>めも</rt></ruby>を<ruby>見<rt>み</rt></ruby>ずに<ruby>発表<rt>はっぴょう</rt></ruby>しました。", "id": "Melakukan presentasi tanpa melihat catatan." },
+        { "ruby": "<ruby>慌<rt>あわ</rt></ruby>てずに<ruby>確認<rt>かくにん</rt></ruby>してください。", "id": "Silakan periksa dengan tenang tanpa panik." }
+      ]
+    },
+    {
+      "id": "pat-te",
+      "pattern": "〜て形 (Bentuk Te)",
+      "title_id": "Sambungan Aksi, Permintaan & Dasar Banyak Pola",
+      "formula": "Godan (って/いて/いで/して/んで) · Ichidan (stem+て) · 行く→行って",
+      "nuance_id": "Bentuk kunci bahasa Jepang! Menjadi dasar dari 〜ている (sedang), 〜てください (tolong), 〜てもいい (boleh), 〜ておく (persiapan), dan 〜てみる (mencoba).",
+      "examples": [
+        { "ruby": "ドアを<ruby>開<rt>あ</rt></ruby>けて、ライトをつけてください。", "id": "Tolong buka pintu lalu nyalakan lampu." }
+      ]
+    },
+    {
+      "id": "pat-ta",
+      "pattern": "〜た形 (Lampau & Pengalaman)",
+      "title_id": "Lampau Biasa / Pernah (〜たことがある)",
+      "formula": "Sama persis dengan perubahan 〜て形, cukup ganti て→た / で→だ",
+      "nuance_id": "Dipakai untuk bentuk lampau kasual, menyatakan pengalaman (〜たことがある), atau saran ('sebaiknya' 〜たほうがいい).",
+      "examples": [
+        { "ruby": "<ruby>大阪<rt>おおさか</rt></ruby>へ<ruby>行<rt>い</rt></ruby>ったことがあります。", "id": "Saya pernah pergi ke Osaka." }
+      ]
+    },
+    {
+      "id": "pat-potpass",
+      "pattern": "〜られる (Potensial & Pasif)",
+      "title_id": "Kemampuan ('Bisa') vs Kalimat Pasif ('Di-')",
+      "formula": "Potensial: Godan (u→eru) / Ichidan (stem+られる) · Pasif: Godan (u→areru) / Ichidan (stem+られる)",
+      "nuance_id": "Untuk Ichidan (食べる→食べられる), bentuk potensial dan pasif identik—lihat partikel (が vs に) dan konteks! Dalam lisan kasual, potensial sering disingkat jadi 'ra-nuki' (食べれる), tapi hindari di situasi resmi.",
+      "examples": [
+        { "ruby": "この<ruby>漢字<rt>かんじ</rt></ruby>が<ruby>読<rt>よ</rt></ruby>めますか。(Potensial)", "id": "Apakah Anda bisa membaca kanji ini?" },
+        { "ruby": "<ruby>部長<rt>ぶちょう</rt></ruby>に<ruby>褒<rt>ほ</rt></ruby>められました。(Pasif)", "id": "Saya dipuji oleh manajer." }
+      ]
+    },
+    {
+      "id": "pat-causative",
+      "pattern": "〜させる (Kausatif)",
+      "title_id": "Menyuruh / Mengizinkan / Membuat Seseorang Melakukan",
+      "formula": "Godan (u→aseru) · Ichidan (stem+させる) · する→させる · 来る→こさせる",
+      "nuance_id": "Jika digabung dengan いただく (〜させていただく), menjadi ungkapan Keigo super penting di kantor saat meminta izin dengan rendah hati ('Izinkan saya untuk...').",
+      "examples": [
+        { "ruby": "<ruby>明日<rt>あした</rt></ruby>までに<ruby>確認<rt>かくにん</rt></ruby>させていただきます。", "id": "Izinkan saya memeriksanya paling lambat besok." }
+      ]
+    },
+    {
+      "id": "pat-teshimau",
+      "pattern": "〜てしまう (〜ちゃう/じゃう)",
+      "title_id": "Selesai Tuntas / Penyesalan Tak Sengaja",
+      "formula": "V-て + しまう (kasual lisan: てしまう→ちゃう, でしまう→じゃう)",
+      "nuance_id": "Punya 2 makna: (1) menyelesaikan sesuatu sampai tuntas, atau (2) sesuatu terjadi di luar kendali dan menimbulkan rasa penyesalan.",
+      "examples": [
+        { "ruby": "<ruby>大切<rt>たいせつ</rt></ruby>なメールを<ruby>消<rt>け</rt></ruby>してしまいました。", "id": "Saya tidak sengaja menghapus email penting." }
+      ]
+    },
+    {
+      "id": "pat-temiru",
+      "pattern": "〜てみる",
+      "title_id": "Mencoba Melakukan Sesuatu",
+      "formula": "V-て + みる",
+      "nuance_id": "Menyatakan mencoba suatu tindakan untuk melihat hasilnya ('coba pakai', 'coba tanyakan', 'coba kerjakan').",
+      "examples": [
+        { "ruby": "わからないので、<ruby>先輩<rt>せんぱい</rt></ruby>に<ruby>聞<rt>き</rt></ruby>いてみます。", "id": "Karena kurang paham, saya akan coba bertanya kepada senior." }
+      ]
+    },
+    {
+      "id": "pat-youtosuru",
+      "pattern": "〜ようとする",
+      "title_id": "Berusaha / Baru Saja Akan Melakukan",
+      "formula": "V-volitional (〜よう/おう) + とする",
+      "nuance_id": "Bisa berarti berusaha keras melakukan sesuatu, atau menggambarkan momen tepat sebelum aksi terjadi ('baru mau keluar rumah...').",
+      "examples": [
+        { "ruby": "<ruby>出<rt>で</rt></ruby>かけようとしたとき、<ruby>電話<rt>でんわ</rt></ruby>が<ruby>鳴<rt>な</rt></ruby>りました。", "id": "Tepat saat saya mau berangkat keluar, telepon berdering." }
+      ]
+    },
+    {
+      "id": "pat-souyourashii",
+      "pattern": "〜そうだ / 〜ようだ / 〜らしい",
+      "title_id": "Dugaan, Kemiripan & Kabar Angin",
+      "formula": "Kelihatannya (V-stem+そう) · Sepertinya (V-biasa+よう) · Katanya (V-biasa+らしい)",
+      "nuance_id": "〜そう (kesan visual langsung dari mata); 〜よう (kesimpulan subjektif pembicara); 〜らしい (kabar dari orang lain/media, agak objektif).",
+      "examples": [
+        { "ruby": "この<ruby>仕事<rt>しごと</rt></ruby>は<ruby>時間<rt>じかん</rt></ruby>がかかりそうです。", "id": "Pekerjaan ini kelihatannya akan memakan waktu." }
+      ]
+    }
+  ],
+  "transitivePairs": [
+    { "jidoushi": "開く (あく)", "tadoushi": "開ける (あける)", "meaning_id": "Terbuka / Membuka" },
+    { "jidoushi": "閉まる (しまる)", "tadoushi": "閉める (しめる)", "meaning_id": "Tertutup / Menutup" },
+    { "jidoushi": "止まる (とまる)", "tadoushi": "止める (とめる)", "meaning_id": "Berhenti / Menghentikan" },
+    { "jidoushi": "壊れる (こわれる)", "tadoushi": "壊す (こわす)", "meaning_id": "Rusak / Merusak" },
+    { "jidoushi": "決まる (きまる)", "tadoushi": "決める (きめる)", "meaning_id": "Diputuskan / Memutuskan" },
+    { "jidoushi": "始まる (はじまる)", "tadoushi": "始める (はじめる)", "meaning_id": "Dimulai / Memulai" },
+    { "jidoushi": "終わる (おわる)", "tadoushi": "終える (おえる)", "meaning_id": "Berakhir / Mengakhiri" },
+    { "jidoushi": "消える (きえる)", "tadoushi": "消す (けす)", "meaning_id": "Padam-Hilang / Mematikan-Menghapus" },
+    { "jidoushi": "落ちる (おちる)", "tadoushi": "落とす (おとす)", "meaning_id": "Jatuh / Menjatuhkan" },
+    { "jidoushi": "集まる (あつまる)", "tadoushi": "集める (あつめる)", "meaning_id": "Berkumpul / Mengumpulkan" },
+    { "jidoushi": "変わる (かわる)", "tadoushi": "変える (かえる)", "meaning_id": "Berubah / Mengubah" },
+    { "jidoushi": "入る (はいる)", "tadoushi": "入れる (いれる)", "meaning_id": "Masuk / Memasukkan" }
+  ],
+  "drillVerbs": [
+    { "dict": "書く", "reading": "かく", "group": "godan", "meaning_id": "menulis" },
+    { "dict": "話す", "reading": "はなす", "group": "godan", "meaning_id": "berbicara" },
+    { "dict": "待つ", "reading": "まつ", "group": "godan", "meaning_id": "menunggu" },
+    { "dict": "読む", "reading": "よむ", "group": "godan", "meaning_id": "membaca" },
+    { "dict": "飲む", "reading": "のむ", "group": "godan", "meaning_id": "minum" },
+    { "dict": "買う", "reading": "かう", "group": "godan", "meaning_id": "membeli" },
+    { "dict": "行く", "reading": "いく", "group": "godan", "meaning_id": "pergi" },
+    { "dict": "急ぐ", "reading": "いそぐ", "group": "godan", "meaning_id": "bergegas" },
+    { "dict": "作る", "reading": "つくる", "group": "godan", "meaning_id": "membuat" },
+    { "dict": "遊ぶ", "reading": "あそぶ", "group": "godan", "meaning_id": "bermain" },
+    { "dict": "食べる", "reading": "たべる", "group": "ichidan", "meaning_id": "makan" },
+    { "dict": "見る", "reading": "みる", "group": "ichidan", "meaning_id": "melihat" },
+    { "dict": "起きる", "reading": "おきる", "group": "ichidan", "meaning_id": "bangun" },
+    { "dict": "覚える", "reading": "おぼえる", "group": "ichidan", "meaning_id": "mengingat" },
+    { "dict": "調べる", "reading": "しらべる", "group": "ichidan", "meaning_id": "memeriksa / riset" },
+    { "dict": "確認する", "reading": "かくにんする", "group": "irregular", "meaning_id": "mengonfirmasi" },
+    { "dict": "連絡する", "reading": "れんらくする", "group": "irregular", "meaning_id": "menghubungi" },
+    { "dict": "来る", "reading": "くる", "group": "irregular", "meaning_id": "datang" },
+    { "dict": "忙しい", "reading": "いそがしい", "group": "i-adj", "meaning_id": "sibuk" },
+    { "dict": "静か", "reading": "しずか", "group": "na-adj", "meaning_id": "tenang" }
+  ]
+}

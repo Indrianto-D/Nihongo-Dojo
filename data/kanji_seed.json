@@ -1,0 +1,3586 @@
+[
+  {
+    "char": "日",
+    "grade": 1,
+    "school_tier": "SD-1",
+    "jlpt": "N5",
+    "strokes": 4,
+    "onyomi": [
+      "ニチ",
+      "ジツ"
+    ],
+    "kunyomi": [
+      "ひ",
+      "-び",
+      "-か"
+    ],
+    "meanings_id": [
+      "hari",
+      "matahari",
+      "Jepang"
+    ],
+    "meanings_en": [
+      "day",
+      "sun",
+      "Japan"
+    ],
+    "tags": [
+      "core"
+    ],
+    "examples": [
+      {
+        "word": "日本",
+        "reading": "にほん",
+        "ruby": "<ruby>日本<rt>にほん</rt></ruby>",
+        "meaning_id": "Jepang",
+        "sentence_ruby": "<ruby>日本<rt>にほん</rt></ruby>の<ruby>会社<rt>かいしゃ</rt></ruby>で<ruby>働<rt>はたら</rt></ruby>いています。",
+        "sentence_id": "Saya bekerja di perusahaan Jepang."
+      },
+      {
+        "word": "毎日",
+        "reading": "まいにち",
+        "ruby": "<ruby>毎日<rt>まいにち</rt></ruby>",
+        "meaning_id": "setiap hari",
+        "sentence_ruby": "<ruby>毎日<rt>まいにち</rt></ruby><ruby>漢字<rt>かんじ</rt></ruby>を<ruby>練習<rt>れんしゅう</rt></ruby>します。",
+        "sentence_id": "Saya berlatih kanji setiap hari."
+      }
+    ]
+  },
+  {
+    "char": "本",
+    "grade": 1,
+    "school_tier": "SD-1",
+    "jlpt": "N5",
+    "strokes": 5,
+    "onyomi": [
+      "ホン"
+    ],
+    "kunyomi": [
+      "もと"
+    ],
+    "meanings_id": [
+      "buku",
+      "asal",
+      "utama"
+    ],
+    "meanings_en": [
+      "book",
+      "present",
+      "true",
+      "origin"
+    ],
+    "tags": [
+      "core"
+    ],
+    "examples": [
+      {
+        "word": "本日",
+        "reading": "ほんじつ",
+        "ruby": "<ruby>本日<rt>ほんじつ</rt></ruby>",
+        "meaning_id": "hari ini (formal)",
+        "sentence_ruby": "<ruby>本日<rt>ほんじつ</rt></ruby>はよろしくお<ruby>願<rt>ねが</rt></ruby>いいたします。",
+        "sentence_id": "Mohon kerja samanya hari ini."
+      }
+    ]
+  },
+  {
+    "char": "人",
+    "grade": 1,
+    "school_tier": "SD-1",
+    "jlpt": "N5",
+    "strokes": 2,
+    "onyomi": [
+      "ジン",
+      "ニン"
+    ],
+    "kunyomi": [
+      "ひと"
+    ],
+    "meanings_id": [
+      "orang",
+      "manusia"
+    ],
+    "meanings_en": [
+      "person"
+    ],
+    "tags": [
+      "core"
+    ],
+    "examples": [
+      {
+        "word": "担当者",
+        "reading": "たんとうしゃ",
+        "ruby": "<ruby>担当者<rt>たんとうしゃ</rt></ruby>",
+        "meaning_id": "penanggung jawab",
+        "sentence_ruby": "この<ruby>人<rt>ひと</rt></ruby>が<ruby>日本<rt>にほん</rt></ruby>の<ruby>先生<rt>せんせい</rt></ruby>です。",
+        "sentence_id": "Orang ini adalah guru bahasa Jepang."
+      }
+    ]
+  },
+  {
+    "char": "年",
+    "grade": 1,
+    "school_tier": "SD-1",
+    "jlpt": "N5",
+    "strokes": 6,
+    "onyomi": [
+      "ネン"
+    ],
+    "kunyomi": [
+      "とし"
+    ],
+    "meanings_id": [
+      "tahun",
+      "usia"
+    ],
+    "meanings_en": [
+      "year"
+    ],
+    "tags": [
+      "core"
+    ],
+    "examples": [
+      {
+        "word": "今年",
+        "reading": "ことし",
+        "ruby": "<ruby>今年<rt>ことし</rt></ruby>",
+        "meaning_id": "tahun ini",
+        "sentence_ruby": "<ruby>今年<rt>ことし</rt></ruby>JLPT N3に<ruby>合格<rt>ごうかく</rt></ruby>したいです。",
+        "sentence_id": "Tahun ini saya ingin lulus JLPT N3."
+      }
+    ]
+  },
+  {
+    "char": "学",
+    "grade": 1,
+    "school_tier": "SD-1",
+    "jlpt": "N5",
+    "strokes": 8,
+    "onyomi": [
+      "ガク"
+    ],
+    "kunyomi": [
+      "まな.ぶ"
+    ],
+    "meanings_id": [
+      "belajar",
+      "ilmu"
+    ],
+    "meanings_en": [
+      "study",
+      "learning",
+      "science"
+    ],
+    "tags": [
+      "core"
+    ],
+    "examples": [
+      {
+        "word": "学習",
+        "reading": "がくしゅう",
+        "ruby": "<ruby>学習<rt>がくしゅう</rt></ruby>",
+        "meaning_id": "pembelajaran",
+        "sentence_ruby": "<ruby>日本語<rt>にほんご</rt></ruby>を<ruby>学<rt>まな</rt></ruby>ぶのが<ruby>楽<rt>たの</rt></ruby>しいです。",
+        "sentence_id": "Belajar bahasa Jepang itu menyenangkan."
+      }
+    ]
+  },
+  {
+    "char": "生",
+    "grade": 1,
+    "school_tier": "SD-1",
+    "jlpt": "N5",
+    "strokes": 5,
+    "onyomi": [
+      "セイ",
+      "ショウ"
+    ],
+    "kunyomi": [
+      "い.きる",
+      "う.まれる",
+      "なま"
+    ],
+    "meanings_id": [
+      "hidup",
+      "lahir",
+      "mentah"
+    ],
+    "meanings_en": [
+      "life",
+      "genuine",
+      "birth"
+    ],
+    "tags": [
+      "core",
+      "business"
+    ],
+    "examples": [
+      {
+        "word": "生産",
+        "reading": "せいさん",
+        "ruby": "<ruby>生産<rt>せいさん</rt></ruby>",
+        "meaning_id": "produksi",
+        "sentence_ruby": "<ruby>工場<rt>こうじょう</rt></ruby>の<ruby>生産<rt>せいさん</rt></ruby><ruby>計画<rt>けいかく</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>します。",
+        "sentence_id": "Saya mengecek rencana produksi pabrik."
+      }
+    ]
+  },
+  {
+    "char": "先",
+    "grade": 1,
+    "school_tier": "SD-1",
+    "jlpt": "N5",
+    "strokes": 6,
+    "onyomi": [
+      "セン"
+    ],
+    "kunyomi": [
+      "さき"
+    ],
+    "meanings_id": [
+      "sebelum",
+      "depan",
+      "tujuan"
+    ],
+    "meanings_en": [
+      "before",
+      "ahead",
+      "previous"
+    ],
+    "tags": [
+      "core",
+      "business"
+    ],
+    "examples": [
+      {
+        "word": "先方",
+        "reading": "せんぽう",
+        "ruby": "<ruby>先方<rt>せんぽう</rt></ruby>",
+        "meaning_id": "pihak lawan / klien",
+        "sentence_ruby": "<ruby>先方<rt>せんぽう</rt></ruby>にメールを<ruby>送<rt>おく</rt></ruby>りました。",
+        "sentence_id": "Saya sudah mengirim email ke pihak klien."
+      }
+    ]
+  },
+  {
+    "char": "大",
+    "grade": 1,
+    "school_tier": "SD-1",
+    "jlpt": "N5",
+    "strokes": 3,
+    "onyomi": [
+      "ダイ",
+      "タイ"
+    ],
+    "kunyomi": [
+      "おお.きい"
+    ],
+    "meanings_id": [
+      "besar",
+      "penting"
+    ],
+    "meanings_en": [
+      "large",
+      "big"
+    ],
+    "tags": [
+      "core"
+    ],
+    "examples": [
+      {
+        "word": "大切",
+        "reading": "たいせつ",
+        "ruby": "<ruby>大切<rt>たいせつ</rt></ruby>",
+        "meaning_id": "penting / berharga",
+        "sentence_ruby": "<ruby>安全<rt>あんぜん</rt></ruby>が<ruby>一番<rt>いちばん</rt></ruby><ruby>大切<rt>たいせつ</rt></ruby>です。",
+        "sentence_id": "Keselamatan adalah yang paling penting."
+      }
+    ]
+  },
+  {
+    "char": "中",
+    "grade": 1,
+    "school_tier": "SD-1",
+    "jlpt": "N5",
+    "strokes": 4,
+    "onyomi": [
+      "チュウ"
+    ],
+    "kunyomi": [
+      "なか"
+    ],
+    "meanings_id": [
+      "dalam",
+      "tengah",
+      "sedang berlangsung"
+    ],
+    "meanings_en": [
+      "in",
+      "inside",
+      "middle"
+    ],
+    "tags": [
+      "core",
+      "business"
+    ],
+    "examples": [
+      {
+        "word": "確認中",
+        "reading": "かくにんちゅう",
+        "ruby": "<ruby>確認中<rt>かくにんちゅう</rt></ruby>",
+        "meaning_id": "sedang dalam pengecekan",
+        "sentence_ruby": "<ruby>現在<rt>げんざい</rt></ruby>データを<ruby>確認中<rt>かくにんちゅう</rt></ruby>です。",
+        "sentence_id": "Saat ini data sedang dalam pengecekan."
+      }
+    ]
+  },
+  {
+    "char": "出",
+    "grade": 1,
+    "school_tier": "SD-1",
+    "jlpt": "N5",
+    "strokes": 5,
+    "onyomi": [
+      "シュツ",
+      "スイ"
+    ],
+    "kunyomi": [
+      "で.る",
+      "だ.す"
+    ],
+    "meanings_id": [
+      "keluar",
+      "mengeluarkan",
+      "mengirim"
+    ],
+    "meanings_en": [
+      "exit",
+      "leave",
+      "go out"
+    ],
+    "tags": [
+      "core",
+      "business"
+    ],
+    "examples": [
+      {
+        "word": "提出",
+        "reading": "ていしゅつ",
+        "ruby": "<ruby>提出<rt>ていしゅつ</rt></ruby>",
+        "meaning_id": "penyerahan / submit",
+        "sentence_ruby": "<ruby>明日<rt>あした</rt></ruby>までに<ruby>報告書<rt>ほうこくしょ</rt></ruby>を<ruby>提出<rt>ていしゅつ</rt></ruby>します。",
+        "sentence_id": "Saya akan menyerahkan laporan paling lambat besok."
+      }
+    ]
+  },
+  {
+    "char": "見",
+    "grade": 1,
+    "school_tier": "SD-1",
+    "jlpt": "N5",
+    "strokes": 7,
+    "onyomi": [
+      "ケン"
+    ],
+    "kunyomi": [
+      "み.る",
+      "み.える",
+      "み.せる"
+    ],
+    "meanings_id": [
+      "melihat",
+      "pendapat"
+    ],
+    "meanings_en": [
+      "see",
+      "hopes",
+      "chances",
+      "idea"
+    ],
+    "tags": [
+      "core",
+      "business"
+    ],
+    "examples": [
+      {
+        "word": "拝見",
+        "reading": "はいけん",
+        "ruby": "<ruby>拝見<rt>はいけん</rt></ruby>",
+        "meaning_id": "melihat (Kenjōgo / rendah hati)",
+        "sentence_ruby": "<ruby>資料<rt>しりょう</rt></ruby>を<ruby>拝見<rt>はいけん</rt></ruby>いたしました。",
+        "sentence_id": "Saya sudah membaca/melihat dokumen tersebut."
+      }
+    ]
+  },
+  {
+    "char": "上",
+    "grade": 1,
+    "school_tier": "SD-1",
+    "jlpt": "N5",
+    "strokes": 3,
+    "onyomi": [
+      "ジョウ",
+      "ショウ"
+    ],
+    "kunyomi": [
+      "うえ",
+      "あ.げる",
+      "あ.がる"
+    ],
+    "meanings_id": [
+      "atas",
+      "naik",
+      "atasan"
+    ],
+    "meanings_en": [
+      "above",
+      "up"
+    ],
+    "tags": [
+      "core",
+      "business"
+    ],
+    "examples": [
+      {
+        "word": "上司",
+        "reading": "じょうし",
+        "ruby": "<ruby>上司<rt>じょうし</rt></ruby>",
+        "meaning_id": "atasan",
+        "sentence_ruby": "<ruby>上司<rt>じょうし</rt></ruby>に<ruby>進捗<rt>しんちょく</rt></ruby>を<ruby>報告<rt>ほうこく</rt></ruby>します。",
+        "sentence_id": "Saya melaporkan progres kepada atasan."
+      }
+    ]
+  },
+  {
+    "char": "会",
+    "grade": 2,
+    "school_tier": "SD-2",
+    "jlpt": "N4",
+    "strokes": 6,
+    "onyomi": [
+      "カイ",
+      "エ"
+    ],
+    "kunyomi": [
+      "あ.う"
+    ],
+    "meanings_id": [
+      "bertemu",
+      "perkumpulan",
+      "rapat"
+    ],
+    "meanings_en": [
+      "meeting",
+      "meet",
+      "party",
+      "association"
+    ],
+    "tags": [
+      "core",
+      "business"
+    ],
+    "examples": [
+      {
+        "word": "会議",
+        "reading": "かいぎ",
+        "ruby": "<ruby>会議<rt>かいぎ</rt></ruby>",
+        "meaning_id": "rapat / meeting",
+        "sentence_ruby": "10<ruby>時<rt>じ</rt></ruby>から<ruby>会議<rt>かいぎ</rt></ruby>が<ruby>始<rt>はじ</rt></ruby>まります。",
+        "sentence_id": "Rapat akan dimulai pukul 10."
+      }
+    ]
+  },
+  {
+    "char": "社",
+    "grade": 2,
+    "school_tier": "SD-2",
+    "jlpt": "N4",
+    "strokes": 7,
+    "onyomi": [
+      "シャ"
+    ],
+    "kunyomi": [
+      "やしろ"
+    ],
+    "meanings_id": [
+      "perusahaan",
+      "masyarakat",
+      "kuil"
+    ],
+    "meanings_en": [
+      "company",
+      "firm",
+      "office",
+      "shrine"
+    ],
+    "tags": [
+      "core",
+      "business"
+    ],
+    "examples": [
+      {
+        "word": "会社",
+        "reading": "かいしゃ",
+        "ruby": "<ruby>会社<rt>かいしゃ</rt></ruby>",
+        "meaning_id": "perusahaan",
+        "sentence_ruby": "<ruby>社内<rt>しゃない</rt></ruby>で<ruby>情報<rt>じょうほう</rt></ruby>を<ruby>共有<rt>きょうゆう</rt></ruby>します。",
+        "sentence_id": "Kami membagikan informasi di dalam perusahaan."
+      }
+    ]
+  },
+  {
+    "char": "時",
+    "grade": 2,
+    "school_tier": "SD-2",
+    "jlpt": "N5",
+    "strokes": 10,
+    "onyomi": [
+      "ジ"
+    ],
+    "kunyomi": [
+      "とき"
+    ],
+    "meanings_id": [
+      "waktu",
+      "jam",
+      "saat"
+    ],
+    "meanings_en": [
+      "time",
+      "hour"
+    ],
+    "tags": [
+      "core",
+      "business"
+    ],
+    "examples": [
+      {
+        "word": "時間",
+        "reading": "じかん",
+        "ruby": "<ruby>時間<rt>じかん</rt></ruby>",
+        "meaning_id": "waktu",
+        "sentence_ruby": "お<ruby>時間<rt>じかん</rt></ruby>をいただき、ありがとうございます。",
+        "sentence_id": "Terima kasih telah meluangkan waktu Anda."
+      }
+    ]
+  },
+  {
+    "char": "間",
+    "grade": 2,
+    "school_tier": "SD-2",
+    "jlpt": "N5",
+    "strokes": 12,
+    "onyomi": [
+      "カン",
+      "ケン"
+    ],
+    "kunyomi": [
+      "あいだ",
+      "ま"
+    ],
+    "meanings_id": [
+      "antara",
+      "selang waktu",
+      "ruang"
+    ],
+    "meanings_en": [
+      "interval",
+      "space"
+    ],
+    "tags": [
+      "core"
+    ],
+    "examples": [
+      {
+        "word": "間に合う",
+        "reading": "まにあう",
+        "ruby": "<ruby>間<rt>ま</rt></ruby>に<ruby>合<rt>あ</rt></ruby>う",
+        "meaning_id": "sempat / tepat waktu",
+        "sentence_ruby": "<ruby>締切<rt>しめきり</rt></ruby>に<ruby>間<rt>ま</rt></ruby>に<ruby>合<rt>あ</rt></ruby>いました。",
+        "sentence_id": "Saya berhasil tepat waktu sebelum tenggat."
+      }
+    ]
+  },
+  {
+    "char": "言",
+    "grade": 2,
+    "school_tier": "SD-2",
+    "jlpt": "N4",
+    "strokes": 7,
+    "onyomi": [
+      "ゲン",
+      "ゴン"
+    ],
+    "kunyomi": [
+      "い.う",
+      "こと"
+    ],
+    "meanings_id": [
+      "berkata",
+      "kata-kata"
+    ],
+    "meanings_en": [
+      "say",
+      "word"
+    ],
+    "tags": [
+      "core"
+    ],
+    "examples": [
+      {
+        "word": "言葉",
+        "reading": "ことば",
+        "ruby": "<ruby>言葉<rt>ことば</rt></ruby>",
+        "meaning_id": "kata / bahasa",
+        "sentence_ruby": "<ruby>丁寧<rt>ていねい</rt></ruby>な<ruby>言葉<rt>ことば</rt></ruby>を<ruby>使<rt>つか</rt></ruby>います。",
+        "sentence_id": "Saya menggunakan bahasa yang sopan."
+      }
+    ]
+  },
+  {
+    "char": "話",
+    "grade": 2,
+    "school_tier": "SD-2",
+    "jlpt": "N5",
+    "strokes": 13,
+    "onyomi": [
+      "ワ"
+    ],
+    "kunyomi": [
+      "はな.す",
+      "はなし"
+    ],
+    "meanings_id": [
+      "berbicara",
+      "cerita",
+      "pembicaraan"
+    ],
+    "meanings_en": [
+      "tale",
+      "talk"
+    ],
+    "tags": [
+      "core",
+      "business"
+    ],
+    "examples": [
+      {
+        "word": "電話",
+        "reading": "でんわ",
+        "ruby": "<ruby>電話<rt>でんわ</rt></ruby>",
+        "meaning_id": "telepon",
+        "sentence_ruby": "お<ruby>電話<rt>でんわ</rt></ruby>ありがとうございます。",
+        "sentence_id": "Terima kasih telah menelepon."
+      }
+    ]
+  },
+  {
+    "char": "行",
+    "grade": 2,
+    "school_tier": "SD-2",
+    "jlpt": "N5",
+    "strokes": 6,
+    "onyomi": [
+      "コウ",
+      "ギョウ",
+      "アン"
+    ],
+    "kunyomi": [
+      "い.く",
+      "ゆ.く",
+      "おこな.う"
+    ],
+    "meanings_id": [
+      "pergi",
+      "melaksanakan",
+      "baris"
+    ],
+    "meanings_en": [
+      "going",
+      "journey",
+      "carry out"
+    ],
+    "tags": [
+      "core",
+      "business"
+    ],
+    "examples": [
+      {
+        "word": "進行",
+        "reading": "しんこう",
+        "ruby": "<ruby>進行<rt>しんこう</rt></ruby>",
+        "meaning_id": "kemajuan / jalannya acara",
+        "sentence_ruby": "プロジェクトは<ruby>順調<rt>じゅんちょう</rt></ruby>に<ruby>進行<rt>しんこう</rt></ruby>しています。",
+        "sentence_id": "Proyek berjalan dengan lancar."
+      }
+    ]
+  },
+  {
+    "char": "来",
+    "grade": 2,
+    "school_tier": "SD-2",
+    "jlpt": "N5",
+    "strokes": 7,
+    "onyomi": [
+      "ライ",
+      "タイ"
+    ],
+    "kunyomi": [
+      "く.る",
+      "きた.る"
+    ],
+    "meanings_id": [
+      "datang",
+      "berikutnya"
+    ],
+    "meanings_en": [
+      "come",
+      "due",
+      "next"
+    ],
+    "tags": [
+      "core"
+    ],
+    "examples": [
+      {
+        "word": "来週",
+        "reading": "らいしゅう",
+        "ruby": "<ruby>来週<rt>らいしゅう</rt></ruby>",
+        "meaning_id": "minggu depan",
+        "sentence_ruby": "<ruby>来週<rt>らいしゅう</rt></ruby>の<ruby>月曜日<rt>げつようび</rt></ruby>に<ruby>打<rt>う</rt></ruby>ち<ruby>合<rt>あ</rt></ruby>わせがあります。",
+        "sentence_id": "Ada rapat koordinasi pada hari Senin minggu depan."
+      }
+    ]
+  },
+  {
+    "char": "書",
+    "grade": 2,
+    "school_tier": "SD-2",
+    "jlpt": "N5",
+    "strokes": 10,
+    "onyomi": [
+      "ショ"
+    ],
+    "kunyomi": [
+      "か.く"
+    ],
+    "meanings_id": [
+      "menulis",
+      "dokumen"
+    ],
+    "meanings_en": [
+      "write"
+    ],
+    "tags": [
+      "core",
+      "business"
+    ],
+    "examples": [
+      {
+        "word": "書類",
+        "reading": "しょるい",
+        "ruby": "<ruby>書類<rt>しょるい</rt></ruby>",
+        "meaning_id": "dokumen / berkas",
+        "sentence_ruby": "<ruby>書類<rt>しょるい</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>してください。",
+        "sentence_id": "Tolong periksa dokumennya."
+      }
+    ]
+  },
+  {
+    "char": "長",
+    "grade": 2,
+    "school_tier": "SD-2",
+    "jlpt": "N5",
+    "strokes": 8,
+    "onyomi": [
+      "チョウ"
+    ],
+    "kunyomi": [
+      "なが.い"
+    ],
+    "meanings_id": [
+      "panjang",
+      "kepala / pemimpin"
+    ],
+    "meanings_en": [
+      "long",
+      "leader",
+      "superior"
+    ],
+    "tags": [
+      "core",
+      "business"
+    ],
+    "examples": [
+      {
+        "word": "部長",
+        "reading": "ぶちょう",
+        "ruby": "<ruby>部長<rt>ぶちょう</rt></ruby>",
+        "meaning_id": "kepala departemen / manajer",
+        "sentence_ruby": "<ruby>田中<rt>たなか</rt></ruby><ruby>部長<rt>ぶちょう</rt></ruby>に<ruby>相談<rt>そうだん</rt></ruby>したいです。",
+        "sentence_id": "Saya ingin berkonsultasi dengan Manajer Tanaka."
+      }
+    ]
+  },
+  {
+    "char": "新",
+    "grade": 2,
+    "school_tier": "SD-2",
+    "jlpt": "N4",
+    "strokes": 13,
+    "onyomi": [
+      "シン"
+    ],
+    "kunyomi": [
+      "あたら.しい",
+      "あら.た"
+    ],
+    "meanings_id": [
+      "baru"
+    ],
+    "meanings_en": [
+      "new"
+    ],
+    "tags": [
+      "core"
+    ],
+    "examples": [
+      {
+        "word": "最新",
+        "reading": "さいしん",
+        "ruby": "<ruby>最新<rt>さいしん</rt></ruby>",
+        "meaning_id": "terbaru",
+        "sentence_ruby": "<ruby>最新<rt>さいしん</rt></ruby>の<ruby>資料<rt>しりょう</rt></ruby>を<ruby>共有<rt>きょうゆう</rt></ruby>します。",
+        "sentence_id": "Saya membagikan dokumen versi terbaru."
+      }
+    ]
+  },
+  {
+    "char": "作",
+    "grade": 2,
+    "school_tier": "SD-2",
+    "jlpt": "N4",
+    "strokes": 7,
+    "onyomi": [
+      "サク",
+      "サ"
+    ],
+    "kunyomi": [
+      "つく.る"
+    ],
+    "meanings_id": [
+      "membuat",
+      "karya"
+    ],
+    "meanings_en": [
+      "make",
+      "production",
+      "prepare"
+    ],
+    "tags": [
+      "core",
+      "business"
+    ],
+    "examples": [
+      {
+        "word": "作成",
+        "reading": "さくせい",
+        "ruby": "<ruby>作成<rt>さくせい</rt></ruby>",
+        "meaning_id": "pembuatan (dokumen/rencana)",
+        "sentence_ruby": "<ruby>議事録<rt>ぎじろく</rt></ruby>を<ruby>作成<rt>さくせい</rt></ruby>いたしました。",
+        "sentence_id": "Saya telah membuat notulensi rapat."
+      }
+    ]
+  },
+  {
+    "char": "事",
+    "grade": 3,
+    "school_tier": "SD-3",
+    "jlpt": "N4",
+    "strokes": 8,
+    "onyomi": [
+      "ジ",
+      "ズ"
+    ],
+    "kunyomi": [
+      "こと"
+    ],
+    "meanings_id": [
+      "hal",
+      "pekerjaan",
+      "urusan"
+    ],
+    "meanings_en": [
+      "matter",
+      "thing",
+      "fact",
+      "business"
+    ],
+    "tags": [
+      "core",
+      "business"
+    ],
+    "examples": [
+      {
+        "word": "仕事",
+        "reading": "しごと",
+        "ruby": "<ruby>仕事<rt>しごと</rt></ruby>",
+        "meaning_id": "pekerjaan",
+        "sentence_ruby": "<ruby>仕事<rt>しごと</rt></ruby>の<ruby>優先順位<rt>ゆうせんじゅんい</rt></ruby>を<ruby>決<rt>き</rt></ruby>めます。",
+        "sentence_id": "Saya menentukan prioritas pekerjaan."
+      }
+    ]
+  },
+  {
+    "char": "仕",
+    "grade": 3,
+    "school_tier": "SD-3",
+    "jlpt": "N4",
+    "strokes": 5,
+    "onyomi": [
+      "シ",
+      "ジ"
+    ],
+    "kunyomi": [
+      "つか.える"
+    ],
+    "meanings_id": [
+      "melayani",
+      "mengerjakan"
+    ],
+    "meanings_en": [
+      "attend",
+      "doing",
+      "official",
+      "serve"
+    ],
+    "tags": [
+      "core",
+      "business"
+    ],
+    "examples": [
+      {
+        "word": "仕様",
+        "reading": "しよう",
+        "ruby": "<ruby>仕様<rt>しよう</rt></ruby>",
+        "meaning_id": "spesifikasi",
+        "sentence_ruby": "<ruby>仕様書<rt>しようしょ</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>しました。",
+        "sentence_id": "Saya sudah memeriksa dokumen spesifikasi."
+      }
+    ]
+  },
+  {
+    "char": "使",
+    "grade": 3,
+    "school_tier": "SD-3",
+    "jlpt": "N4",
+    "strokes": 8,
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [
+      "つか.う"
+    ],
+    "meanings_id": [
+      "menggunakan",
+      "utusan"
+    ],
+    "meanings_en": [
+      "use",
+      "send on a mission"
+    ],
+    "tags": [
+      "core"
+    ],
+    "examples": [
+      {
+        "word": "使用",
+        "reading": "しよう",
+        "ruby": "<ruby>使用<rt>しよう</rt></ruby>",
+        "meaning_id": "penggunaan",
+        "sentence_ruby": "このシステムを<ruby>毎日<rt>まいにち</rt></ruby><ruby>使用<rt>しよう</rt></ruby>します。",
+        "sentence_id": "Saya menggunakan sistem ini setiap hari."
+      }
+    ]
+  },
+  {
+    "char": "始",
+    "grade": 3,
+    "school_tier": "SD-3",
+    "jlpt": "N4",
+    "strokes": 8,
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [
+      "はじ.める",
+      "はじ.まる"
+    ],
+    "meanings_id": [
+      "mulai",
+      "memulai"
+    ],
+    "meanings_en": [
+      "commence",
+      "begin"
+    ],
+    "tags": [
+      "core"
+    ],
+    "examples": [
+      {
+        "word": "開始",
+        "reading": "かいし",
+        "ruby": "<ruby>開始<rt>かいし</rt></ruby>",
+        "meaning_id": "dimulai / start",
+        "sentence_ruby": "<ruby>定刻<rt>ていこく</rt></ruby>どおりに<ruby>開始<rt>かいし</rt></ruby>します。",
+        "sentence_id": "Kita mulai tepat sesuai jadwal."
+      }
+    ]
+  },
+  {
+    "char": "終",
+    "grade": 3,
+    "school_tier": "SD-3",
+    "jlpt": "N4",
+    "strokes": 11,
+    "onyomi": [
+      "シュウ"
+    ],
+    "kunyomi": [
+      "お.わる",
+      "お.える"
+    ],
+    "meanings_id": [
+      "selesai",
+      "berakhir"
+    ],
+    "meanings_en": [
+      "end",
+      "finish"
+    ],
+    "tags": [
+      "core"
+    ],
+    "examples": [
+      {
+        "word": "終了",
+        "reading": "しゅうりょう",
+        "ruby": "<ruby>終了<rt>しゅうりょう</rt></ruby>",
+        "meaning_id": "selesai / berakhir",
+        "sentence_ruby": "<ruby>作業<rt>さぎょう</rt></ruby>が<ruby>無事<rt>ぶじ</rt></ruby>に<ruby>終了<rt>しゅうりょう</rt></ruby>しました。",
+        "sentence_id": "Pekerjaan telah selesai dengan lancar."
+      }
+    ]
+  },
+  {
+    "char": "定",
+    "grade": 3,
+    "school_tier": "SD-3",
+    "jlpt": "N3",
+    "strokes": 8,
+    "onyomi": [
+      "テイ",
+      "ジョウ"
+    ],
+    "kunyomi": [
+      "さだ.める",
+      "さだ.まる"
+    ],
+    "meanings_id": [
+      "menetapkan",
+      "pasti",
+      "jadwal"
+    ],
+    "meanings_en": [
+      "determine",
+      "fix",
+      "establish"
+    ],
+    "tags": [
+      "business"
+    ],
+    "examples": [
+      {
+        "word": "予定",
+        "reading": "よてい",
+        "ruby": "<ruby>予定<rt>よてい</rt></ruby>",
+        "meaning_id": "jadwal / rencana",
+        "sentence_ruby": "<ruby>来月<rt>らいげつ</rt></ruby>の<ruby>予定<rt>よてい</rt></ruby>を<ruby>調整<rt>ちょうせい</rt></ruby>しましょう。",
+        "sentence_id": "Mari kita atur jadwal bulan depan."
+      }
+    ]
+  },
+  {
+    "char": "予",
+    "grade": 3,
+    "school_tier": "SD-3",
+    "jlpt": "N3",
+    "strokes": 4,
+    "onyomi": [
+      "ヨ"
+    ],
+    "kunyomi": [
+      "あらかじ.め"
+    ],
+    "meanings_id": [
+      "sebelumnya",
+      "perkiraan"
+    ],
+    "meanings_en": [
+      "beforehand",
+      "previous",
+      "myself"
+    ],
+    "tags": [
+      "business"
+    ],
+    "examples": [
+      {
+        "word": "予算",
+        "reading": "よさん",
+        "ruby": "<ruby>予算<rt>よさん</rt></ruby>",
+        "meaning_id": "anggaran / budget",
+        "sentence_ruby": "<ruby>予算<rt>よさん</rt></ruby>の<ruby>範囲内<rt>はんいない</rt></ruby>で<ruby>進<rt>すす</rt></ruby>めます。",
+        "sentence_id": "Kita lanjutkan dalam batas anggaran."
+      }
+    ]
+  },
+  {
+    "char": "相",
+    "grade": 3,
+    "school_tier": "SD-3",
+    "jlpt": "N3",
+    "strokes": 9,
+    "onyomi": [
+      "ソウ",
+      "ショウ"
+    ],
+    "kunyomi": [
+      "あい-"
+    ],
+    "meanings_id": [
+      "saling",
+      "konsultasi",
+      "mitra"
+    ],
+    "meanings_en": [
+      "inter-",
+      "mutual",
+      "together",
+      "counselor"
+    ],
+    "tags": [
+      "business",
+      "horenso"
+    ],
+    "examples": [
+      {
+        "word": "相談",
+        "reading": "そうだん",
+        "ruby": "<ruby>相談<rt>そうだん</rt></ruby>",
+        "meaning_id": "konsultasi (bagian 'So' dari Hōrensō)",
+        "sentence_ruby": "<ruby>少<rt>すこ</rt></ruby>しご<ruby>相談<rt>そうだん</rt></ruby>があるのですが、よろしいでしょうか。",
+        "sentence_id": "Ada hal yang ingin saya konsultasikan sebentar, apakah Anda berkenan?"
+      }
+    ]
+  },
+  {
+    "char": "談",
+    "grade": 3,
+    "school_tier": "SD-3",
+    "jlpt": "N3",
+    "strokes": 15,
+    "onyomi": [
+      "ダン"
+    ],
+    "kunyomi": [],
+    "meanings_id": [
+      "berdiskusi",
+      "berbincang"
+    ],
+    "meanings_en": [
+      "discuss",
+      "talk"
+    ],
+    "tags": [
+      "business",
+      "horenso"
+    ],
+    "examples": [
+      {
+        "word": "商談",
+        "reading": "しょうだん",
+        "ruby": "<ruby>商談<rt>しょうだん</rt></ruby>",
+        "meaning_id": "negosiasi bisnis",
+        "sentence_ruby": "<ruby>午後<rt>ごご</rt></ruby>から<ruby>顧客<rt>こきゃく</rt></ruby>との<ruby>商談<rt>しょうだん</rt></ruby>があります。",
+        "sentence_id": "Mulai siang nanti ada negosiasi bisnis dengan klien."
+      }
+    ]
+  },
+  {
+    "char": "部",
+    "grade": 3,
+    "school_tier": "SD-3",
+    "jlpt": "N3",
+    "strokes": 11,
+    "onyomi": [
+      "ブ"
+    ],
+    "kunyomi": [],
+    "meanings_id": [
+      "bagian",
+      "departemen",
+      "divisi"
+    ],
+    "meanings_en": [
+      "section",
+      "bureau",
+      "dept",
+      "part"
+    ],
+    "tags": [
+      "business"
+    ],
+    "examples": [
+      {
+        "word": "営業部",
+        "reading": "えいぎょうぶ",
+        "ruby": "<ruby>営業部<rt>えいぎょうぶ</rt></ruby>",
+        "meaning_id": "departemen penjualan",
+        "sentence_ruby": "<ruby>営業部<rt>えいぎょうぶ</rt></ruby>の<ruby>佐藤<rt>さとう</rt></ruby>と<ruby>申<rt>もう</rt></ruby>します。",
+        "sentence_id": "Nama saya Sato dari Departemen Penjualan."
+      }
+    ]
+  },
+  {
+    "char": "安",
+    "grade": 3,
+    "school_tier": "SD-3",
+    "jlpt": "N4",
+    "strokes": 6,
+    "onyomi": [
+      "アン"
+    ],
+    "kunyomi": [
+      "やす.い"
+    ],
+    "meanings_id": [
+      "aman",
+      "tenang",
+      "murah"
+    ],
+    "meanings_en": [
+      "relax",
+      "cheap",
+      "safe",
+      "peaceful"
+    ],
+    "tags": [
+      "core",
+      "business"
+    ],
+    "examples": [
+      {
+        "word": "安全",
+        "reading": "あんぜん",
+        "ruby": "<ruby>安全<rt>あんぜん</rt></ruby>",
+        "meaning_id": "keselamatan / keamanan",
+        "sentence_ruby": "<ruby>安全<rt>あんぜん</rt></ruby><ruby>第一<rt>だいいち</rt></ruby>で<ruby>作業<rt>さぎょう</rt></ruby>します。",
+        "sentence_id": "Kami bekerja dengan mengutamakan keselamatan."
+      }
+    ]
+  },
+  {
+    "char": "全",
+    "grade": 3,
+    "school_tier": "SD-3",
+    "jlpt": "N3",
+    "strokes": 6,
+    "onyomi": [
+      "ゼン"
+    ],
+    "kunyomi": [
+      "まった.く",
+      "すべ.て"
+    ],
+    "meanings_id": [
+      "seluruh",
+      "semua",
+      "sempurna"
+    ],
+    "meanings_en": [
+      "whole",
+      "entire",
+      "all",
+      "complete"
+    ],
+    "tags": [
+      "business"
+    ],
+    "examples": [
+      {
+        "word": "全員",
+        "reading": "ぜんいん",
+        "ruby": "<ruby>全員<rt>ぜんいん</rt></ruby>",
+        "meaning_id": "seluruh anggota",
+        "sentence_ruby": "<ruby>全員<rt>ぜんいん</rt></ruby>の<ruby>同意<rt>どうい</rt></ruby>を<ruby>得<rt>え</rt></ruby>ました。",
+        "sentence_id": "Kami sudah mendapatkan persetujuan seluruh anggota."
+      }
+    ]
+  },
+  {
+    "char": "品",
+    "grade": 3,
+    "school_tier": "SD-3",
+    "jlpt": "N4",
+    "strokes": 9,
+    "onyomi": [
+      "ヒン",
+      "ホン"
+    ],
+    "kunyomi": [
+      "しな"
+    ],
+    "meanings_id": [
+      "barang",
+      "produk",
+      "kualitas"
+    ],
+    "meanings_en": [
+      "goods",
+      "refinement",
+      "dignity",
+      "article"
+    ],
+    "tags": [
+      "business"
+    ],
+    "examples": [
+      {
+        "word": "品質",
+        "reading": "ひんしつ",
+        "ruby": "<ruby>品質<rt>ひんしつ</rt></ruby>",
+        "meaning_id": "kualitas produk",
+        "sentence_ruby": "<ruby>品質<rt>ひんしつ</rt></ruby><ruby>管理<rt>かんり</rt></ruby>を<ruby>徹底<rt>てってい</rt></ruby>しています。",
+        "sentence_id": "Kami menerapkan kontrol kualitas secara ketat."
+      }
+    ]
+  },
+  {
+    "char": "問",
+    "grade": 3,
+    "school_tier": "SD-3",
+    "jlpt": "N4",
+    "strokes": 11,
+    "onyomi": [
+      "モン"
+    ],
+    "kunyomi": [
+      "と.う",
+      "と.い"
+    ],
+    "meanings_id": [
+      "pertanyaan",
+      "masalah"
+    ],
+    "meanings_en": [
+      "question",
+      "ask",
+      "problem"
+    ],
+    "tags": [
+      "core",
+      "business"
+    ],
+    "examples": [
+      {
+        "word": "問題",
+        "reading": "もんだい",
+        "ruby": "<ruby>問題<rt>もんだい</rt></ruby>",
+        "meaning_id": "masalah / soal",
+        "sentence_ruby": "<ruby>問題<rt>もんだい</rt></ruby>の<ruby>原因<rt>げんいん</rt></ruby>を<ruby>調査<rt>ちょうさ</rt></ruby>しています。",
+        "sentence_id": "Kami sedang menyelidiki penyebab masalahnya."
+      }
+    ]
+  },
+  {
+    "char": "題",
+    "grade": 3,
+    "school_tier": "SD-3",
+    "jlpt": "N4",
+    "strokes": 18,
+    "onyomi": [
+      "ダイ"
+    ],
+    "kunyomi": [],
+    "meanings_id": [
+      "topik",
+      "judul",
+      "tema"
+    ],
+    "meanings_en": [
+      "topic",
+      "subject"
+    ],
+    "tags": [
+      "core",
+      "business"
+    ],
+    "examples": [
+      {
+        "word": "課題",
+        "reading": "かだい",
+        "ruby": "<ruby>課題<rt>かだい</rt></ruby>",
+        "meaning_id": "tantangan / tugas",
+        "sentence_ruby": "<ruby>今後<rt>こんご</rt></ruby>の<ruby>課題<rt>かだい</rt></ruby>を<ruby>整理<rt>せいり</rt></ruby>します。",
+        "sentence_id": "Saya merangkum tantangan untuk ke depannya."
+      }
+    ]
+  },
+  {
+    "char": "申",
+    "grade": 3,
+    "school_tier": "SD-3",
+    "jlpt": "N3",
+    "strokes": 5,
+    "onyomi": [
+      "シン"
+    ],
+    "kunyomi": [
+      "もう.す"
+    ],
+    "meanings_id": [
+      "menyatakan (Kenjōgo)",
+      "mengajukan"
+    ],
+    "meanings_en": [
+      "have the honor to",
+      "say (humble)"
+    ],
+    "tags": [
+      "business",
+      "keigo"
+    ],
+    "examples": [
+      {
+        "word": "申し訳ございません",
+        "reading": "もうしわけございません",
+        "ruby": "<ruby>申<rt>もう</rt></ruby>し<ruby>訳<rt>わけ</rt></ruby>ございません",
+        "meaning_id": "mohon maaf sebesar-besarnya (sangat formal)",
+        "sentence_ruby": "お<ruby>待<rt>ま</rt></ruby>たせして<ruby>申<rt>もう</rt></ruby>し<ruby>訳<rt>わけ</rt></ruby>ございません。",
+        "sentence_id": "Mohon maaf telah membuat Anda menunggu."
+      }
+    ]
+  },
+  {
+    "char": "進",
+    "grade": 3,
+    "school_tier": "SD-3",
+    "jlpt": "N3",
+    "strokes": 11,
+    "onyomi": [
+      "シン"
+    ],
+    "kunyomi": [
+      "すす.む",
+      "すす.める"
+    ],
+    "meanings_id": [
+      "maju",
+      "berkembang",
+      "melanjutkan"
+    ],
+    "meanings_en": [
+      "advance",
+      "proceed",
+      "progress"
+    ],
+    "tags": [
+      "business"
+    ],
+    "examples": [
+      {
+        "word": "進捗",
+        "reading": "しんちょく",
+        "ruby": "<ruby>進捗<rt>しんちょく</rt></ruby>",
+        "meaning_id": "progres / kemajuan",
+        "sentence_ruby": "<ruby>進捗<rt>しんちょく</rt></ruby><ruby>状況<rt>じょうきょう</rt></ruby>をご<ruby>報告<rt>ほうこく</rt></ruby>いたします。",
+        "sentence_id": "Saya ingin melaporkan situasi progres terkini."
+      }
+    ]
+  },
+  {
+    "char": "連",
+    "grade": 4,
+    "school_tier": "SD-4",
+    "jlpt": "N3",
+    "strokes": 10,
+    "onyomi": [
+      "レン"
+    ],
+    "kunyomi": [
+      "つら.なる",
+      "つ.れる"
+    ],
+    "meanings_id": [
+      "menghubungkan",
+      "berantai",
+      "mengajak"
+    ],
+    "meanings_en": [
+      "take along",
+      "lead",
+      "join",
+      "connect"
+    ],
+    "tags": [
+      "business",
+      "horenso"
+    ],
+    "examples": [
+      {
+        "word": "連絡",
+        "reading": "れんらく",
+        "ruby": "<ruby>連絡<rt>れんらく</rt></ruby>",
+        "meaning_id": "kontak / memberi kabar ('Ren' dari Hōrensō)",
+        "sentence_ruby": "ご<ruby>連絡<rt>れんらく</rt></ruby>ありがとうございます。",
+        "sentence_id": "Terima kasih telah menghubungi kami."
+      }
+    ]
+  },
+  {
+    "char": "議",
+    "grade": 4,
+    "school_tier": "SD-4",
+    "jlpt": "N3",
+    "strokes": 20,
+    "onyomi": [
+      "ギ"
+    ],
+    "kunyomi": [],
+    "meanings_id": [
+      "musyawarah",
+      "rapat",
+      "diskusi"
+    ],
+    "meanings_en": [
+      "deliberation",
+      "consultation",
+      "debate"
+    ],
+    "tags": [
+      "business"
+    ],
+    "examples": [
+      {
+        "word": "議題",
+        "reading": "ぎだい",
+        "ruby": "<ruby>議題<rt>ぎだい</rt></ruby>",
+        "meaning_id": "agenda rapat",
+        "sentence_ruby": "<ruby>本日<rt>ほんじつ</rt></ruby>の<ruby>議題<rt>ぎだい</rt></ruby>は3<ruby>点<rt>てん</rt></ruby>ございます。",
+        "sentence_id": "Agenda rapat hari ini ada 3 poin."
+      }
+    ]
+  },
+  {
+    "char": "料",
+    "grade": 4,
+    "school_tier": "SD-4",
+    "jlpt": "N4",
+    "strokes": 10,
+    "onyomi": [
+      "リョウ"
+    ],
+    "kunyomi": [],
+    "meanings_id": [
+      "bahan",
+      "biaya",
+      "tarif"
+    ],
+    "meanings_en": [
+      "fee",
+      "materials"
+    ],
+    "tags": [
+      "business"
+    ],
+    "examples": [
+      {
+        "word": "資料",
+        "reading": "しりょう",
+        "ruby": "<ruby>資料<rt>しりょう</rt></ruby>",
+        "meaning_id": "dokumen / materi presentasi",
+        "sentence_ruby": "<ruby>会議<rt>かいぎ</rt></ruby><ruby>資料<rt>しりょう</rt></ruby>を<ruby>添付<rt>てんぷ</rt></ruby>いたしました。",
+        "sentence_id": "Saya telah melampirkan materi rapat."
+      }
+    ]
+  },
+  {
+    "char": "課",
+    "grade": 4,
+    "school_tier": "SD-4",
+    "jlpt": "N2",
+    "strokes": 15,
+    "onyomi": [
+      "カ"
+    ],
+    "kunyomi": [],
+    "meanings_id": [
+      "seksi / divisi",
+      "bab pelajaran"
+    ],
+    "meanings_en": [
+      "chapter",
+      "lesson",
+      "section",
+      "department"
+    ],
+    "tags": [
+      "business"
+    ],
+    "examples": [
+      {
+        "word": "課長",
+        "reading": "かちょう",
+        "ruby": "<ruby>課長<rt>かちょう</rt></ruby>",
+        "meaning_id": "kepala seksi / section manager",
+        "sentence_ruby": "<ruby>課長<rt>かちょう</rt></ruby>の<ruby>承認<rt>しょうにん</rt></ruby>をいただきました。",
+        "sentence_id": "Saya telah menerima persetujuan dari Kepala Seksi."
+      }
+    ]
+  },
+  {
+    "char": "改",
+    "grade": 4,
+    "school_tier": "SD-4",
+    "jlpt": "N2",
+    "strokes": 7,
+    "onyomi": [
+      "カイ"
+    ],
+    "kunyomi": [
+      "あらた.める",
+      "あらた.まる"
+    ],
+    "meanings_id": [
+      "memperbaiki",
+      "mengubah",
+      "memperbarui"
+    ],
+    "meanings_en": [
+      "reformation",
+      "change",
+      "modify",
+      "mend"
+    ],
+    "tags": [
+      "business"
+    ],
+    "examples": [
+      {
+        "word": "改善",
+        "reading": "かいぜん",
+        "ruby": "<ruby>改善<rt>かいぜん</rt></ruby>",
+        "meaning_id": "perbaikan berkelanjutan (Kaizen)",
+        "sentence_ruby": "<ruby>業務<rt>ぎょうむ</rt></ruby>フローの<ruby>改善<rt>かいぜん</rt></ruby>を<ruby>提案<rt>ていあん</rt></ruby>します。",
+        "sentence_id": "Saya mengusulkan perbaikan alur kerja."
+      }
+    ]
+  },
+  {
+    "char": "要",
+    "grade": 4,
+    "school_tier": "SD-4",
+    "jlpt": "N3",
+    "strokes": 9,
+    "onyomi": [
+      "ヨウ"
+    ],
+    "kunyomi": [
+      "い.る",
+      "かなめ"
+    ],
+    "meanings_id": [
+      "perlu",
+      "inti",
+      "penting"
+    ],
+    "meanings_en": [
+      "need",
+      "main point",
+      "essence"
+    ],
+    "tags": [
+      "business"
+    ],
+    "examples": [
+      {
+        "word": "重要",
+        "reading": "じゅうよう",
+        "ruby": "<ruby>重要<rt>じゅうよう</rt></ruby>",
+        "meaning_id": "sangat penting",
+        "sentence_ruby": "<ruby>重要<rt>じゅうよう</rt></ruby>な<ruby>点<rt>てん</rt></ruby>を<ruby>先<rt>さき</rt></ruby>に<ruby>共有<rt>きょうゆう</rt></ruby>します。",
+        "sentence_id": "Saya bagikan poin pentingnya terlebih dahulu."
+      }
+    ]
+  },
+  {
+    "char": "願",
+    "grade": 4,
+    "school_tier": "SD-4",
+    "jlpt": "N3",
+    "strokes": 19,
+    "onyomi": [
+      "ガン"
+    ],
+    "kunyomi": [
+      "ねが.う"
+    ],
+    "meanings_id": [
+      "memohon",
+      "berharap"
+    ],
+    "meanings_en": [
+      "petition",
+      "request",
+      "vow",
+      "wish"
+    ],
+    "tags": [
+      "business",
+      "keigo"
+    ],
+    "examples": [
+      {
+        "word": "お願い",
+        "reading": "おねがい",
+        "ruby": "お<ruby>願<rt>ねが</rt></ruby>い",
+        "meaning_id": "permohonan / tolong",
+        "sentence_ruby": "ご<ruby>確認<rt>かくにん</rt></ruby>のほど、よろしくお<ruby>願<rt>ねが</rt></ruby>いいたします。",
+        "sentence_id": "Mohon berkenan untuk memeriksanya."
+      }
+    ]
+  },
+  {
+    "char": "参",
+    "grade": 4,
+    "school_tier": "SD-4",
+    "jlpt": "N3",
+    "strokes": 8,
+    "onyomi": [
+      "サン"
+    ],
+    "kunyomi": [
+      "まい.る"
+    ],
+    "meanings_id": [
+      "pergi/datang (Kenjōgo)",
+      "berpartisipasi"
+    ],
+    "meanings_en": [
+      "going",
+      "coming (humble)",
+      "participate"
+    ],
+    "tags": [
+      "business",
+      "keigo"
+    ],
+    "examples": [
+      {
+        "word": "参加",
+        "reading": "さんか",
+        "ruby": "<ruby>参加<rt>さんか</rt></ruby>",
+        "meaning_id": "partisipasi / ikut serta",
+        "sentence_ruby": "<ruby>明日<rt>あした</rt></ruby>の<ruby>会議<rt>かいぎ</rt></ruby>に<ruby>参加<rt>さんか</rt></ruby>いたします。",
+        "sentence_id": "Saya akan ikut serta dalam rapat besok."
+      }
+    ]
+  },
+  {
+    "char": "案",
+    "grade": 4,
+    "school_tier": "SD-4",
+    "jlpt": "N1",
+    "strokes": 10,
+    "onyomi": [
+      "アン"
+    ],
+    "kunyomi": [],
+    "meanings_id": [
+      "usulan",
+      "rencana",
+      "panduan"
+    ],
+    "meanings_en": [
+      "plan",
+      "suggestion",
+      "draft",
+      "idea"
+    ],
+    "tags": [
+      "business"
+    ],
+    "examples": [
+      {
+        "word": "提案",
+        "reading": "ていあん",
+        "ruby": "<ruby>提案<rt>ていあん</rt></ruby>",
+        "meaning_id": "proposal / usulan",
+        "sentence_ruby": "<ruby>新<rt>あたら</rt></ruby>しい<ruby>改善案<rt>かいぜんあん</rt></ruby>をご<ruby>提案<rt>ていあん</rt></ruby>します。",
+        "sentence_id": "Saya ingin mengusulkan rencana perbaikan baru."
+      }
+    ]
+  },
+  {
+    "char": "関",
+    "grade": 4,
+    "school_tier": "SD-4",
+    "jlpt": "N3",
+    "strokes": 14,
+    "onyomi": [
+      "カン"
+    ],
+    "kunyomi": [
+      "せき",
+      "かか.わる"
+    ],
+    "meanings_id": [
+      "hubungan",
+      "terkait",
+      "gerbang"
+    ],
+    "meanings_en": [
+      "connection",
+      "barrier",
+      "involve",
+      "concerning"
+    ],
+    "tags": [
+      "business"
+    ],
+    "examples": [
+      {
+        "word": "関係",
+        "reading": "かんけい",
+        "ruby": "<ruby>関係<rt>かんけい</rt></ruby>",
+        "meaning_id": "hubungan / relasi",
+        "sentence_ruby": "<ruby>関係者<rt>かんけいしゃ</rt></ruby>にメールを<ruby>送信<rt>そうしん</rt></ruby>しました。",
+        "sentence_id": "Saya sudah mengirim email ke pihak-pihak terkait."
+      }
+    ]
+  },
+  {
+    "char": "了",
+    "grade": 8,
+    "school_tier": "SMP-SMA",
+    "jlpt": "N2",
+    "strokes": 2,
+    "onyomi": [
+      "リョウ"
+    ],
+    "kunyomi": [],
+    "meanings_id": [
+      "selesai",
+      "paham / mengerti"
+    ],
+    "meanings_en": [
+      "complete",
+      "finish",
+      "understand"
+    ],
+    "tags": [
+      "business"
+    ],
+    "examples": [
+      {
+        "word": "了承",
+        "reading": "りょうしょう",
+        "ruby": "<ruby>了承<rt>りょうしょう</rt></ruby>",
+        "meaning_id": "persetujuan / pemakluman",
+        "sentence_ruby": "ご<ruby>了承<rt>りょうしょう</rt></ruby>のほど、よろしくお<ruby>願<rt>ねが</rt></ruby>いいたします。",
+        "sentence_id": "Mohon pengertian dan persetujuan Anda."
+      }
+    ]
+  },
+  {
+    "char": "管",
+    "grade": 4,
+    "school_tier": "SD-4",
+    "jlpt": "N2",
+    "strokes": 14,
+    "onyomi": [
+      "カン"
+    ],
+    "kunyomi": [
+      "くだ"
+    ],
+    "meanings_id": [
+      "mengelola",
+      "mengawasi",
+      "pipa"
+    ],
+    "meanings_en": [
+      "pipe",
+      "control",
+      "jurisdiction"
+    ],
+    "tags": [
+      "business"
+    ],
+    "examples": [
+      {
+        "word": "管理",
+        "reading": "かんり",
+        "ruby": "<ruby>管理<rt>かんり</rt></ruby>",
+        "meaning_id": "manajemen / pengelolaan",
+        "sentence_ruby": "<ruby>納期<rt>のうき</rt></ruby>と<ruby>在庫<rt>ざいこ</rt></ruby>を<ruby>管理<rt>かんり</rt></ruby>しています。",
+        "sentence_id": "Saya mengelola tenggat pengiriman dan stok."
+      }
+    ]
+  },
+  {
+    "char": "報",
+    "grade": 5,
+    "school_tier": "SD-5",
+    "jlpt": "N3",
+    "strokes": 12,
+    "onyomi": [
+      "ホウ"
+    ],
+    "kunyomi": [
+      "むく.いる"
+    ],
+    "meanings_id": [
+      "laporan",
+      "berita",
+      "informasi"
+    ],
+    "meanings_en": [
+      "report",
+      "news",
+      "reward"
+    ],
+    "tags": [
+      "business",
+      "horenso"
+    ],
+    "examples": [
+      {
+        "word": "報告",
+        "reading": "ほうこく",
+        "ruby": "<ruby>報告<rt>ほうこく</rt></ruby>",
+        "meaning_id": "laporan ('Hō' dari Hōrensō)",
+        "sentence_ruby": "<ruby>結果<rt>けっか</rt></ruby>をご<ruby>報告<rt>ほうこく</rt></ruby>いたします。",
+        "sentence_id": "Saya ingin melaporkan hasilnya."
+      }
+    ]
+  },
+  {
+    "char": "確",
+    "grade": 5,
+    "school_tier": "SD-5",
+    "jlpt": "N3",
+    "strokes": 15,
+    "onyomi": [
+      "カク"
+    ],
+    "kunyomi": [
+      "たし.か",
+      "たし.かめる"
+    ],
+    "meanings_id": [
+      "pasti",
+      "konfirmasi",
+      "memastikan"
+    ],
+    "meanings_en": [
+      "assurance",
+      "firm",
+      "tight",
+      "confirm"
+    ],
+    "tags": [
+      "business",
+      "horenso"
+    ],
+    "examples": [
+      {
+        "word": "確認",
+        "reading": "かくにん",
+        "ruby": "<ruby>確認<rt>かくにん</rt></ruby>",
+        "meaning_id": "konfirmasi / pengecekan",
+        "sentence_ruby": "スケジュールをご<ruby>確認<rt>かくにん</rt></ruby>ください。",
+        "sentence_id": "Mohon periksa jadwalnya."
+      }
+    ]
+  },
+  {
+    "char": "承",
+    "grade": 5,
+    "school_tier": "SD-5",
+    "jlpt": "N2",
+    "strokes": 8,
+    "onyomi": [
+      "ショウ"
+    ],
+    "kunyomi": [
+      "うけたまわ.る"
+    ],
+    "meanings_id": [
+      "menerima (formal)",
+      "menyetujui",
+      "mengerti"
+    ],
+    "meanings_en": [
+      "acquiesce",
+      "hear",
+      "listen to",
+      "receive"
+    ],
+    "tags": [
+      "business",
+      "keigo"
+    ],
+    "examples": [
+      {
+        "word": "承知いたしました",
+        "reading": "しょうちいたしました",
+        "ruby": "<ruby>承知<rt>しょうち</rt></ruby>いたしました",
+        "meaning_id": "baik, saya mengerti (Kenjōgo formal)",
+        "sentence_ruby": "かしこまりました。<ruby>承知<rt>しょうち</rt></ruby>いたしました。",
+        "sentence_id": "Baik, saya mengerti dan siap laksanakan."
+      }
+    ]
+  },
+  {
+    "char": "応",
+    "grade": 5,
+    "school_tier": "SD-5",
+    "jlpt": "N1",
+    "strokes": 7,
+    "onyomi": [
+      "オウ"
+    ],
+    "kunyomi": [
+      "こた.える"
+    ],
+    "meanings_id": [
+      "menanggapi",
+      "menangani",
+      "sesuai"
+    ],
+    "meanings_en": [
+      "apply",
+      "answer",
+      "yes",
+      "OK",
+      "reply"
+    ],
+    "tags": [
+      "business"
+    ],
+    "examples": [
+      {
+        "word": "対応",
+        "reading": "たいおう",
+        "ruby": "<ruby>対応<rt>たいおう</rt></ruby>",
+        "meaning_id": "penanganan / respons",
+        "sentence_ruby": "<ruby>迅速<rt>じんそく</rt></ruby>に<ruby>対応<rt>たいおう</rt></ruby>いたします。",
+        "sentence_id": "Kami akan menanganinya dengan cepat."
+      }
+    ]
+  },
+  {
+    "char": "提",
+    "grade": 5,
+    "school_tier": "SD-5",
+    "jlpt": "N1",
+    "strokes": 12,
+    "onyomi": [
+      "テイ"
+    ],
+    "kunyomi": [
+      "さ.げる"
+    ],
+    "meanings_id": [
+      "mengajukan",
+      "menyerahkan",
+      "menawarkan"
+    ],
+    "meanings_en": [
+      "propose",
+      "take along",
+      "carry in hand"
+    ],
+    "tags": [
+      "business"
+    ],
+    "examples": [
+      {
+        "word": "提出",
+        "reading": "ていしゅつ",
+        "ruby": "<ruby>提出<rt>ていしゅつ</rt></ruby>",
+        "meaning_id": "penyerahan laporan/dokumen",
+        "sentence_ruby": "15<ruby>時<rt>じ</rt></ruby>までに<ruby>提出<rt>ていしゅつ</rt></ruby>いたします。",
+        "sentence_id": "Saya akan menyerahkannya paling lambat pukul 15.00."
+      }
+    ]
+  },
+  {
+    "char": "資",
+    "grade": 5,
+    "school_tier": "SD-5",
+    "jlpt": "N3",
+    "strokes": 13,
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [],
+    "meanings_id": [
+      "sumber daya",
+      "modal",
+      "data"
+    ],
+    "meanings_en": [
+      "assets",
+      "resources",
+      "capital",
+      "funds",
+      "data"
+    ],
+    "tags": [
+      "business"
+    ],
+    "examples": [
+      {
+        "word": "資料",
+        "reading": "しりょう",
+        "ruby": "<ruby>資料<rt>しりょう</rt></ruby>",
+        "meaning_id": "materi / dokumen",
+        "sentence_ruby": "<ruby>事前<rt>じぜん</rt></ruby>に<ruby>資料<rt>しりょう</rt></ruby>を<ruby>配布<rt>はいふ</rt></ruby>します。",
+        "sentence_id": "Saya membagikan materi sebelumnya."
+      }
+    ]
+  },
+  {
+    "char": "業",
+    "grade": 3,
+    "school_tier": "SD-3",
+    "jlpt": "N4",
+    "strokes": 13,
+    "onyomi": [
+      "ギョウ",
+      "ゴウ"
+    ],
+    "kunyomi": [
+      "わざ"
+    ],
+    "meanings_id": [
+      "bisnis",
+      "pekerjaan",
+      "industri"
+    ],
+    "meanings_en": [
+      "business",
+      "vocation",
+      "arts",
+      "performance"
+    ],
+    "tags": [
+      "business"
+    ],
+    "examples": [
+      {
+        "word": "業務",
+        "reading": "ぎょうむ",
+        "ruby": "<ruby>業務<rt>ぎょうむ</rt></ruby>",
+        "meaning_id": "tugas operasional / pekerjaan kantor",
+        "sentence_ruby": "<ruby>業務<rt>ぎょうむ</rt></ruby>の<ruby>効率化<rt>こうりつか</rt></ruby>を<ruby>図<rt>はか</rt></ruby>ります。",
+        "sentence_id": "Kami berupaya meningkatkan efisiensi operasional."
+      }
+    ]
+  },
+  {
+    "char": "務",
+    "grade": 5,
+    "school_tier": "SD-5",
+    "jlpt": "N3",
+    "strokes": 11,
+    "onyomi": [
+      "ム"
+    ],
+    "kunyomi": [
+      "つと.める"
+    ],
+    "meanings_id": [
+      "tugas",
+      "kewajiban",
+      "dinas"
+    ],
+    "meanings_en": [
+      "task",
+      "duties"
+    ],
+    "tags": [
+      "business"
+    ],
+    "examples": [
+      {
+        "word": "勤務",
+        "reading": "きんむ",
+        "ruby": "<ruby>勤務<rt>きんむ</rt></ruby>",
+        "meaning_id": "bertugas / jam kerja",
+        "sentence_ruby": "<ruby>在宅<rt>ざいたく</rt></ruby><ruby>勤務<rt>きんむ</rt></ruby>をしております。",
+        "sentence_id": "Saya sedang bekerja dari rumah (WFH)."
+      }
+    ]
+  },
+  {
+    "char": "謝",
+    "grade": 5,
+    "school_tier": "SD-5",
+    "jlpt": "N1",
+    "strokes": 17,
+    "onyomi": [
+      "シャ"
+    ],
+    "kunyomi": [
+      "あやま.る"
+    ],
+    "meanings_id": [
+      "berterima kasih",
+      "meminta maaf"
+    ],
+    "meanings_en": [
+      "apologize",
+      "thank",
+      "refuse"
+    ],
+    "tags": [
+      "business",
+      "keigo"
+    ],
+    "examples": [
+      {
+        "word": "感謝",
+        "reading": "かんしゃ",
+        "ruby": "<ruby>感謝<rt>かんしゃ</rt></ruby>",
+        "meaning_id": "rasa terima kasih",
+        "sentence_ruby": "いつもご<ruby>協力<rt>きょうりょく</rt></ruby>いただき<ruby>感謝<rt>かんしゃ</rt></ruby>しております。",
+        "sentence_id": "Saya sangat berterima kasih atas kerja sama Anda selama ini."
+      }
+    ]
+  },
+  {
+    "char": "罪",
+    "grade": 5,
+    "school_tier": "SD-5",
+    "jlpt": "N3",
+    "strokes": 13,
+    "onyomi": [
+      "ザイ"
+    ],
+    "kunyomi": [
+      "つみ"
+    ],
+    "meanings_id": [
+      "kesalahan",
+      "dosa",
+      "pelanggaran"
+    ],
+    "meanings_en": [
+      "guilt",
+      "sin",
+      "crime",
+      "fault"
+    ],
+    "tags": [
+      "business"
+    ],
+    "examples": [
+      {
+        "word": "謝罪",
+        "reading": "しゃざい",
+        "ruby": "<ruby>謝罪<rt>しゃざい</rt></ruby>",
+        "meaning_id": "permintaan maaf resmi",
+        "sentence_ruby": "<ruby>不手際<rt>ふてぎわ</rt></ruby>について<ruby>深<rt>ふか</rt></ruby>く<ruby>謝罪<rt>しゃざい</rt></ruby>いたします。",
+        "sentence_id": "Kami memohon maaf sedalam-dalamnya atas keteledoran tersebut."
+      }
+    ]
+  },
+  {
+    "char": "質",
+    "grade": 5,
+    "school_tier": "SD-5",
+    "jlpt": "N4",
+    "strokes": 15,
+    "onyomi": [
+      "シツ",
+      "シチ"
+    ],
+    "kunyomi": [],
+    "meanings_id": [
+      "kualitas",
+      "sifat",
+      "pertanyaan"
+    ],
+    "meanings_en": [
+      "substance",
+      "quality",
+      "matter"
+    ],
+    "tags": [
+      "business"
+    ],
+    "examples": [
+      {
+        "word": "質問",
+        "reading": "しつもん",
+        "ruby": "<ruby>質問<rt>しつもん</rt></ruby>",
+        "meaning_id": "pertanyaan",
+        "sentence_ruby": "ご<ruby>質問<rt>しつもん</rt></ruby>はございますでしょうか。",
+        "sentence_id": "Apakah ada pertanyaan?"
+      }
+    ]
+  },
+  {
+    "char": "因",
+    "grade": 5,
+    "school_tier": "SD-5",
+    "jlpt": "N3",
+    "strokes": 6,
+    "onyomi": [
+      "イン"
+    ],
+    "kunyomi": [
+      "よ.る"
+    ],
+    "meanings_id": [
+      "penyebab",
+      "faktor"
+    ],
+    "meanings_en": [
+      "cause",
+      "factor",
+      "be associated with"
+    ],
+    "tags": [
+      "business"
+    ],
+    "examples": [
+      {
+        "word": "原因",
+        "reading": "げんいん",
+        "ruby": "<ruby>原因<rt>げんいん</rt></ruby>",
+        "meaning_id": "akar penyebab",
+        "sentence_ruby": "<ruby>不具合<rt>ふぐあい</rt></ruby>の<ruby>原因<rt>げんいん</rt></ruby>を<ruby>特定<rt>とくてい</rt></ruby>しました。",
+        "sentence_id": "Kami sudah mengidentifikasi penyebab gangguan tersebut."
+      }
+    ]
+  },
+  {
+    "char": "査",
+    "grade": 5,
+    "school_tier": "SD-5",
+    "jlpt": "N2",
+    "strokes": 9,
+    "onyomi": [
+      "サ"
+    ],
+    "kunyomi": [],
+    "meanings_id": [
+      "memeriksa",
+      "menyelidiki",
+      "audit"
+    ],
+    "meanings_en": [
+      "investigate",
+      "inspect"
+    ],
+    "tags": [
+      "business"
+    ],
+    "examples": [
+      {
+        "word": "検査",
+        "reading": "けんさ",
+        "ruby": "<ruby>検査<rt>けんさ</rt></ruby>",
+        "meaning_id": "inspeksi / pemeriksaan",
+        "sentence_ruby": "<ruby>出荷前<rt>しゅっかまえ</rt></ruby>に<ruby>最終<rt>さいしゅう</rt></ruby><ruby>検査<rt>けんさ</rt></ruby>を<ruby>行<rt>おこな</rt></ruby>います。",
+        "sentence_id": "Kami melakukan inspeksi akhir sebelum pengiriman."
+      }
+    ]
+  },
+  {
+    "char": "検",
+    "grade": 5,
+    "school_tier": "SD-5",
+    "jlpt": "N1",
+    "strokes": 12,
+    "onyomi": [
+      "ケン"
+    ],
+    "kunyomi": [],
+    "meanings_id": [
+      "mengecek",
+      "menguji",
+      "mempertimbangkan"
+    ],
+    "meanings_en": [
+      "examination",
+      "investigate"
+    ],
+    "tags": [
+      "business"
+    ],
+    "examples": [
+      {
+        "word": "検討",
+        "reading": "けんとう",
+        "ruby": "<ruby>検討<rt>けんとう</rt></ruby>",
+        "meaning_id": "pertimbangan / pengkajian",
+        "sentence_ruby": "<ruby>社内<rt>しゃない</rt></ruby>で<ruby>前向<rt>まえむ</rt></ruby>きに<ruby>検討<rt>けんとう</rt></ruby>いたします。",
+        "sentence_id": "Kami akan mempertimbangkannya secara positif di internal."
+      }
+    ]
+  },
+  {
+    "char": "修",
+    "grade": 5,
+    "school_tier": "SD-5",
+    "jlpt": "N1",
+    "strokes": 10,
+    "onyomi": [
+      "シュウ",
+      "シュ"
+    ],
+    "kunyomi": [
+      "おさ.める"
+    ],
+    "meanings_id": [
+      "memperbaiki",
+      "revisi",
+      "pelatihan"
+    ],
+    "meanings_en": [
+      "discipline",
+      "conduct oneself well",
+      "repair"
+    ],
+    "tags": [
+      "business"
+    ],
+    "examples": [
+      {
+        "word": "修正",
+        "reading": "しゅうせい",
+        "ruby": "<ruby>修正<rt>しゅうせい</rt></ruby>",
+        "meaning_id": "revisi / koreksi",
+        "sentence_ruby": "<ruby>誤字<rt>ごじ</rt></ruby>を<ruby>修正<rt>しゅうせい</rt></ruby>して<ruby>再送<rt>さいそう</rt></ruby>します。",
+        "sentence_id": "Saya akan merevisi salah ketik dan mengirimkannya ulang."
+      }
+    ]
+  },
+  {
+    "char": "効",
+    "grade": 5,
+    "school_tier": "SD-5",
+    "jlpt": "N2",
+    "strokes": 8,
+    "onyomi": [
+      "コウ"
+    ],
+    "kunyomi": [
+      "き.く"
+    ],
+    "meanings_id": [
+      "efek",
+      "manfaat",
+      "efisiensi"
+    ],
+    "meanings_en": [
+      "merit",
+      "efficacy",
+      "efficiency",
+      "benefit"
+    ],
+    "tags": [
+      "business"
+    ],
+    "examples": [
+      {
+        "word": "効率",
+        "reading": "こうりつ",
+        "ruby": "<ruby>効率<rt>こうりつ</rt></ruby>",
+        "meaning_id": "efisiensi",
+        "sentence_ruby": "<ruby>作業<rt>さぎょう</rt></ruby><ruby>効率<rt>こうりつ</rt></ruby>が20%<ruby>向上<rt>こうじょう</rt></ruby>しました。",
+        "sentence_id": "Efisiensi kerja meningkat sebesar 20%."
+      }
+    ]
+  },
+  {
+    "char": "製",
+    "grade": 5,
+    "school_tier": "SD-5",
+    "jlpt": "N1",
+    "strokes": 14,
+    "onyomi": [
+      "セイ"
+    ],
+    "kunyomi": [],
+    "meanings_id": [
+      "manufaktur",
+      "buatan"
+    ],
+    "meanings_en": [
+      "made in...",
+      "manufacture"
+    ],
+    "tags": [
+      "business"
+    ],
+    "examples": [
+      {
+        "word": "製品",
+        "reading": "せいひん",
+        "ruby": "<ruby>製品<rt>せいひん</rt></ruby>",
+        "meaning_id": "produk manufaktur",
+        "sentence_ruby": "<ruby>新製品<rt>しんせいひん</rt></ruby>のテストが<ruby>完了<rt>かんりょう</rt></ruby>しました。",
+        "sentence_id": "Pengujian produk baru telah selesai."
+      }
+    ]
+  },
+  {
+    "char": "認",
+    "grade": 6,
+    "school_tier": "SD-6",
+    "jlpt": "N3",
+    "strokes": 14,
+    "onyomi": [
+      "ニン"
+    ],
+    "kunyomi": [
+      "みと.める"
+    ],
+    "meanings_id": [
+      "mengakui",
+      "menyetujui",
+      "mengenali"
+    ],
+    "meanings_en": [
+      "acknowledge",
+      "witness",
+      "discern",
+      "recognize"
+    ],
+    "tags": [
+      "business",
+      "horenso"
+    ],
+    "examples": [
+      {
+        "word": "承認",
+        "reading": "しょうにん",
+        "ruby": "<ruby>承認<rt>しょうにん</rt></ruby>",
+        "meaning_id": "persetujuan / approval",
+        "sentence_ruby": "<ruby>部長<rt>ぶちょう</rt></ruby>のご<ruby>承認<rt>しょうにん</rt></ruby>をお<ruby>願<rt>ねが</rt></ruby>いいたします。",
+        "sentence_id": "Mohon persetujuan dari Manajer."
+      }
+    ]
+  },
+  {
+    "char": "善",
+    "grade": 6,
+    "school_tier": "SD-6",
+    "jlpt": "N1",
+    "strokes": 12,
+    "onyomi": [
+      "ゼン"
+    ],
+    "kunyomi": [
+      "よ.い"
+    ],
+    "meanings_id": [
+      "baik",
+      "kebajikan",
+      "memperbaiki"
+    ],
+    "meanings_en": [
+      "virtuous",
+      "good",
+      "goodness"
+    ],
+    "tags": [
+      "business"
+    ],
+    "examples": [
+      {
+        "word": "改善",
+        "reading": "かいぜん",
+        "ruby": "<ruby>改善<rt>かいぜん</rt></ruby>",
+        "meaning_id": "perbaikan (Kaizen)",
+        "sentence_ruby": "<ruby>問題点<rt>もんだいてん</rt></ruby>を<ruby>改善<rt>かいぜん</rt></ruby>いたしました。",
+        "sentence_id": "Kami telah memperbaiki poin bermasalah tersebut."
+      }
+    ]
+  },
+  {
+    "char": "拝",
+    "grade": 6,
+    "school_tier": "SD-6",
+    "jlpt": "N2",
+    "strokes": 8,
+    "onyomi": [
+      "ハイ"
+    ],
+    "kunyomi": [
+      "おが.む"
+    ],
+    "meanings_id": [
+      "menghormati",
+      "menerima/melihat (Kenjōgo)"
+    ],
+    "meanings_en": [
+      "worship",
+      "adore",
+      "pray to"
+    ],
+    "tags": [
+      "business",
+      "keigo"
+    ],
+    "examples": [
+      {
+        "word": "拝見",
+        "reading": "はいけん",
+        "ruby": "<ruby>拝見<rt>はいけん</rt></ruby>",
+        "meaning_id": "melihat/membaca (Kenjōgo)",
+        "sentence_ruby": "メールを<ruby>拝見<rt>はいけん</rt></ruby>いたしました。",
+        "sentence_id": "Saya sudah membaca email Anda."
+      }
+    ]
+  },
+  {
+    "char": "納",
+    "grade": 6,
+    "school_tier": "SD-6",
+    "jlpt": "N1",
+    "strokes": 10,
+    "onyomi": [
+      "ノウ",
+      "ナッ",
+      "ナ"
+    ],
+    "kunyomi": [
+      "おさ.める",
+      "おさ.まる"
+    ],
+    "meanings_id": [
+      "menyerahkan",
+      "membayar",
+      "pengiriman"
+    ],
+    "meanings_en": [
+      "settlement",
+      "obtain",
+      "reap",
+      "pay",
+      "supply"
+    ],
+    "tags": [
+      "business"
+    ],
+    "examples": [
+      {
+        "word": "納期",
+        "reading": "のうき",
+        "ruby": "<ruby>納期<rt>のうき</rt></ruby>",
+        "meaning_id": "tenggat pengiriman (delivery date)",
+        "sentence_ruby": "<ruby>納期<rt>のうき</rt></ruby>を<ruby>厳守<rt>げんしゅ</rt></ruby>いたします。",
+        "sentence_id": "Kami akan mematuhi tenggat pengiriman secara ketat."
+      }
+    ]
+  },
+  {
+    "char": "討",
+    "grade": 6,
+    "school_tier": "SD-6",
+    "jlpt": "N1",
+    "strokes": 10,
+    "onyomi": [
+      "トウ"
+    ],
+    "kunyomi": [
+      "う.つ"
+    ],
+    "meanings_id": [
+      "mengkaji",
+      "membahas",
+      "menyerang"
+    ],
+    "meanings_en": [
+      "chastise",
+      "attack",
+      "discuss",
+      "study"
+    ],
+    "tags": [
+      "business"
+    ],
+    "examples": [
+      {
+        "word": "検討",
+        "reading": "けんとう",
+        "ruby": "<ruby>検討<rt>けんとう</rt></ruby>",
+        "meaning_id": "pengkajian / diskusi pertimbangan",
+        "sentence_ruby": "<ruby>条件<rt>じょうけん</rt></ruby>を<ruby>改<rt>あらた</rt></ruby>めて<ruby>検討<rt>けんとう</rt></ruby>します。",
+        "sentence_id": "Kami akan mengkaji ulang persyaratannya."
+      }
+    ]
+  },
+  {
+    "char": "済",
+    "grade": 6,
+    "school_tier": "SD-6",
+    "jlpt": "N3",
+    "strokes": 11,
+    "onyomi": [
+      "サイ",
+      "セイ"
+    ],
+    "kunyomi": [
+      "す.む",
+      "す.ます"
+    ],
+    "meanings_id": [
+      "selesai",
+      "ekonomi",
+      "menolong"
+    ],
+    "meanings_en": [
+      "finish",
+      "come to an end",
+      "economy"
+    ],
+    "tags": [
+      "business"
+    ],
+    "examples": [
+      {
+        "word": "経済",
+        "reading": "けいざい",
+        "ruby": "<ruby>経済<rt>けいざい</rt></ruby>",
+        "meaning_id": "ekonomi",
+        "sentence_ruby": "<ruby>支払<rt>しはら</rt></ruby>いは<ruby>既<rt>すで</rt></ruby>に<ruby>済<rt>す</rt></ruby>んでいます。",
+        "sentence_id": "Pembayarannya sudah selesai."
+      }
+    ]
+  },
+  {
+    "char": "訳",
+    "grade": 6,
+    "school_tier": "SD-6",
+    "jlpt": "N1",
+    "strokes": 11,
+    "onyomi": [
+      "ヤク"
+    ],
+    "kunyomi": [
+      "わけ"
+    ],
+    "meanings_id": [
+      "alasan",
+      "terjemahan"
+    ],
+    "meanings_en": [
+      "translate",
+      "reason",
+      "circumstance"
+    ],
+    "tags": [
+      "business",
+      "keigo"
+    ],
+    "examples": [
+      {
+        "word": "翻訳",
+        "reading": "ほんやく",
+        "ruby": "<ruby>翻訳<rt>ほんやく</rt></ruby>",
+        "meaning_id": "terjemahan tertulis",
+        "sentence_ruby": "<ruby>契約書<rt>けいやくしょ</rt></ruby>の<ruby>翻訳<rt>ほんやく</rt></ruby>を<ruby>進<rt>すす</rt></ruby>めています。",
+        "sentence_id": "Saya sedang mengerjakan terjemahan kontrak."
+      }
+    ]
+  },
+  {
+    "char": "存",
+    "grade": 6,
+    "school_tier": "SD-6",
+    "jlpt": "N3",
+    "strokes": 6,
+    "onyomi": [
+      "ソン",
+      "ゾン"
+    ],
+    "kunyomi": [],
+    "meanings_id": [
+      "ada",
+      "mengetahui (Kenjōgo)"
+    ],
+    "meanings_en": [
+      "suppose",
+      "be aware of",
+      "believe",
+      "exist"
+    ],
+    "tags": [
+      "business",
+      "keigo"
+    ],
+    "examples": [
+      {
+        "word": "存じます",
+        "reading": "ぞんじます",
+        "ruby": "<ruby>存<rt>ぞん</rt></ruby>じます",
+        "meaning_id": "mengetahui / berpikir (Kenjōgo sangat sopan)",
+        "sentence_ruby": "<ruby>幸<rt>さいわ</rt></ruby>いに<ruby>存<rt>ぞん</rt></ruby>じます。",
+        "sentence_id": "Saya akan sangat berterima kasih / berbahagia jika demikian."
+      }
+    ]
+  },
+  {
+    "char": "締",
+    "grade": 8,
+    "school_tier": "SMP-SMA",
+    "jlpt": "N1",
+    "strokes": 15,
+    "onyomi": [
+      "テイ"
+    ],
+    "kunyomi": [
+      "し.める",
+      "し.まる"
+    ],
+    "meanings_id": [
+      "mengikat",
+      "menutup",
+      "tenggat"
+    ],
+    "meanings_en": [
+      "tighten",
+      "tie",
+      "shut",
+      "deadline"
+    ],
+    "tags": [
+      "business"
+    ],
+    "examples": [
+      {
+        "word": "締切",
+        "reading": "しめきり",
+        "ruby": "<ruby>締切<rt>しめきり</rt></ruby>",
+        "meaning_id": "batas waktu / deadline",
+        "sentence_ruby": "<ruby>提出<rt>ていしゅつ</rt></ruby>の<ruby>締切<rt>しめきり</rt></ruby>は<ruby>金曜日<rt>きんようび</rt></ruby>です。",
+        "sentence_id": "Tenggat pengumpulannya adalah hari Jumat."
+      }
+    ]
+  },
+  {
+    "char": "依",
+    "grade": 8,
+    "school_tier": "SMP-SMA",
+    "jlpt": "N2",
+    "strokes": 8,
+    "onyomi": [
+      "イ",
+      "エ"
+    ],
+    "kunyomi": [],
+    "meanings_id": [
+      "meminta",
+      "bergantung"
+    ],
+    "meanings_en": [
+      "reliant",
+      "depend on",
+      "request"
+    ],
+    "tags": [
+      "business"
+    ],
+    "examples": [
+      {
+        "word": "依頼",
+        "reading": "いらい",
+        "ruby": "<ruby>依頼<rt>いらい</rt></ruby>",
+        "meaning_id": "permintaan tugas / request",
+        "sentence_ruby": "<ruby>修正<rt>しゅうせい</rt></ruby>のご<ruby>依頼<rt>いらい</rt></ruby>を<ruby>受<rt>う</rt></ruby>けました。",
+        "sentence_id": "Saya telah menerima permintaan revisi."
+      }
+    ]
+  },
+  {
+    "char": "頼",
+    "grade": 8,
+    "school_tier": "SMP-SMA",
+    "jlpt": "N3",
+    "strokes": 16,
+    "onyomi": [
+      "ライ"
+    ],
+    "kunyomi": [
+      "たの.む",
+      "たよ.る"
+    ],
+    "meanings_id": [
+      "memohon",
+      "mengandalkan"
+    ],
+    "meanings_en": [
+      "trust",
+      "request"
+    ],
+    "tags": [
+      "business"
+    ],
+    "examples": [
+      {
+        "word": "信頼",
+        "reading": "しんらい",
+        "ruby": "<ruby>信頼<rt>しんらい</rt></ruby>",
+        "meaning_id": "kepercayaan",
+        "sentence_ruby": "<ruby>顧客<rt>こきゃく</rt></ruby>との<ruby>信頼<rt>しんらい</rt></ruby><ruby>関係<rt>かんけい</rt></ruby>を<ruby>築<rt>きず</rt></ruby>きます。",
+        "sentence_id": "Kami membangun hubungan kepercayaan dengan klien."
+      }
+    ]
+  },
+  {
+    "char": "絡",
+    "grade": 8,
+    "school_tier": "SMP-SMA",
+    "jlpt": "N2",
+    "strokes": 12,
+    "onyomi": [
+      "ラク"
+    ],
+    "kunyomi": [
+      "から.む",
+      "から.まる"
+    ],
+    "meanings_id": [
+      "menghubungkan",
+      "terkait"
+    ],
+    "meanings_en": [
+      "entwine",
+      "coil around",
+      "get caught in"
+    ],
+    "tags": [
+      "business",
+      "horenso"
+    ],
+    "examples": [
+      {
+        "word": "連絡",
+        "reading": "れんらく",
+        "ruby": "<ruby>連絡<rt>れんらく</rt></ruby>",
+        "meaning_id": "kontak / kabar",
+        "sentence_ruby": "<ruby>詳細<rt>しょうさい</rt></ruby>は<ruby>追<rt>お</rt></ruby>ってご<ruby>連絡<rt>れんらく</rt></ruby>いたします。",
+        "sentence_id": "Detailnya akan saya hubungi kembali nanti."
+      }
+    ]
+  },
+  {
+    "char": "遅",
+    "grade": 8,
+    "school_tier": "SMP-SMA",
+    "jlpt": "N3",
+    "strokes": 12,
+    "onyomi": [
+      "チ"
+    ],
+    "kunyomi": [
+      "おく.れる",
+      "おそ.い"
+    ],
+    "meanings_id": [
+      "terlambat",
+      "lambat"
+    ],
+    "meanings_en": [
+      "slow",
+      "late",
+      "back",
+      "later"
+    ],
+    "tags": [
+      "business"
+    ],
+    "examples": [
+      {
+        "word": "遅延",
+        "reading": "ちえん",
+        "ruby": "<ruby>遅延<rt>ちえん</rt></ruby>",
+        "meaning_id": "keterlambatan / delay",
+        "sentence_ruby": "<ruby>配送<rt>はいそう</rt></ruby>に<ruby>遅延<rt>ちえん</rt></ruby>が<ruby>発生<rt>はっせい</rt></ruby>しております。",
+        "sentence_id": "Saat ini terjadi keterlambatan pada pengiriman."
+      }
+    ]
+  },
+  {
+    "char": "延",
+    "grade": 6,
+    "school_tier": "SD-6",
+    "jlpt": "N2",
+    "strokes": 8,
+    "onyomi": [
+      "エン"
+    ],
+    "kunyomi": [
+      "の.びる",
+      "の.ばす"
+    ],
+    "meanings_id": [
+      "memperpanjang",
+      "menunda"
+    ],
+    "meanings_en": [
+      "prolong",
+      "stretching"
+    ],
+    "tags": [
+      "business"
+    ],
+    "examples": [
+      {
+        "word": "延期",
+        "reading": "えんき",
+        "ruby": "<ruby>延期<rt>えんき</rt></ruby>",
+        "meaning_id": "penundaan jadwal",
+        "sentence_ruby": "<ruby>会議<rt>かいぎ</rt></ruby>を<ruby>来週<rt>らいしゅう</rt></ruby>に<ruby>延期<rt>えんき</rt></ruby>いたしました。",
+        "sentence_id": "Rapat telah ditunda ke minggu depan."
+      }
+    ]
+  },
+  {
+    "char": "伺",
+    "grade": 8,
+    "school_tier": "SMP-SMA",
+    "jlpt": "N2",
+    "strokes": 7,
+    "onyomi": [
+      "シ"
+    ],
+    "kunyomi": [
+      "うかが.う"
+    ],
+    "meanings_id": [
+      "bertanya / berkunjung (Kenjōgo)"
+    ],
+    "meanings_en": [
+      "pay respects",
+      "visit",
+      "ask",
+      "inquire (humble)"
+    ],
+    "tags": [
+      "business",
+      "keigo"
+    ],
+    "examples": [
+      {
+        "word": "伺う",
+        "reading": "うかがう",
+        "ruby": "<ruby>伺<rt>うかが</rt></ruby>う",
+        "meaning_id": "bertanya / mengunjungi (Kenjōgo)",
+        "sentence_ruby": "<ruby>明日<rt>あした</rt></ruby>14<ruby>時<rt>じ</rt></ruby>に<ruby>御社<rt>おんしゃ</rt></ruby>へ<ruby>伺<rt>うかが</rt></ruby>います。",
+        "sentence_id": "Besok pukul 14.00 saya akan berkunjung ke perusahaan Anda."
+      }
+    ]
+  },
+  {
+    "char": "致",
+    "grade": 8,
+    "school_tier": "SMP-SMA",
+    "jlpt": "N1",
+    "strokes": 10,
+    "onyomi": [
+      "チ"
+    ],
+    "kunyomi": [
+      "いた.す"
+    ],
+    "meanings_id": [
+      "melakukan (Kenjōgo)",
+      "mencapai"
+    ],
+    "meanings_en": [
+      "doth",
+      "do (humble)",
+      "send",
+      "forward"
+    ],
+    "tags": [
+      "business",
+      "keigo"
+    ],
+    "examples": [
+      {
+        "word": "いたします",
+        "reading": "いたします",
+        "ruby": "<ruby>致<rt>いた</rt></ruby>します",
+        "meaning_id": "melakukan (bentuk rendah hati dari します)",
+        "sentence_ruby": "<ruby>確認<rt>かくにん</rt></ruby><ruby>致<rt>いた</rt></ruby>します。",
+        "sentence_id": "Akan segera saya periksa."
+      }
+    ]
+  },
+  {
+    "char": "顧",
+    "grade": 8,
+    "school_tier": "SMP-SMA",
+    "jlpt": "N1",
+    "strokes": 21,
+    "onyomi": [
+      "コ"
+    ],
+    "kunyomi": [
+      "かえり.みる"
+    ],
+    "meanings_id": [
+      "pelanggan",
+      "meninjau kembali"
+    ],
+    "meanings_en": [
+      "look back",
+      "review",
+      "examine oneself",
+      "client"
+    ],
+    "tags": [
+      "business"
+    ],
+    "examples": [
+      {
+        "word": "顧客",
+        "reading": "こきゃく",
+        "ruby": "<ruby>顧客<rt>こきゃく</rt></ruby>",
+        "meaning_id": "pelanggan / klien",
+        "sentence_ruby": "<ruby>顧客<rt>こきゃく</rt></ruby><ruby>満足度<rt>まんぞくど</rt></ruby>を<ruby>高<rt>たか</rt></ruby>めます。",
+        "sentence_id": "Kami meningkatkan kepuasan pelanggan."
+      }
+    ]
+  },
+  {
+    "char": "契",
+    "grade": 8,
+    "school_tier": "SMP-SMA",
+    "jlpt": "N1",
+    "strokes": 9,
+    "onyomi": [
+      "ケイ"
+    ],
+    "kunyomi": [
+      "ちぎ.る"
+    ],
+    "meanings_id": [
+      "kontrak",
+      "janji"
+    ],
+    "meanings_en": [
+      "pledge",
+      "promise",
+      "vow",
+      "contract"
+    ],
+    "tags": [
+      "business"
+    ],
+    "examples": [
+      {
+        "word": "契約",
+        "reading": "けいやく",
+        "ruby": "<ruby>契約<rt>けいやく</rt></ruby>",
+        "meaning_id": "kontrak perjanjian",
+        "sentence_ruby": "<ruby>契約<rt>けいやく</rt></ruby><ruby>内容<rt>ないよう</rt></ruby>をご<ruby>確認<rt>かくにん</rt></ruby>ください。",
+        "sentence_id": "Mohon periksa isi kontraknya."
+      }
+    ]
+  },
+  {
+    "char": "請",
+    "grade": 8,
+    "school_tier": "SMP-SMA",
+    "jlpt": "N1",
+    "strokes": 15,
+    "onyomi": [
+      "セイ",
+      "シン"
+    ],
+    "kunyomi": [
+      "こ.う",
+      "う.ける"
+    ],
+    "meanings_id": [
+      "meminta",
+      "menagih",
+      "menerima"
+    ],
+    "meanings_en": [
+      "solicit",
+      "invite",
+      "ask",
+      "invoice"
+    ],
+    "tags": [
+      "business"
+    ],
+    "examples": [
+      {
+        "word": "請求書",
+        "reading": "せいきゅうしょ",
+        "ruby": "<ruby>請求書<rt>せいきゅうしょ</rt></ruby>",
+        "meaning_id": "faktur / invoice tagihan",
+        "sentence_ruby": "<ruby>請求書<rt>せいきゅうしょ</rt></ruby>を<ruby>発行<rt>はっこう</rt></ruby>いたしました。",
+        "sentence_id": "Saya telah menerbitkan faktur tagihan."
+      }
+    ]
+  },
+  {
+    "char": "評",
+    "grade": 5,
+    "school_tier": "SD-5",
+    "jlpt": "N1",
+    "strokes": 12,
+    "onyomi": [
+      "ヒョウ"
+    ],
+    "kunyomi": [],
+    "meanings_id": [
+      "menilai",
+      "evaluasi",
+      "reputasi"
+    ],
+    "meanings_en": [
+      "evaluate",
+      "criticism",
+      "comment"
+    ],
+    "tags": [
+      "business"
+    ],
+    "examples": [
+      {
+        "word": "評価",
+        "reading": "ひょうか",
+        "ruby": "<ruby>評価<rt>ひょうか</rt></ruby>",
+        "meaning_id": "evaluasi / penilaian",
+        "sentence_ruby": "<ruby>高<rt>たか</rt></ruby>い<ruby>評価<rt>ひょうか</rt></ruby>をいただきました。",
+        "sentence_id": "Kami menerima penilaian yang tinggi."
+      }
+    ]
+  },
+  {
+    "char": "達",
+    "grade": 4,
+    "school_tier": "SD-4",
+    "jlpt": "N3",
+    "strokes": 12,
+    "onyomi": [
+      "タツ"
+    ],
+    "kunyomi": [
+      "-たち"
+    ],
+    "meanings_id": [
+      "mencapai",
+      "ahli",
+      "jamak"
+    ],
+    "meanings_en": [
+      "accomplished",
+      "reach",
+      "arrive",
+      "attain"
+    ],
+    "tags": [
+      "business"
+    ],
+    "examples": [
+      {
+        "word": "達成",
+        "reading": "たっせい",
+        "ruby": "<ruby>達成<rt>たっせい</rt></ruby>",
+        "meaning_id": "pencapaian target",
+        "sentence_ruby": "<ruby>今期<rt>こんき</rt></ruby>の<ruby>目標<rt>もくひょう</rt></ruby>を<ruby>達成<rt>たっせい</rt></ruby>しました。",
+        "sentence_id": "Kami telah mencapai target periode ini."
+      }
+    ]
+  },
+  {
+    "char": "整",
+    "grade": 3,
+    "school_tier": "SD-3",
+    "jlpt": "N1",
+    "strokes": 16,
+    "onyomi": [
+      "セイ"
+    ],
+    "kunyomi": [
+      "ととの.える",
+      "ととの.う"
+    ],
+    "meanings_id": [
+      "mengatur",
+      "menyelaraskan",
+      "merapikan"
+    ],
+    "meanings_en": [
+      "organize",
+      "arranging",
+      "tune",
+      "tone"
+    ],
+    "tags": [
+      "business"
+    ],
+    "examples": [
+      {
+        "word": "調整",
+        "reading": "ちょうせい",
+        "ruby": "<ruby>調整<rt>ちょうせい</rt></ruby>",
+        "meaning_id": "penyesuaian / koordinasi jadwal",
+        "sentence_ruby": "<ruby>日程<rt>にってい</rt></ruby>を<ruby>調整<rt>ちょうせい</rt></ruby>させてください。",
+        "sentence_id": "Izinkan saya menyesuaikan jadwalnya."
+      }
+    ]
+  },
+  {
+    "char": "捗",
+    "grade": 8,
+    "school_tier": "SMP-SMA",
+    "jlpt": "N1",
+    "strokes": 10,
+    "onyomi": [
+      "チョク"
+    ],
+    "kunyomi": [
+      "はかど.る"
+    ],
+    "meanings_id": [
+      "kemajuan pesat",
+      "lancar"
+    ],
+    "meanings_en": [
+      "make progress",
+      "advance"
+    ],
+    "tags": [
+      "business",
+      "horenso"
+    ],
+    "examples": [
+      {
+        "word": "進捗",
+        "reading": "しんちょく",
+        "ruby": "<ruby>進捗<rt>しんちょく</rt></ruby>",
+        "meaning_id": "kemajuan / progres proyek",
+        "sentence_ruby": "<ruby>進捗<rt>しんちょく</rt></ruby>に<ruby>遅<rt>おく</rt></ruby>れはございません。",
+        "sentence_id": "Tidak ada keterlambatan pada progres."
+      }
+    ]
+  },
+  {
+    "char": "懸",
+    "grade": 8,
+    "school_tier": "SMP-SMA",
+    "jlpt": "N1",
+    "strokes": 20,
+    "onyomi": [
+      "ケン",
+      "ケ"
+    ],
+    "kunyomi": [
+      "か.ける"
+    ],
+    "meanings_id": [
+      "menggantung",
+      "kekhawatiran",
+      "bersungguh-sungguh"
+    ],
+    "meanings_en": [
+      "suspend",
+      "hang",
+      "depend",
+      "concern"
+    ],
+    "tags": [
+      "business"
+    ],
+    "examples": [
+      {
+        "word": "懸念",
+        "reading": "けねん",
+        "ruby": "<ruby>懸念<rt>けねん</rt></ruby>",
+        "meaning_id": "kekhawatiran / risiko",
+        "sentence_ruby": "<ruby>納期<rt>のうき</rt></ruby>についての<ruby>懸念<rt>けねん</rt></ruby>を<ruby>共有<rt>きょうゆう</rt></ruby>します。",
+        "sentence_id": "Saya membagikan kekhawatiran terkait tenggat pengiriman."
+      }
+    ]
+  },
+  {
+    "char": "添",
+    "grade": 8,
+    "school_tier": "SMP-SMA",
+    "jlpt": "N1",
+    "strokes": 11,
+    "onyomi": [
+      "テン"
+    ],
+    "kunyomi": [
+      "そ.える",
+      "そ.う"
+    ],
+    "meanings_id": [
+      "melampirkan",
+      "menyertakan"
+    ],
+    "meanings_en": [
+      "annexed",
+      "accompany",
+      "attach"
+    ],
+    "tags": [
+      "business"
+    ],
+    "examples": [
+      {
+        "word": "添付",
+        "reading": "てんぷ",
+        "ruby": "<ruby>添付<rt>てんぷ</rt></ruby>",
+        "meaning_id": "lampiran file (email)",
+        "sentence_ruby": "<ruby>見積書<rt>みつもりしょ</rt></ruby>を<ruby>添付<rt>てんぷ</rt></ruby>いたしました。",
+        "sentence_id": "Saya telah melampirkan dokumen penawaran harga."
+      }
+    ]
+  },
+  {
+    "char": "御",
+    "grade": 8,
+    "school_tier": "SMP-SMA",
+    "jlpt": "N3",
+    "strokes": 12,
+    "onyomi": [
+      "ギョ",
+      "ゴ"
+    ],
+    "kunyomi": [
+      "おん-",
+      "お-"
+    ],
+    "meanings_id": [
+      "awalan hormat (Sonkeigo)",
+      "mengendalikan"
+    ],
+    "meanings_en": [
+      "honorable",
+      "manipulate",
+      "govern"
+    ],
+    "tags": [
+      "business",
+      "keigo"
+    ],
+    "examples": [
+      {
+        "word": "御社",
+        "reading": "おんしゃ",
+        "ruby": "<ruby>御社<rt>おんしゃ</rt></ruby>",
+        "meaning_id": "perusahaan Anda (lisan)",
+        "sentence_ruby": "<ruby>御社<rt>おんしゃ</rt></ruby>のサービスに<ruby>興味<rt>きょうみ</rt></ruby>があります。",
+        "sentence_id": "Saya tertarik dengan layanan perusahaan Anda."
+      }
+    ]
+  },
+  {
+    "char": "貴",
+    "grade": 6,
+    "school_tier": "SD-6",
+    "jlpt": "N1",
+    "strokes": 12,
+    "onyomi": [
+      "キ"
+    ],
+    "kunyomi": [
+      "たっと.い",
+      "とうと.い"
+    ],
+    "meanings_id": [
+      "mulia",
+      "terhormat",
+      "berharga"
+    ],
+    "meanings_en": [
+      "precious",
+      "value",
+      "prize",
+      "esteem"
+    ],
+    "tags": [
+      "business",
+      "keigo"
+    ],
+    "examples": [
+      {
+        "word": "貴社",
+        "reading": "きしゃ",
+        "ruby": "<ruby>貴社<rt>きしゃ</rt></ruby>",
+        "meaning_id": "perusahaan Anda (tertulis/email)",
+        "sentence_ruby": "<ruby>貴社<rt>きしゃ</rt></ruby>ますますご<ruby>清栄<rt>せいえい</rt></ruby>のこととお<ruby>慶<rt>よろこ</rt></ruby>び<ruby>申<rt>もう</rt></ruby>し<ruby>上<rt>あ</rt></ruby>げます。",
+        "sentence_id": "Semoga perusahaan Anda semakin maju dan sejahtera."
+      }
+    ]
+  },
+  {
+    "char": "恐",
+    "grade": 8,
+    "school_tier": "SMP-SMA",
+    "jlpt": "N3",
+    "strokes": 10,
+    "onyomi": [
+      "キョウ"
+    ],
+    "kunyomi": [
+      "おそ.れる",
+      "おそ.ろしい"
+    ],
+    "meanings_id": [
+      "sungkan",
+      "takut",
+      "segan"
+    ],
+    "meanings_en": [
+      "fear",
+      "dread",
+      "awe"
+    ],
+    "tags": [
+      "business",
+      "keigo"
+    ],
+    "examples": [
+      {
+        "word": "恐れ入ります",
+        "reading": "おそれいります",
+        "ruby": "<ruby>恐<rt>おそ</rt></ruby>れ<ruby>入<rt>い</rt></ruby>ります",
+        "meaning_id": "maaf merepotkan / terima kasih banyak (sangat sopan)",
+        "sentence_ruby": "<ruby>恐<rt>おそ</rt></ruby>れ<ruby>入<rt>い</rt></ruby>りますが、お<ruby>名前<rt>なまえ</rt></ruby>を<ruby>伺<rt>うかが</rt></ruby>えますでしょうか。",
+        "sentence_id": "Mohon maaf merepotkan, bolehkah saya menanyakan nama Anda?"
+      }
+    ]
+  }
+]

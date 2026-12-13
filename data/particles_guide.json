@@ -1,0 +1,188 @@
+{
+  "particles": [
+    {
+      "id": "p-wa",
+      "particle": "は (wa)",
+      "role": "Penanda Topik & Kontras",
+      "explanation_id": "Menandai topik kalimat ('mengenai X...') atau membandingkan dua hal secara kontras. Ditulis dengan huruf は tetapi dibaca 'wa'.",
+      "examples": [
+        { "ruby": "<ruby>私<rt>わたし</rt></ruby>はエンジニアです。", "id": "Saya (topiknya: mengenai saya) adalah insinyur." },
+        { "ruby": "<ruby>コーヒー<rt>こーひー</rt></ruby>は<ruby>飲<rt>の</rt></ruby>みますが、お<ruby>茶<rt>ちゃ</rt></ruby>は<ruby>飲<rt>の</rt></ruby>みません。", "id": "Kopi sih saya minum, tapi teh tidak (kontras)." }
+      ]
+    },
+    {
+      "id": "p-ga",
+      "particle": "が (ga)",
+      "role": "Subjek Baru / Fokus / Kemampuan / Suka",
+      "explanation_id": "Menandai subjek yang baru diperkenalkan, informasi fokus di depan kata tanya, serta objek dari sifat/kemampuan/keinginan (好き, わかる, できる, ある/いる).",
+      "examples": [
+        { "ruby": "あ、バスが<ruby>来<rt>き</rt></ruby>ました！", "id": "Eh, busnya (subjek kejadian baru) datang!" },
+        { "ruby": "<ruby>日本語<rt>にほんご</rt></ruby>の<ruby>会話<rt>かいわ</rt></ruby>が<ruby>少<rt>すこ</rt></ruby>しできます。", "id": "Saya bisa sedikit percakapan bahasa Jepang." }
+      ]
+    },
+    {
+      "id": "p-wo",
+      "particle": "を (wo/o)",
+      "role": "Objek Langsung & Titik Lewat/Berangkat",
+      "explanation_id": "Menandai objek langsung dari kata kerja transitif (食べる, 確認する) serta tempat yang dilewati atau ditinggalkan (公園を散歩する, 駅を出る).",
+      "examples": [
+        { "ruby": "<ruby>資料<rt>しりょう</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>します。", "id": "Saya memeriksa dokumen." },
+        { "ruby": "<ruby>毎日<rt>まいにち</rt></ruby>7<ruby>時<rt>じ</rt></ruby>に<ruby>家<rt>いえ</rt></ruby>を<ruby>出<rt>で</rt></ruby>ます。", "id": "Setiap hari saya keluar rumah jam 7." }
+      ]
+    },
+    {
+      "id": "p-ni",
+      "particle": "に (ni)",
+      "role": "Waktu Spesifik / Tujuan / Keberadaan / Penerima",
+      "explanation_id": "Dipakai untuk waktu berangka (7時に, 月曜日に), lokasi keberadaan benda mati/hidup (ある/いる), arah tujuan tiba (会社に行く), dan penerima tindakan (田中さんに渡す).",
+      "examples": [
+        { "ruby": "<ruby>会議<rt>かいぎ</rt></ruby>は10<ruby>時<rt>じ</rt></ruby>に<ruby>始<rt>はじ</rt></ruby>まります。", "id": "Rapat dimulai pukul 10." },
+        { "ruby": "<ruby>机<rt>つくえ</rt></ruby>の<ruby>上<rt>うえ</rt></ruby>にパソコンがあります。", "id": "Ada laptop di atas meja." }
+      ]
+    },
+    {
+      "id": "p-de",
+      "particle": "で (de)",
+      "role": "Lokasi Aksi / Alat / Cara / Alasan / Batas",
+      "explanation_id": "Menandai tempat terjadinya suatu aktivitas (図書館で勉強する), alat/bahasa/transportasi (電車で, 日本語で), bahan, dan batas jumlah/waktu.",
+      "examples": [
+        { "ruby": "<ruby>会議室<rt>かいぎしつ</rt></ruby>で<ruby>打<rt>う</rt></ruby>ち<ruby>合<rt>あ</rt></ruby>わせをします。", "id": "Mengadakan rapat koordinasi di ruang rapat." },
+        { "ruby": "メールで<ruby>連絡<rt>れんらく</rt></ruby>してください。", "id": "Tolong hubungi lewat email." }
+      ]
+    },
+    {
+      "id": "p-e",
+      "particle": "へ (e)",
+      "role": "Arah Pergerakan",
+      "explanation_id": "Menekankan arah menuju tujuan (ke arah X) dengan kata kerja gerak (行く, 来る, 帰る). Ditulis へ namun dibaca 'e'.",
+      "examples": [
+        { "ruby": "<ruby>来月<rt>らいげつ</rt></ruby><ruby>東京<rt>とうきょう</rt></ruby>へ<ruby>出張<rt>しゅっちょう</rt></ruby>します。", "id": "Bulan depan dinas menuju Tokyo." },
+        { "ruby": "そろそろ<ruby>家<rt>いえ</rt></ruby>へ<ruby>帰<rt>かえ</rt></ruby>ります。", "id": "Sebentar lagi saya pulang ke rumah." }
+      ]
+    },
+    {
+      "id": "p-no",
+      "particle": "の (no)",
+      "role": "Kepemilikan / Afiliasi / Modifikator Kata Benda",
+      "explanation_id": "Menghubungkan dua kata benda (kepemilikan, asal, topik) atau menominalkan kata kerja/frasa (読むのが好き).",
+      "examples": [
+        { "ruby": "これは<ruby>営業部<rt>えいぎょうぶ</rt></ruby>の<ruby>資料<rt>しりょう</rt></ruby>です。", "id": "Ini adalah dokumen milik departemen penjualan." },
+        { "ruby": "<ruby>漢字<rt>かんじ</rt></ruby>を<ruby>書<rt>か</rt></ruby>くのが<ruby>楽<rt>たの</rt></ruby>しいです。", "id": "Menulis kanji itu menyenangkan." }
+      ]
+    },
+    {
+      "id": "p-to",
+      "particle": "と (to)",
+      "role": "Daftar Lengkap ('dan') / Bersama / Kutipan",
+      "explanation_id": "Menghubungkan seluruh daftar benda secara tuntas ('A dan B saja'), melakukan aksi bersama orang lain, atau mengutip ucapan/pikiran (〜と思います).",
+      "examples": [
+        { "ruby": "パンと<ruby>卵<rt>たまご</rt></ruby>を<ruby>買<rt>か</rt></ruby>いました。", "id": "Saya membeli roti dan telur (keduanya)." },
+        { "ruby": "<ruby>同僚<rt>どうりょう</rt></ruby>とランチに<ruby>行<rt>い</rt></ruby>きました。", "id": "Saya pergi makan siang bersama rekan kerja." }
+      ]
+    },
+    {
+      "id": "p-mo",
+      "particle": "も (mo)",
+      "role": "Juga / Penekanan Banyak",
+      "explanation_id": "Menggantikan は/が/を untuk arti 'juga', atau digabungkan setelah に/で/へ (にも, でも). Dengan kata tanya + negatif berarti 'tidak ada sama sekali'.",
+      "examples": [
+        { "ruby": "<ruby>佐藤<rt>さとう</rt></ruby>さんも<ruby>参加<rt>さんか</rt></ruby>します。", "id": "Saudara Sato juga ikut berpartisipasi." },
+        { "ruby": "<ruby>今日<rt>きょう</rt></ruby>は<ruby>誰<rt>だれ</rt></ruby>も<ruby>来<rt>き</rt></ruby>ませんでした。", "id": "Hari ini tidak ada siapa pun yang datang." }
+      ]
+    },
+    {
+      "id": "p-karamade",
+      "particle": "から / まで",
+      "role": "Dari (Titik Awal) / Sampai (Batas Akhir)",
+      "explanation_id": "Menyatakan rentang waktu, jarak tempat, atau urutan proses dari awal (から) hingga akhir (まで).",
+      "examples": [
+        { "ruby": "<ruby>仕事<rt>しごと</rt></ruby>は9<ruby>時<rt>じ</rt></ruby>から6<ruby>時<rt>じ</rt></ruby>までです。", "id": "Jam kerja dari pukul 9 sampai pukul 6." },
+        { "ruby": "<ruby>駅<rt>えき</rt></ruby>から<ruby>会社<rt>かいしゃ</rt></ruby>まで<ruby>歩<rt>ある</rt></ruby>いて10<ruby>分<rt>ぷん</rt></ruby>です。", "id": "Dari stasiun ke kantor jalan kaki 10 menit." }
+      ]
+    },
+    {
+      "id": "p-yatoka",
+      "particle": "や / とか",
+      "role": "Daftar Sebagian ('A, B, dan lain-lain')",
+      "explanation_id": "Menyebutkan beberapa contoh secara tidak tuntas (masih ada contoh lain yang tidak disebut). とか lebih kasual dan sering dipakai di percakapan.",
+      "examples": [
+        { "ruby": "<ruby>机<rt>つくえ</rt></ruby>にペンやノートがあります。", "id": "Di meja ada pena, buku catatan, dan lain-lain." },
+        { "ruby": "<ruby>週末<rt>しゅうまつ</rt></ruby>は<ruby>映画<rt>えいが</rt></ruby>とかゲームをします。", "id": "Akhir pekan biasanya nonton film, main game, dsb." }
+      ]
+    },
+    {
+      "id": "p-yori",
+      "particle": "より (yori)",
+      "role": "Perbandingan ('Daripada')",
+      "explanation_id": "Menunjukkan titik pembanding: 'A は B より [Sifat]' berarti 'A lebih [Sifat] daripada B'.",
+      "examples": [
+        { "ruby": "<ruby>電車<rt>でんしゃ</rt></ruby>はバスより<ruby>速<rt>はや</rt></ruby>いです。", "id": "Kereta lebih cepat daripada bus." },
+        { "ruby": "<ruby>昨日<rt>きのう</rt></ruby>より<ruby>今日<rt>きょう</rt></ruby>のほうが<ruby>涼<rt>すず</rt></ruby>しいです。", "id": "Hari ini lebih sejuk daripada kemarin." }
+      ]
+    },
+    {
+      "id": "p-neyo",
+      "particle": "ね / よ / よね",
+      "role": "Partikel Akhir Kalimat (Nuansa Percakapan)",
+      "explanation_id": "ね mencari persetujuan ('kan?'), よ memberi informasi baru atau penegasan ('lho!'), dan よね mengonfirmasi ingatan bersama ('iya kan?').",
+      "examples": [
+        { "ruby": "<ruby>今日<rt>きょう</rt></ruby>は<ruby>暑<rt>あつ</rt></ruby>いですね。", "id": "Hari ini panas ya." },
+        { "ruby": "<ruby>締<rt>し</rt></ruby>め<ruby>切<rt>き</rt></ruby>りは<ruby>明日<rt>あした</rt></ruby>ですよ。", "id": "Tenggatnya besok lho!" }
+      ]
+    }
+  ],
+  "contrasts": [
+    {
+      "id": "c-waga",
+      "title": "は (wa) vs が (ga)",
+      "rule_id": "は memperkenalkan topik umum atau membuat kontras. が menyoroti subjek spesifik (jawaban atas 'siapa/apa?'), kejadian yang baru terlihat, atau subjek dari kata sifat/keadaan.",
+      "pairA": { "label": "は (Topik/Kontras)", "jp": "<ruby>誰<rt>だれ</rt></ruby>もが知る<ruby>山田<rt>やまだ</rt></ruby>さんは<ruby>部長<rt>ぶちょう</rt></ruby>です。", "note": "Membahas Pak Yamada (sudah dikenal) -> jabatannya manajer." },
+      "pairB": { "label": "が (Fokus/Siapa)", "jp": "<ruby>山田<rt>やまだ</rt></ruby>さんが<ruby>部長<rt>ぶちょう</rt></ruby>です。", "note": "Menjawab 'Siapa manajernya?' -> Pak Yamada-lah orangnya!" }
+    },
+    {
+      "id": "c-nide",
+      "title": "に (ni) vs で (de)",
+      "rule_id": "に dipakai untuk KEBERADAAN statis (いる/ある) atau titik hasil/tujuan. で dipakai untuk LOKASI AKSI dinamis di mana suatu kegiatan berlangsung.",
+      "pairA": { "label": "に (Keberadaan Statis)", "jp": "<ruby>田中<rt>たなか</rt></ruby>さんは<ruby>事務室<rt>じむしつ</rt></ruby>にいます。", "note": "Sekadar berada di dalam ruangan (tidak menyebut aksinya)." },
+      "pairB": { "label": "で (Lokasi Aktivitas)", "jp": "<ruby>田中<rt>たなか</rt></ruby>さんは<ruby>事務室<rt>じむしつ</rt></ruby>で<ruby>働<rt>はたら</rt></ruby>いています。", "note": "Melakukan aktivitas bekerja di ruangan itu." }
+    },
+    {
+      "id": "c-nie",
+      "title": "に (ni) vs へ (e)",
+      "rule_id": "Keduanya bisa mengikuti kata kerja gerak (行く/来る/帰る), tetapi へ menyoroti arah perjalanan secara umum, sedangkan に menekankan titik kedatangan/tujuan akhir dan wajib jika bukan gerak.",
+      "pairA": { "label": "に (Tujuan Akhir)", "jp": "9<ruby>時<rt>じ</rt></ruby>に<ruby>空港<rt>くうこう</rt></ruby>に<ruby>着<rt>つ</rt></ruby>きました。", "note": "Tiba tepat di bandara (着く lebih alami dengan に)." },
+      "pairB": { "label": "へ (Arah Perjalanan)", "jp": "<ruby>空港<rt>くうこう</rt></ruby>へ向かっています。", "note": "Sedang menuju ke arah bandara." }
+    },
+    {
+      "id": "c-woga",
+      "title": "を (o) vs が (ga)",
+      "rule_id": "を menandai objek dari aksi sengaja (makan, membaca, membeli). が menandai objek dari kata potensial, suka/benci, punya/perlu, atau kata kerja intransitif (Jidōshi).",
+      "pairA": { "label": "を (Aksi Transitif)", "jp": "<ruby>ドア<rt>どあ</rt></ruby>を<ruby>開<rt>あ</rt></ruby>けます。", "note": "Seseorang sengaja membuka pintu (開ける = Tadōshi)." },
+      "pairB": { "label": "が (Intransitif / Potensial)", "jp": "<ruby>ドア<rt>どあ</rt></ruby>が<ruby>開<rt>あ</rt></ruby>きます。", "note": "Pintunya terbuka sendiri (開く = Jidōshi)." }
+    },
+    {
+      "id": "c-toya",
+      "title": "と (to) vs や (ya)",
+      "rule_id": "と menyebut daftar secara lengkap (hanya A dan B). や hanya mengambil sebagian contoh (A, B, dan benda lain lagi).",
+      "pairA": { "label": "と (Lengkap)", "jp": "かばんに<ruby>鍵<rt>かぎ</rt></ruby>と<ruby>財布<rt>さいふ</rt></ruby>があります。", "note": "Di tas isinya hanya kunci dan dompet." },
+      "pairB": { "label": "や (Sebagian Contoh)", "jp": "かばんに<ruby>鍵<rt>かぎ</rt></ruby>や<ruby>財布<rt>さいふ</rt></ruby>などがあります。", "note": "Ada kunci, dompet, serta barang-barang lain." }
+    }
+  ],
+  "drills": [
+    { "id": "pd-01", "sentence_ruby": "<ruby>図書館<rt>としょかん</rt></ruby>（　）<ruby>日本語<rt>にほんご</rt></ruby>を<ruby>勉強<rt>べんきょう</rt></ruby>します。", "options": ["で", "に", "へ", "を"], "answer_index": 0, "explanation_id": "Belajar adalah aktivitas aktif di suatu tempat → pakai で. (に hanya untuk berada statis; へ untuk arah gerak; を untuk objek langsung)." },
+    { "id": "pd-02", "sentence_ruby": "<ruby>会議室<rt>かいぎしつ</rt></ruby>（　）パソコンが3<ruby>台<rt>だい</rt></ruby>あります。", "options": ["に", "で", "を", "と"], "answer_index": 0, "explanation_id": "ある menyatakan keberadaan statis suatu benda → wajib pakai に. (で salah karena tidak ada aktivitas dilakukan)." },
+    { "id": "pd-03", "sentence_ruby": "すみません、<ruby>日本語<rt>にほんご</rt></ruby>（　）<ruby>少<rt>すこ</rt></ruby>しわかります。", "options": ["が", "を", "で", "へ"], "answer_index": 0, "explanation_id": "Kata kerja keadaan/pemahaman seperti わかる memakai が, bukan を!" },
+    { "id": "pd-04", "sentence_ruby": "<ruby>毎朝<rt>まいあさ</rt></ruby>8<ruby>時<rt>じ</rt></ruby>（　）<ruby>家<rt>いえ</rt></ruby>を出ます。", "options": ["に", "で", "を", "と"], "answer_index": 0, "explanation_id": "Jam spesifik (8時) selalu ditandai dengan partikel に." },
+    { "id": "pd-05", "sentence_ruby": "<ruby>毎朝<rt>まいあさ</rt></ruby>8<ruby>時<rt>じ</rt></ruby>に<ruby>家<rt>いえ</rt></ruby>（　）<ruby>出<rt>で</rt></ruby>ます。", "options": ["を", "に", "で", "から"], "answer_index": 0, "explanation_id": "Kata kerja keluar dari suatu tempat (出る / 降りる) menandai titik keluar dengan を." },
+    { "id": "pd-06", "sentence_ruby": "レポートはメール（　）<ruby>送<rt>おく</rt></ruby>ってもいいですか。", "options": ["で", "に", "を", "が"], "answer_index": 0, "explanation_id": "Alat atau sarana pengiriman (email) ditandai dengan で." },
+    { "id": "pd-07", "sentence_ruby": "<ruby>誰<rt>だれ</rt></ruby>（　）<ruby>会議<rt>かいぎ</rt></ruby>の<ruby>司会<rt>しかい</rt></ruby>をしますか。", "options": ["が", "は", "を", "に"], "answer_index": 0, "explanation_id": "Kata tanya sebagai subjek (誰 / 何) tidak boleh diikuti は, harus memakai が!" },
+    { "id": "pd-08", "sentence_ruby": "<ruby>社長<rt>しゃちょう</rt></ruby>（　）<ruby>書類<rt>しょるい</rt></ruby>を<ruby>渡<rt>わた</rt></ruby>しました。", "options": ["に", "を", "で", "から"], "answer_index": 0, "explanation_id": "Penerima tindakan memberi/menyerahkan (渡す / あげる) ditandai dengan に." },
+    { "id": "pd-09", "sentence_ruby": "<ruby>休<rt>やす</rt></ruby>みは<ruby>読書<rt>どくしょ</rt></ruby>（　）ゲームなどをします。", "options": ["や", "と", "を", "も"], "answer_index": 0, "explanation_id": "Karena ada など (dan lain-lain), daftar tidak tuntas harus memakai や, bukan と." },
+    { "id": "pd-10", "sentence_ruby": "飛行機は<ruby>新幹線<rt>しんかんせん</rt></ruby>（　）<ruby>速<rt>はや</rt></ruby>いです。", "options": ["より", "から", "まで", "ほど"], "answer_index": 0, "explanation_id": "Untuk membandingkan 'lebih cepat daripada Shinkansen' digunakan より." },
+    { "id": "pd-11", "sentence_ruby": "あ、テーブルに<ruby>鍵<rt>かぎ</rt></ruby>（　）<ruby>落<rt>お</rt></ruby>ちていますよ。", "options": ["が", "を", "で", "へ"], "answer_index": 0, "explanation_id": "落ちている adalah keadaan intransitif yang baru terlihat → subjek ditandai が." },
+    { "id": "pd-12", "sentence_ruby": "<ruby>今日<rt>きょう</rt></ruby>は<ruby>雨<rt>あめ</rt></ruby>ですから、どこ（　）<ruby>行<rt>い</rt></ruby>きません。", "options": ["にも", "でも", "へは", "をか"], "answer_index": 0, "explanation_id": "どこ + にも/へも + negatif berarti 'tidak pergi ke mana pun'." },
+    { "id": "pd-13", "sentence_ruby": "<ruby>明後日<rt>あさって</rt></ruby>の<ruby>締<rt>し</rt></ruby>め<ruby>切<rt>き</rt></ruby>り（　）<ruby>提出<rt>ていしゅつ</rt></ruby>してください。", "options": ["までに", "まで", "に", "から"], "answer_index": 0, "explanation_id": "Tenggat waktu paling lambat sebelum suatu titik ('paling lambat tanggal/hari X') menggunakan までに (dibandingkan まで = terus berlangsung sampai X)." },
+    { "id": "pd-14", "sentence_ruby": "この<ruby>漢字<rt>かんじ</rt></ruby>は<ruby>難<rt>むずか</rt></ruby>しいです（　）。", "options": ["ね", "を", "に", "で"], "answer_index": 0, "explanation_id": "ね dipakai di akhir kalimat untuk mencari persetujuan lawan bicara ('sulit ya')." },
+    { "id": "pd-15", "sentence_ruby": "<ruby>鈴木<rt>すずき</rt></ruby>さん（　）プロジェクトについて<ruby>相談<rt>そうだん</rt></ruby>しました。", "options": ["と", "を", "で", "より"], "answer_index": 0, "explanation_id": "Berkonsultasi bersama/dengan seseorang (相談する) ditandai dengan と (atau に jika meminta saran satu arah)." }
+  ]
+}

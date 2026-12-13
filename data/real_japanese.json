@@ -1,0 +1,106 @@
+{
+  "contractions": [
+    {"id":"rn-c-01","textbook_ruby":"〜ている","casual_ruby":"〜てる","meaning_id":"Sedang melakukan / kondisi berlangsung","example_textbook_ruby":"<ruby>今<rt>いま</rt></ruby>、<ruby>資料<rt>しりょう</rt></ruby>を<ruby>見<rt>み</rt></ruby>ています。","example_casual_ruby":"<ruby>今<rt>いま</rt></ruby>、<ruby>資料<rt>しりょう</rt></ruby><ruby>見<rt>み</rt></ruby>てるよ。","example_id":"Sekarang saya sedang melihat dokumennya.","note_id":"Huruf い luluh dalam ucapan cepat. Sangat umum bahkan di obrolan santai rekan kerja sebaya (〜てます)."},
+    {"id":"rn-c-02","textbook_ruby":"〜てしまう","casual_ruby":"〜ちゃう / 〜じゃう","meaning_id":"Selesai tuntas / terlanjur (penyesalan)","example_textbook_ruby":"<ruby>電車<rt>でんしゃ</rt></ruby>に<ruby>傘<rt>かさ</rt></ruby>を<ruby>忘<rt>わす</rt></ruby>れてしまいました。","example_casual_ruby":"<ruby>電車<rt>でんしゃ</rt></ruby>に<ruby>傘<rt>かさ</rt></ruby><ruby>忘<rt>わす</rt></ruby>れちゃった！","example_id":"Payungku ketinggalan di kereta!","note_id":"てしまう → ちゃう, でしまう → じゃう (mis. 飲んでしまう → 飲んじゃう)."},
+    {"id":"rn-c-03","textbook_ruby":"〜なければならない","casual_ruby":"〜なきゃ / 〜なくちゃ","meaning_id":"Harus melakukan ~","example_textbook_ruby":"もう<ruby>帰<rt>かえ</rt></ruby>らなければなりません。","example_casual_ruby":"もう<ruby>帰<rt>かえ</rt></ruby>らなきゃ！","example_id":"Aku harus pulang sekarang!","note_id":"Sering langsung berhenti di なきゃ tanpa ならない karena lawan bicara sudah paham."},
+    {"id":"rn-c-04","textbook_ruby":"〜ておく","casual_ruby":"〜とく / 〜どく","meaning_id":"Melakukan dulu sebagai persiapan","example_textbook_ruby":"<ruby>先<rt>さき</rt></ruby>に<ruby>買<rt>か</rt></ruby>っておきます。","example_casual_ruby":"<ruby>先<rt>さき</rt></ruby>に<ruby>買<rt>か</rt></ruby>っとくね。","example_id":"Aku beli duluan ya.","note_id":"ておく → とく, でおく → どく (mis. 読んでおく → 読んどく)."},
+    {"id":"rn-c-05","textbook_ruby":"〜ではないか","casual_ruby":"〜じゃん","meaning_id":"Bukankah ~ / kan ~ !","example_textbook_ruby":"これ、とても<ruby>良<rt>よ</rt></ruby>いではないですか。","example_casual_ruby":"これ、めっちゃいいじゃん！","example_id":"Ini keren banget kan!","note_id":"Sangat alami dipakai ke teman akrab untuk mencari persetujuan atau memuji."},
+    {"id":"rn-c-06","textbook_ruby":"〜のです / 〜のだ","casual_ruby":"〜んだ / 〜んです","meaning_id":"Memberi penjelasan / alasan","example_textbook_ruby":"<ruby>少<rt>すこ</rt></ruby>し<ruby>調子<rt>ちょうし</rt></ruby>が<ruby>悪<rt>わる</rt></ruby>いのです。","example_casual_ruby":"ちょっと<ruby>調子<rt>ちょうし</rt></ruby><ruby>悪<rt>わる</rt></ruby>いんだよね。","example_id":"Badanku agak kurang enak nih.","note_id":"のです nyaris tidak pernah diucapkan utuh dalam percakapan lisan — gunakan んです (sopan) atau んだ (kasual)."},
+    {"id":"rn-c-07","textbook_ruby":"すごい / とても","casual_ruby":"すげー / めっちゃ","meaning_id":"Hebat / sangat banget","example_textbook_ruby":"<ruby>今日<rt>きょう</rt></ruby>はとても<ruby>暑<rt>あつ</rt></ruby>いですね。","example_casual_ruby":"<ruby>今日<rt>きょう</rt></ruby>めっちゃ<ruby>暑<rt>あつ</rt></ruby>いね！","example_id":"Hari ini panas banget ya!","note_id":"めっちゃ berasal dari dialek Kansai tetapi kini dipakai anak muda seluruh Jepang."},
+    {"id":"rn-c-08","textbook_ruby":"わからない","casual_ruby":"わかんない","meaning_id":"Tidak tahu / tidak paham","example_textbook_ruby":"<ruby>意味<rt>いみ</rt></ruby>がよくわかりません。","example_casual_ruby":"<ruby>意味<rt>いみ</rt></ruby>よくわかんない。","example_id":"Aku kurang paham artinya.","note_id":"Huruf ら sebelum ない sering meluluh menjadi ん (mis. つまらない → つまんない)."},
+    {"id":"rn-c-09","textbook_ruby":"〜かもしれない","casual_ruby":"〜かも","meaning_id":"Mungkin saja ~","example_textbook_ruby":"<ruby>明日<rt>あした</rt></ruby>は<ruby>雨<rt>あめ</rt></ruby>かもしれません。","example_casual_ruby":"<ruby>明日<rt>あした</rt></ruby><ruby>雨<rt>あめ</rt></ruby>かも。","example_id":"Besok mungkin hujan.","note_id":"Singkatan super umum dalam chat dan obrolan sehari-hari."},
+    {"id":"rn-c-10","textbook_ruby":"〜という / 〜と言っていた","casual_ruby":"〜って / 〜って言ってた","meaning_id":"Katanya / yang disebut ~","example_textbook_ruby":"<ruby>田中<rt>たなか</rt></ruby>さんが<ruby>来<rt>く</rt></ruby>ると<ruby>言<rt>い</rt></ruby>っていました。","example_casual_ruby":"<ruby>田中<rt>たなか</rt></ruby>さん<ruby>来<rt>く</rt></ruby>るって言ってたよ。","example_id":"Katanya Tanaka-san mau datang.","note_id":"Partikel kutipan と berubah jadi って dalam ucapan natural."},
+    {"id":"rn-c-11","textbook_ruby":"〜てはいけない","casual_ruby":"〜ちゃダメ","meaning_id":"Tidak boleh ~","example_textbook_ruby":"ここに<ruby>入<rt>はい</rt></ruby>ってはいけません。","example_casual_ruby":"ここ<ruby>入<rt>はい</rt></ruby>っちゃダメだよ。","example_id":"Nggak boleh masuk sini lho.","note_id":"ては → ちゃ, では → じゃ (mis. 飲んではダメ → 飲んじゃダメ)."},
+    {"id":"rn-c-12","textbook_ruby":"〜のですか","casual_ruby":"〜の？","meaning_id":"Menanyakan alasan/situasi (intonasi naik)","example_textbook_ruby":"もう<ruby>帰<rt>かえ</rt></ruby>るのですか。","example_casual_ruby":"もう<ruby>帰<rt>かえ</rt></ruby>るの？","example_id":"Udah mau pulang?","note_id":"Cukup pakai の dengan intonasi naik — terdengar jauh lebih hangat daripada 帰りますか."},
+    {"id":"rn-c-13","textbook_ruby":"それでは","casual_ruby":"じゃあ / じゃ","meaning_id":"Kalau begitu / ya sudah","example_textbook_ruby":"それでは、<ruby>明日<rt>あした</rt></ruby>また<ruby>会<rt>あ</rt></ruby>いましょう。","example_casual_ruby":"じゃあ、また<ruby>明日<rt>あした</rt></ruby>ね！","example_id":"Kalau begitu, sampai ketemu besok ya!","note_id":"それでは dipakai di rapat/pidato, じゃあ dipakai di obrolan biasa."},
+    {"id":"rn-c-14","textbook_ruby":"ところで / というより","casual_ruby":"てか","meaning_id":"Ngomong-ngomong / lagian sih","example_textbook_ruby":"ところで、<ruby>昼<rt>ひる</rt></ruby>ごはんは<ruby>食<rt>た</rt></ruby>べましたか。","example_casual_ruby":"てか、<ruby>昼<rt>ひる</rt></ruby><ruby>食<rt>た</rt></ruby>べた？","example_id":"Eh ngomong-ngomong, udah makan siang belum?","note_id":"Berasal dari というか; sangat sering dipakai untuk pindah topik cepat."},
+    {"id":"rn-c-15","textbook_ruby":"〜てあげる","casual_ruby":"〜てあげるよ / 〜てやる","meaning_id":"Melakukan sesuatu untukmu","example_textbook_ruby":"<ruby>私<rt>わたし</rt></ruby>が<ruby>手伝<rt>てつだ</rt></ruby>ってあげます。","example_casual_ruby":"<ruby>手伝<rt>てつだ</rt></ruby>ってあげるよ！","example_id":"Sini aku bantuin!","note_id":"Jangan pernah pakai てあげる ke atasan/klien karena bernuansa merendahkan penerima."},
+    {"id":"rn-c-16","textbook_ruby":"〜ているのです","casual_ruby":"〜てるんだ","meaning_id":"Memang sedang ~ (penekanan)","example_textbook_ruby":"<ruby>今<rt>いま</rt></ruby><ruby>日本語<rt>にほんご</rt></ruby>を<ruby>勉強<rt>べんきょう</rt></ruby>しているのです。","example_casual_ruby":"<ruby>今<rt>いま</rt></ruby><ruby>日本語<rt>にほんご</rt></ruby><ruby>勉強<rt>べんきょう</rt></ruby>してるんだ。","example_id":"Aku lagi belajar bahasa Jepang nih.","note_id":"Gabungan 2 kontraksi sekaligus: ている→てる + のだ→んだ."},
+    {"id":"rn-c-17","textbook_ruby":"〜なければ","casual_ruby":"〜ないと","meaning_id":"Kalau tidak ~ (harus)","example_textbook_ruby":"<ruby>早<rt>はや</rt></ruby>く<ruby>準備<rt>じゅんび</rt></ruby>しなければなりません。","example_casual_ruby":"<ruby>早<rt>はや</rt></ruby>く<ruby>準備<rt>じゅんび</rt></ruby>しないと！","example_id":"Harus cepat-cepat siap nih!","note_id":"Bentuk 〜ないと sangat natural baik ke diri sendiri maupun teman."},
+    {"id":"rn-c-18","textbook_ruby":"本当に","casual_ruby":"マジで / ほんと","meaning_id":"Sungguh / beneran","example_textbook_ruby":"<ruby>本当<rt>ほんとう</rt></ruby>にありがとうございます。","example_casual_ruby":"マジでありがとう！","example_id":"Beneran makasih banget!","note_id":"マジで hanya untuk teman sebaya; di kantor tetap gunakan 本当に."},
+    {"id":"rn-c-19","textbook_ruby":"〜てみる","casual_ruby":"〜てみ / 〜てみよう","meaning_id":"Coba lakukan ~","example_textbook_ruby":"一度これを<ruby>試<rt>ため</rt></ruby>してみてください。","example_casual_ruby":"これ<ruby>試<rt>ため</rt></ruby>してみ！","example_id":"Cobain ini deh!","note_id":"てみ (singkatan てみて) bernuansa akrab dan antusias ke teman dekat."},
+    {"id":"rn-c-20","textbook_ruby":"〜ているから","casual_ruby":"〜てるから","meaning_id":"Karena sedang / sudah ~","example_textbook_ruby":"<ruby>予約<rt>よやく</rt></ruby>をしているから<ruby>安心<rt>あんしん</rt></ruby>してください。","example_casual_ruby":"<ruby>予約<rt>よやく</rt></ruby>してるから<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>だよ。","example_id":"Tenang aja, udah aku pesan kok.","note_id":"Penghilangan partikel を + kontraksi てる membuat kalimat terdengar jauh lebih santai."}
+  ],
+  "slang": [
+    {"id":"rn-s-01","term":"やばい","reading":"やばい","safety":"friend_only","safety_label":"Aman ke Teman","meaning_id":"Keren banget / gawat / enak banget (multifungsi)","nuance_id":"Kata slang paling serbaguna di Jepang. Nada bicara & konteks menentukan maknanya positif (enak/keren) atau negatif (gawat/telat).","example_ruby":"このラーメン、やばいぐらいうまい！","example_id":"Ramen ini enaknya kebangetan!"},
+    {"id":"rn-s-02","term":"マジ(で)","reading":"まじで","safety":"friend_only","safety_label":"Aman ke Teman","meaning_id":"Serius? / Beneran!","nuance_id":"Dipakai untuk kaget ('マジで?!') atau menegaskan ('マジで助かった'). Jangan dipakai di rapat formal.","example_ruby":"マジで？<ruby>明日<rt>あした</rt></ruby><ruby>休<rt>やす</rt></ruby>みなの？","example_id":"Seriusan? Besok libur?"},
+    {"id":"rn-s-03","term":"ガチ","reading":"がち","safety":"friend_only","safety_label":"Aman ke Teman","meaning_id":"Sungguh-sungguh / serius total / hardcore","nuance_id":"Lebih kuat dari マジ; sering dipakai dalam ガチ勢 (pemain serius) atau ガチで疲れた.","example_ruby":"<ruby>今度<rt>こんど</rt></ruby>のJLPT、ガチで<ruby>勉強<rt>べんきょう</rt></ruby>してる。","example_id":"Untuk JLPT nanti, aku bener-bener serius belajar."},
+    {"id":"rn-s-04","term":"草 / w","reading":"くさ","safety":"sns_only","safety_label":"Khusus Medsos/Chat","meaning_id":"Wkwk / ngakak (tertawa di internet)","nuance_id":"w berasal dari 笑 (warau); jika banyak wwwww terlihat seperti rumput (草 = kusa).","example_ruby":"その<ruby>動画<rt>どうが</rt></ruby>おもしろすぎて草。","example_id":"Video itu lucu banget wkwk."},
+    {"id":"rn-s-05","term":"エモい","reading":"えもい","safety":"friend_only","safety_label":"Aman ke Teman","meaning_id":"Estetik / menyentuh perasaan / bikin nostalgia","nuance_id":"Dari kata 'emotional'. Dipakai untuk lagu, pemandangan senja, atau kenangan lama.","example_ruby":"<ruby>夕方<rt>ゆうがた</rt></ruby>の<ruby>海<rt>うみ</rt></ruby>、めっちゃエモいね。","example_id":"Pantai sore hari itu estetik/nyentuh banget ya."},
+    {"id":"rn-s-06","term":"ワンチャン","reading":"わんちゃん","safety":"friend_only","safety_label":"Aman ke Teman","meaning_id":"Siapa tahu ada peluang / mungkin bisa (One Chance)","nuance_id":"Menyatakan masih ada kemungkinan kecil sesuatu berhasil terjadi.","example_ruby":"<ruby>走<rt>はし</rt></ruby>ればワンチャン<ruby>終電<rt>しゅうでん</rt></ruby><ruby>間<rt>ま</rt></ruby>に<ruby>合<rt>あ</rt></ruby>うかも！","example_id":"Kalau lari, siapa tahu masih sempat ngejar kereta terakhir!"},
+    {"id":"rn-s-07","term":"それな","reading":"それな","safety":"friend_only","safety_label":"Aman ke Teman","meaning_id":"Bener banget! / Setuju banget! (Relatable)","nuance_id":"Respon cepat tanda sangat setuju dengan ucapan teman.","example_ruby":"「<ruby>月曜日<rt>げつようび</rt></ruby>って<ruby>眠<rt>ねむ</rt></ruby>いよね」「それな！」","example_id":"'Hari Senin ngantuk banget ya' 'Bener banget!'"},
+    {"id":"rn-s-08","term":"きつい","reading":"きつい","safety":"friend_only","safety_label":"Aman ke Teman","meaning_id":"Berat banget / capek / sulit ditahan","nuance_id":"Bisa untuk jadwal kerja padat, olahraga berat, atau baju terlalu sempit.","example_ruby":"<ruby>今週<rt>こんしゅう</rt></ruby>のスケジュール、ちょっときついなぁ。","example_id":"Jadwal minggu ini agak berat banget sih."},
+    {"id":"rn-s-09","term":"微妙 (びみょう)","reading":"びみょう","safety":"friend_only","safety_label":"Aman ke Teman","meaning_id":"Agak kurang oke / nanggung / meragukan","nuance_id":"Di buku teks berarti 'halus/tipis', tapi dalam obrolan nyata hampir selalu berarti 'kurang memuaskan / meh'.","example_ruby":"あの<ruby>映画<rt>えいが</rt></ruby>、ちょっと<ruby>微妙<rt>びみょう</rt></ruby>だったかも。","example_id":"Film itu kayaknya agak kurang oke deh."},
+    {"id":"rn-s-10","term":"うざい","reading":"うざい","safety":"never_boss","safety_label":"DILARANG ke Atasan/Klien","meaning_id":"Menyebalkan / ganggu banget (kasar)","nuance_id":"Sangat kasar dan ofensif jika ditujukan ke orang lain. Hanya untuk curhat sangat akrab atau benda/iklan.","example_ruby":"ポップアップ<ruby>広告<rt>こうこく</rt></ruby>がうざい。","example_id":"Iklan pop-up itu ganggu banget."},
+    {"id":"rn-s-11","term":"ありえない","reading":"ありえない","safety":"friend_only","safety_label":"Aman ke Teman","meaning_id":"Nggak masuk akal! / Gila sih!","nuance_id":"Dipakai saat tidak percaya sesuatu bisa terjadi (positif atau negatif).","example_ruby":"10<ruby>分<rt>ぷん</rt></ruby>で<ruby>全部<rt>ぜんぶ</rt></ruby><ruby>終<rt>お</rt></ruby>わったの？ありえない！","example_id":"Selesai semua dalam 10 menit? Nggak masuk akal!"},
+    {"id":"rn-s-12","term":"おつ / おつかれ","reading":"おつかれ","safety":"friend_only","safety_label":"Aman ke Teman","meaning_id":"Capek ya / good job (singkatan お疲れ様です)","nuance_id":"おつ sangat kasual (chat/game/teman akrab). Di kantor ke atasan WAJIB lengkap: お疲れ様です.","example_ruby":"<ruby>今日<rt>きょう</rt></ruby>も<ruby>一日<rt>いちにち</rt></ruby>おつかれ〜！","example_id":"Good job buat hari ini ya!"},
+    {"id":"rn-s-13","term":"りょ / りょーかい","reading":"りょ","safety":"never_boss","safety_label":"DILARANG ke Atasan/Klien","meaning_id":"Siap / oke (singkatan chat dari 了解)","nuance_id":"Hanya untuk chat LINE dengan teman akrab! Ke atasan/klien wajib pakai 承知いたしました.","example_ruby":"「19<ruby>時<rt>じ</rt></ruby>に<ruby>駅<rt>えき</rt></ruby>ね」「りょ！」","example_id":"'Jam 7 malam di stasiun ya' 'Siap!'"},
+    {"id":"rn-s-14","term":"神 (かみ)","reading":"かみ","safety":"sns_only","safety_label":"Khusus Medsos/Chat","meaning_id":"Dewa / luar biasa bagus (God-tier)","nuance_id":"Sering digabung: 神対応 (pelayanan dewa), 神曲 (lagu keren banget).","example_ruby":"このツール、マジで<ruby>神<rt>かみ</rt></ruby>すぎる！","example_id":"Alat ini beneran keren tingkat dewa!"}
+  ],
+  "fillers": [
+    {"id":"rn-f-01","term":"えっと / えーと","role_id":"Jeda berpikir ('hmm / anu...')","example_ruby":"えっと、<ruby>明日<rt>あした</rt></ruby>の<ruby>予定<rt>よてい</rt></ruby>は3<ruby>時<rt>じ</rt></ruby>からです。","example_id":"Hmm, jadwal besok mulai jam 3.","nuance_id":"Paling aman dipakai saat mengingat informasi; hindari terlalu sering di presentasi resmi."},
+    {"id":"rn-f-02","term":"あのう / あの","role_id":"Membuka pembicaraan sopan ('permisi / anu...')","example_ruby":"あのう、<ruby>少<rt>すこ</rt></ruby>しよろしいでしょうか。","example_id":"Permisi, apakah ada waktu sebentar?","nuance_id":"Melembutkan awal kalimat saat menyapa orang atau bertanya."},
+    {"id":"rn-f-03","term":"なんか","role_id":"Memperhalus pernyataan ('kayaknya / semacam...')","example_ruby":"なんか<ruby>今日<rt>きょう</rt></ruby>は<ruby>涼<rt>すず</rt></ruby>しいね。","example_id":"Kayaknya hari ini sejuk ya.","nuance_id":"Sangat umum di obrolan santai (mirip 'like' dalam bahasa Inggris)."},
+    {"id":"rn-f-04","term":"まあ","role_id":"Persetujuan setengah / meredakan ('ya sudahlah / lumayan lah')","example_ruby":"まあ、<ruby>結果<rt>けっか</rt></ruby>がよかったからOKだよ。","example_id":"Ya sudahlah, yang penting hasilnya bagus jadi oke kok.","nuance_id":"Memberi kesan santai dan tidak kaku."},
+    {"id":"rn-f-05","term":"〜かな","role_id":"Berpikir keras / pertanyaan lembut ke diri sendiri ('ya nggak ya?')","example_ruby":"そろそろ<ruby>出<rt>で</rt></ruby>かけようかな。","example_id":"Kayaknya aku berangkat sekarang aja kali ya.","nuance_id":"Membuat ajakan atau pendapat terasa jauh lebih lembut dan tidak memaksa."},
+    {"id":"rn-f-06","term":"〜よね","role_id":"Mencari konfirmasi/empati ('iya kan?')","example_ruby":"<ruby>漢字<rt>かんじ</rt></ruby>って<ruby>奥<rt>おく</rt></ruby>が<ruby>深<rt>ふか</rt></ruby>いよね。","example_id":"Kanji itu dalam banget ya maknanya, iya kan?","nuance_id":"Membangun keakraban dalam percakapan sehari-hari."},
+    {"id":"rn-f-07","term":"〜っけ","role_id":"Mencoba mengingat ulang hal yang sudah pernah tahu ('apa ya tadi?')","example_ruby":"<ruby>会議<rt>かいぎ</rt></ruby>って<ruby>何時<rt>なんじ</rt></ruby>からだっけ？","example_id":"Rapat tadi mulai jam berapa ya?","nuance_id":"Sangat alami dipakai ke teman/rekan akrab saat lupa detail kecil."},
+    {"id":"rn-f-08","term":"たしかに","role_id":"Mengakui kebenaran argumen lawan bicara ('bener juga sih')","example_ruby":"たしかに、その<ruby>方<rt>ほう</rt></ruby>が<ruby>早<rt>はや</rt></ruby>いね！","example_id":"Bener juga sih, cara itu lebih cepat!","nuance_id":"Respon aktif (aizuchi) yang membuat obrolan terasa hidup."}
+  ],
+  "drills": [
+    {
+      "id": "rn-d-01",
+      "mode": "to_casual",
+      "prompt_id": "Ubah kalimat buku teks ini agar terdengar natural saat mengobrol dengan teman akrab:",
+      "source_ruby": "<ruby>電車<rt>でんしゃ</rt></ruby>に<ruby>傘<rt>かさ</rt></ruby>を<ruby>忘<rt>わす</rt></ruby>れてしまいました。",
+      "options": ["電車に傘忘れちゃった！", "電車に傘をお忘れになりました。", "電車に傘を忘れるでございます。", "電車に傘忘れとくね。"],
+      "answer_index": 0,
+      "explanation_id": "〜てしまいました berubah menjadi 〜ちゃった dalam obrolan santai (忘れちゃった)."
+    },
+    {
+      "id": "rn-d-02",
+      "mode": "to_casual",
+      "prompt_id": "Bagaimana cara paling natural mengatakan 'Aku harus pulang sekarang' ke teman?",
+      "source_ruby": "もう<ruby>帰<rt>かえ</rt></ruby>らなければなりません。",
+      "options": ["もう帰らなきゃ！", "もう帰るでございます。", "もう帰りかねます。", "もう帰ったことある。"],
+      "answer_index": 0,
+      "explanation_id": "〜なければならない disingkat menjadi 〜なきゃ dalam percakapan nyata."
+    },
+    {
+      "id": "rn-d-03",
+      "mode": "register_spot",
+      "prompt_id": "Manajer (Tanaka-buchō) mengirim chat: 'Besok rapat jam 10 ya'. Balasan mana yang AMAN dan tepat?",
+      "source_ruby": "「<ruby>明日<rt>あした</rt></ruby>10<ruby>時<rt>じ</rt></ruby>から<ruby>会議<rt>かいぎ</rt></ruby>ね」",
+      "options": ["承知いたしました。よろしくお願いいたします。", "りょ！", "それな、おつ！", "ワンチャン行けるかも！"],
+      "answer_index": 0,
+      "explanation_id": "りょ, それな, おつ, dan ワンチャン DILARANG untuk atasan! Gunakan 承知いたしました."
+    },
+    {
+      "id": "rn-d-04",
+      "mode": "to_casual",
+      "prompt_id": "Temanmu berkata 'Hari ini panas banget ya'. Respon mana yang paling natural?",
+      "source_ruby": "「<ruby>今日<rt>きょう</rt></ruby>めっちゃ<ruby>暑<rt>あつ</rt></ruby>いね！」",
+      "options": ["それな！マジでやばいよね。", "承知いたしました。大変恐縮です。", "暑さを余儀なくされております。", "お暑いになりますね。"],
+      "answer_index": 0,
+      "explanation_id": "Untuk teman akrab, それな！マジでやばいよね sangat natural dan hangat."
+    },
+    {
+      "id": "rn-d-05",
+      "mode": "to_casual",
+      "prompt_id": "Ubah bentuk persiapan ini ke obrolan cepat sehari-hari:",
+      "source_ruby": "<ruby>先<rt>さき</rt></ruby>にチケットを<ruby>買<rt>か</rt></ruby>っておきますね。",
+      "options": ["先にチケット買っとくね！", "先にチケット買っちゃうね！", "先にチケット買わなきゃ！", "先にチケット買うかも！"],
+      "answer_index": 0,
+      "explanation_id": "〜ておく disingkat menjadi 〜とく (買っておく → 買っとく)."
+    },
+    {
+      "id": "rn-d-06",
+      "mode": "register_spot",
+      "prompt_id": "Apa arti sebenarnya saat teman Jepang bilang 「あの店、ちょっと微妙だった」?",
+      "source_ruby": "あの<ruby>店<rt>みせ</rt></ruby>、ちょっと<ruby>微妙<rt>びみょう</rt></ruby>だった。",
+      "options": ["Toko itu agak kurang oke / biasa banget", "Toko itu sangat mewah dan enak", "Toko itu sudah tutup permanen", "Toko itu sangat murah"],
+      "answer_index": 0,
+      "explanation_id": "Dalam obrolan nyata, 微妙 (びみょう) hampir selalu berarti 'kurang memuaskan / meh'."
+    }
+  ]
+}

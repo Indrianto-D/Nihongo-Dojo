@@ -1,0 +1,178 @@
+[
+  {
+    "id": "dokkai-n5-01",
+    "jlpt": "N5",
+    "title_id": "Jadwal Harian di Kantor Baru",
+    "passage_ruby": "わたしは<ruby>毎日<rt>まいにち</rt></ruby>7<ruby>時<rt>じ</rt></ruby>に<ruby>起<rt>お</rt></ruby>きます。<ruby>朝<rt>あさ</rt></ruby>ごはんを<ruby>食<rt>た</rt></ruby>べてから、<ruby>電車<rt>でんしゃ</rt></ruby>で<ruby>会社<rt>かいしゃ</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きます。<ruby>会社<rt>かいしゃ</rt></ruby>は9<ruby>時<rt>じ</rt></ruby>から5<ruby>時<rt>じ</rt></ruby>までです。<ruby>毎週<rt>まいしゅう</rt></ruby><ruby>水曜日<rt>すいようび</rt></ruby>の<ruby>夜<rt>よる</rt></ruby>は、<ruby>日本語<rt>にほんご</rt></ruby>の<ruby>教室<rt>きょうしつ</rt></ruby>で<ruby>漢字<rt>かんじ</rt></ruby>を<ruby>勉強<rt>べんきょう</rt></ruby>します。",
+    "questions": [
+      {
+        "question_ruby": "この<ruby>人<rt>ひと</rt></ruby>はどうやって<ruby>会社<rt>かいしゃ</rt></ruby>へ<ruby>行<rt>い</rt></ruby>きますか。",
+        "options": ["電車で行きます", "バスで行きます", "歩いて行きます", "車で行きます"],
+        "answer_index": 0,
+        "explanation_id": "Di teks tertulis 電車で会社へ行きます (pergi ke kantor naik kereta)."
+      },
+      {
+        "question_ruby": "<ruby>水曜日<rt>すいようび</rt></ruby>の<ruby>夜<rt>よる</rt></ruby>に<ruby>何<rt>なに</rt></ruby>をしますか。",
+        "options": ["漢字を勉強します", "残業します", "友達と食事します", "早く寝ます"],
+        "answer_index": 0,
+        "explanation_id": "Setiap Rabu malam (毎週水曜日の夜), ia belajar kanji di kelas bahasa Jepang."
+      }
+    ]
+  },
+  {
+    "id": "dokkai-n5-02",
+    "jlpt": "N5",
+    "title_id": "Pengumuman Libur Toko Buku",
+    "passage_ruby": "<ruby>田中<rt>たなか</rt></ruby><ruby>書店<rt>しょてん</rt></ruby>は<ruby>今週<rt>こんしゅう</rt></ruby>の<ruby>土曜日<rt>どようび</rt></ruby>は<ruby>休<rt>やす</rt></ruby>みです。<ruby>日曜日<rt>にちようび</rt></ruby>は<ruby>午前<rt>ごぜん</rt></ruby>10<ruby>時<rt>じ</rt></ruby>から<ruby>午後<rt>ごご</rt></ruby>6<ruby>時<rt>じ</rt></ruby>まで<ruby>開<rt>あ</rt></ruby>いています。<ruby>新<rt>あたら</rt></ruby>しい<ruby>辞書<rt>じしょ</rt></ruby>と<ruby>日本語<rt>にほんご</rt></ruby>の<ruby>本<rt>ほん</rt></ruby>がたくさんあります。",
+    "questions": [
+      {
+        "question_ruby": "<ruby>今週<rt>こんしゅう</rt></ruby>の<ruby>土曜日<rt>どようび</rt></ruby>に<ruby>本<rt>ほん</rt></ruby>を<ruby>買<rt>か</rt></ruby>うことができますか。",
+        "options": ["できません（休みです）", "午前中だけできます", "午後6時までできます", "夜だけできます"],
+        "answer_index": 0,
+        "explanation_id": "Toko buku libur pada hari Sabtu minggu ini (今週の土曜日は休みです)."
+      },
+      {
+        "question_ruby": "<ruby>日曜日<rt>にちようび</rt></ruby>は<ruby>何時<rt>なんじ</rt></ruby>まで<ruby>開<rt>あ</rt></ruby>いていますか。",
+        "options": ["午後6時まで", "午後5時まで", "午前10時まで", "午後8時まで"],
+        "answer_index": 0,
+        "explanation_id": "Hari Minggu buka dari pukul 10 pagi hingga 6 sore (午後6時まで)."
+      }
+    ]
+  },
+  {
+    "id": "dokkai-n4-01",
+    "jlpt": "N4",
+    "title_id": "Memo Perubahan Ruang Rapat",
+    "passage_ruby": "<ruby>営業部<rt>えいぎょうぶ</rt></ruby>の<ruby>皆様<rt>みなさま</rt></ruby>へ。<ruby>明日<rt>あした</rt></ruby>14<ruby>時<rt>じ</rt></ruby>からの<ruby>会議<rt>かいぎ</rt></ruby>は、3<ruby>階<rt>かい</rt></ruby>の<ruby>会議室<rt>かいぎしつ</rt></ruby>Aから5<ruby>階<rt>かい</rt></ruby>の<ruby>大会議室<rt>だいかいぎしつ</rt></ruby>に<ruby>変<rt>か</rt></ruby>わりました。<ruby>資料<rt>しりょう</rt></ruby>は<ruby>事前<rt>じぜん</rt></ruby>に<ruby>読<rt>よ</rt></ruby>んでおいてください。プロジェクターは<ruby>私<rt>わたし</rt></ruby>が<ruby>準備<rt>じゅんび</rt></ruby>しておきます。",
+    "questions": [
+      {
+        "question_ruby": "<ruby>明日<rt>あした</rt></ruby>の<ruby>会議<rt>かいぎ</rt></ruby>はどこで行われますか。",
+        "options": ["5階の大会議室", "3階の会議室A", "1階のロビー", "オンライン"],
+        "answer_index": 0,
+        "explanation_id": "Ruang rapat dipindahkan dari Ruang A Lt.3 ke Ruang Rapat Besar Lt.5 (5階の大会議室に変わりました)."
+      },
+      {
+        "question_ruby": "<ruby>参加者<rt>さんかしゃ</rt></ruby>は<ruby>会議<rt>かいぎ</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>に<ruby>何<rt>なに</rt></ruby>をしなければなりませんか。",
+        "options": ["資料を読んでおくこと", "プロジェクターを運ぶこと", "会議室を予約すること", "お弁当を注文すること"],
+        "answer_index": 0,
+        "explanation_id": "Peserta diminta membaca materi terlebih dahulu (資料は事前に読んでおいてください)."
+      }
+    ]
+  },
+  {
+    "id": "dokkai-n4-02",
+    "jlpt": "N4",
+    "title_id": "Kebiasaan Belajar Mandiri",
+    "passage_ruby": "<ruby>私<rt>わたし</rt></ruby>は<ruby>去年<rt>きょねん</rt></ruby>まで<ruby>漢字<rt>かんじ</rt></ruby>を<ruby>覚<rt>おぼ</rt></ruby>えるのが<ruby>苦手<rt>にがて</rt></ruby>でしたが、<ruby>毎日<rt>まいにち</rt></ruby>15<ruby>分<rt>ぷん</rt></ruby>だけフラッシュカードで<ruby>復習<rt>ふくしゅう</rt></ruby>するようにしました。<ruby>最初<rt>さいしょ</rt></ruby>は<ruby>忘<rt>わす</rt></ruby>れてしまうことも<ruby>多<rt>おお</rt></ruby>かったですが、3か月<ruby>続<rt>つづ</rt></ruby>けたら<ruby>新聞<rt>しんぶん</rt></ruby>の<ruby>見出<rt>みだ</rt></ruby>しが<ruby>読<rt>よ</rt></ruby>めるようになりました。",
+    "questions": [
+      {
+        "question_ruby": "この<ruby>人<rt>ひと</rt></ruby>は<ruby>毎日<rt>まいにち</rt></ruby>どのくらい<ruby>復習<rt>ふくしゅう</rt></ruby>していますか。",
+        "options": ["15分", "1時間", "3時間", "5分"],
+        "answer_index": 0,
+        "explanation_id": "Ia membiasakan diri mengulang dengan flashcard 15 menit setiap hari (毎日15分だけ)."
+      },
+      {
+        "question_ruby": "3か月<ruby>続<rt>つづ</rt></ruby>けた<ruby>結果<rt>けっか</rt></ruby>、どうなりましたか。",
+        "options": ["新聞の見出しが読めるようになった", "漢字が嫌いになった", "小説が書けるようになった", "テストを諦めた"],
+        "answer_index": 0,
+        "explanation_id": "Setelah 3 bulan rutin, ia menjadi bisa membaca judul berita koran (新聞の見出しが読めるようになりました)."
+      }
+    ]
+  },
+  {
+    "id": "dokkai-n3-01",
+    "jlpt": "N3",
+    "title_id": "Pentingnya Hōrensō di Lingkungan Kerja Jepang",
+    "passage_ruby": "<ruby>日本<rt>にほん</rt></ruby>の<ruby>職場<rt>しょくば</rt></ruby>では「<ruby>報連相<rt>ほうれんそう</rt></ruby>」が<ruby>非常<rt>ひじょう</rt></ruby>に<ruby>重視<rt>じゅうし</rt></ruby>される。<ruby>特<rt>とく</rt></ruby>にトラブルや<ruby>遅延<rt>ちえん</rt></ruby>が<ruby>起<rt>お</rt></ruby>きた<ruby>場合<rt>ばあい</rt></ruby>、すべて<ruby>解決<rt>かいけつ</rt></ruby>してから<ruby>報告<rt>ほうこく</rt></ruby>するのではなく、<ruby>早<rt>はや</rt></ruby>い<ruby>段階<rt>だんかい</rt></ruby>で<ruby>状況<rt>じょうきょう</rt></ruby>を<ruby>共有<rt>きょうゆう</rt></ruby>することが<ruby>大切<rt>たいせつ</rt></ruby>だ。<ruby>早<rt>はや</rt></ruby>めに<ruby>相談<rt>そうだん</rt></ruby>すれば、<ruby>上司<rt>じょうし</rt></ruby>やチーム<ruby>全体<rt>ぜんたい</rt></ruby>で<ruby>対策<rt>たいさく</rt></ruby>を<ruby>考<rt>かんが</rt></ruby>えることができるからである。",
+    "questions": [
+      {
+        "question_ruby": "トラブルが<ruby>起<rt>お</rt></ruby>きたとき、いつ<ruby>報告<rt>ほうこく</rt></ruby>するのがよいと<ruby>書<rt>か</rt></ruby>かれていますか。",
+        "options": ["早い段階で状況を共有する", "すべて解決してから報告する", "月末の会議まで待つ", "自分で秘密にして直す"],
+        "answer_index": 0,
+        "explanation_id": "Teks menekankan berbagi situasi pada tahap awal (早い段階で状況を共有する), bukan menunggu selesai dulu."
+      },
+      {
+        "question_ruby": "<ruby>早<rt>はや</rt></ruby>めに<ruby>相談<rt>そうだん</rt></ruby>する<ruby>利点<rt>りてん</rt></ruby>は何ですか。",
+        "options": ["上司やチーム全体で対策を考えられる", "残業代が増える", "報告書を書かなくて済む", "責任がなくなる"],
+        "answer_index": 0,
+        "explanation_id": "Keuntungannya adalah atasan dan seluruh tim dapat memikirkan langkah penanganannya bersama."
+      }
+    ]
+  },
+  {
+    "id": "dokkai-n3-02",
+    "jlpt": "N3",
+    "title_id": "Efisiensi Rapat Singkat (Stand-up Meeting)",
+    "passage_ruby": "<ruby>最近<rt>さいきん</rt></ruby>、<ruby>椅子<rt>いす</rt></ruby>に<ruby>座<rt>すわ</rt></ruby>らずに<ruby>立<rt>た</rt></ruby>ったまま10<ruby>分<rt>ぷん</rt></ruby>ほどで行う<ruby>朝会<rt>ちょうかい</rt></ruby>を<ruby>取<rt>と</rt></ruby>り<ruby>入<rt>い</rt></ruby>れる<ruby>企業<rt>きぎょう</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えている。<ruby>長<rt>なが</rt></ruby>い<ruby>会議<rt>かいぎ</rt></ruby>だと<ruby>集中力<rt>しゅうちゅうりょく</rt></ruby>が<ruby>切<rt>き</rt></ruby>れやすいが、<ruby>時間<rt>じかん</rt></ruby>を<ruby>制限<rt>せいげん</rt></ruby>することで<ruby>要点<rt>ようてん</rt></ruby>だけを<ruby>簡潔<rt>かんけつ</rt></ruby>に<ruby>伝<rt>つた</rt></ruby>える<ruby>習慣<rt>しゅうかん</rt></ruby>が<ruby>身<rt>み</rt></ruby>につくという。",
+    "questions": [
+      {
+        "question_ruby": "<ruby>立<rt>た</rt></ruby>ったまま<ruby>短時間<rt>たんじかん</rt></ruby>で<ruby>会議<rt>かいぎ</rt></ruby>をする<ruby>目的<rt>もくてき</rt></ruby>は何ですか。",
+        "options": ["要点だけを簡潔に伝える習慣をつける", "社員の運動不足を解消する", "会議室の椅子を節約する", "発表者を減らす"],
+        "answer_index": 0,
+        "explanation_id": "Membatasi durasi melatih kebiasaan menyampaikan poin-poin utama secara ringkas (要点だけを簡潔に伝える)."
+      }
+    ]
+  },
+  {
+    "id": "dokkai-n2-01",
+    "jlpt": "N2",
+    "title_id": "Revisi Prosedur Kualitas Berbasis Data",
+    "passage_ruby": "<ruby>先月<rt>せんげつ</rt></ruby>の<ruby>検査<rt>けんさ</rt></ruby><ruby>結果<rt>けっか</rt></ruby>に<ruby>基<rt>もと</rt></ruby>づき、<ruby>出荷前<rt>しゅっかまえ</rt></ruby>のチェック<ruby>手順<rt>てじゅん</rt></ruby>を<ruby>全面<rt>ぜんめん</rt></ruby><ruby>見直<rt>みなお</rt></ruby>すこととなった。<ruby>従来<rt>じゅうらい</rt></ruby>は<ruby>担当者<rt>たんとうしゃ</rt></ruby>1<ruby>名<rt>めい</rt></ruby>による<ruby>目視<rt>もくし</rt></ruby><ruby>確認<rt>かくにん</rt></ruby>のみであったが、<ruby>今後<rt>こんご</rt></ruby>はデジタル<ruby>計測<rt>けいそく</rt></ruby>とダブルチェックを<ruby>導入<rt>どうにゅう</rt></ruby>する。<ruby>導入<rt>どうにゅう</rt></ruby>に<ruby>伴<rt>ともな</rt></ruby>い、一時的に<ruby>作業時間<rt>さぎょうじかん</rt></ruby>は<ruby>増<rt>ふ</rt></ruby>えるものの、<ruby>不良率<rt>ふりょうりつ</rt></ruby>の<ruby>大幅<rt>おおはば</rt></ruby>な<ruby>低減<rt>ていげん</rt></ruby>が<ruby>期待<rt>きたい</rt></ruby>されている。",
+    "questions": [
+      {
+        "question_ruby": "<ruby>従来<rt>じゅうらい</rt></ruby>の<ruby>確認<rt>かくにん</rt></ruby><ruby>方法<rt>ほうほう</rt></ruby>はどうであったか。",
+        "options": ["担当者1名による目視確認のみ", "デジタル計測のみ", "AIによる自動検査", "顧客による抜き取り検査"],
+        "answer_index": 0,
+        "explanation_id": "Sebelumnya hanya pengecekan visual oleh 1 petugas (担当者1名による目視確認のみ)."
+      },
+      {
+        "question_ruby": "<ruby>新手順<rt>しんてじゅん</rt></ruby>の<ruby>導入<rt>どうにゅう</rt></ruby>について<ruby>正<rt>ただ</rt></ruby>しいのはどれか。",
+        "options": ["一時的に時間は増えるが不良率低下が期待される", "作業時間も不良率も即座に半減する", "ダブルチェックは廃止される", "出荷を完全に停止する"],
+        "answer_index": 0,
+        "explanation_id": "Waktu kerja sementara meningkat, tetapi tingkat cacat diharapkan turun drastis (不良率の大幅な低減が期待されている)."
+      }
+    ]
+  },
+  {
+    "id": "dokkai-n2-02",
+    "jlpt": "N2",
+    "title_id": "Kerja Jarak Jauh & Komunikasi Tertulis",
+    "passage_ruby": "<ruby>在宅<rt>ざいたく</rt></ruby><ruby>勤務<rt>きんむ</rt></ruby>の<ruby>普及<rt>ふきゅう</rt></ruby>に<ruby>伴<rt>ともな</rt></ruby>い、チャットやメールによる<ruby>文章<rt>ぶんしょう</rt></ruby>コミュニケーションの<ruby>重要性<rt>じゅうようせい</rt></ruby>が<ruby>高<rt>たか</rt></ruby>まっている。<ruby>対面<rt>たいめん</rt></ruby>と<ruby>違<rt>ちが</rt></ruby>い<ruby>表情<rt>ひょうじょう</rt></ruby>や<ruby>声<rt>こえ</rt></ruby>のトーンが<ruby>伝<rt>つた</rt></ruby>わりにくいため、<ruby>結論<rt>けつろん</rt></ruby>を<ruby>先<rt>さき</rt></ruby>に<ruby>述<rt>の</rt></ruby>べ、さらに<ruby>丁寧<rt>ていねい</rt></ruby>なクッション<ruby>言葉<rt>ことば</rt></ruby>を<ruby>添<rt>そ</rt></ruby>える<ruby>工夫<rt>くふう</rt></ruby>が<ruby>誤解<rt>ごかい</rt></ruby>を<ruby>防<rt>ふせ</rt></ruby>ぐ<ruby>鍵<rt>かぎ</rt></ruby>となる。",
+    "questions": [
+      {
+        "question_ruby": "<ruby>文章<rt>ぶんしょう</rt></ruby>コミュニケーションで<ruby>誤解<rt>ごかい</rt></ruby>を<ruby>防<rt>ふせ</rt></ruby>ぐ<ruby>工夫<rt>くふう</rt></ruby>として<ruby>挙<rt>あ</rt></ruby>げられているのはどれか。",
+        "options": ["結論を先に述べ、丁寧なクッション言葉を添える", "できるだけ長い挨拶を書く", "すべて電話に切り替える", "絵文字を毎回10個以上使う"],
+        "answer_index": 0,
+        "explanation_id": "Kuncinya adalah menyampaikan kesimpulan dulu + menambahkan cushion words yang sopan."
+      }
+    ]
+  },
+  {
+    "id": "dokkai-n1-01",
+    "jlpt": "N1",
+    "title_id": "Transformasi Industri & Ketahanan Rantai Pasok",
+    "passage_ruby": "<ruby>国際<rt>こくさい</rt></ruby><ruby>情勢<rt>じょうせい</rt></ruby>の<ruby>不確実性<rt>ふかくじつせい</rt></ruby>が<ruby>増<rt>ま</rt></ruby>す<ruby>中<rt>なか</rt></ruby>、<ruby>単一<rt>たんいつ</rt></ruby>の<ruby>調達先<rt>ちょうたつさき</rt></ruby>に<ruby>依存<rt>いぞん</rt></ruby>する<ruby>従来型<rt>じゅうらいがた</rt></ruby>のサプライチェーンは<ruby>抜本的<rt>ばっぽんてき</rt></ruby>な<ruby>見直<rt>みなお</rt></ruby>しを<ruby>余儀<rt>よぎ</rt></ruby>なくされている。<ruby>コスト<rt>こすと</rt></ruby><ruby>効率<rt>こうりつ</rt></ruby>のみを<ruby>追求<rt>ついきゅう</rt></ruby>すれば<ruby>危機<rt>きき</rt></ruby>への<ruby>耐性<rt>たいせい</rt></ruby>が<ruby>損<rt>そこ</rt></ruby>なわれ、<ruby>逆<rt>ぎゃく</rt></ruby>に<ruby>冗長性<rt>じょうちょうせい</rt></ruby>を<ruby>過<rt>か</rt></ruby>度に<ruby>確保<rt>かくほ</rt></ruby>すれば<ruby>競争力<rt>きょうそうりょく</rt></ruby>を<ruby>失<rt>うしな</rt></ruby>いかねない。<ruby>両者<rt>りょうしゃ</rt></ruby>の<ruby>均衡<rt>きんこう</rt></ruby>を<ruby>見極<rt>みきわ</rt></ruby>める<ruby>経営<rt>けいえい</rt></ruby><ruby>判断<rt>はんだん</rt></ruby>が<ruby>不可欠<rt>ふかけつ</rt></ruby>である。",
+    "questions": [
+      {
+        "question_ruby": "<ruby>筆者<rt>ひっしゃ</rt></ruby>が<ruby>述<rt>の</rt></ruby>べる<ruby>経営<rt>けいえい</rt></ruby>上の<ruby>課題<rt>かだい</rt></ruby>は何か。",
+        "options": ["コスト効率と危機耐性（冗長性）の均衡を見極めること", "すべての調達を単一企業に集中させること", "在庫をゼロにしてコストだけを削ること", "海外取引を完全に廃止すること"],
+        "answer_index": 0,
+        "explanation_id": "Penulis menekankan perlunya menyeimbangkan efisiensi biaya dan ketahanan terhadap krisis (両者の均衡を見極める)."
+      }
+    ]
+  },
+  {
+    "id": "dokkai-n1-02",
+    "jlpt": "N1",
+    "title_id": "Keigo sebagai Cermin Jarak Sosial & Empati",
+    "passage_ruby": "<ruby>敬語<rt>けいご</rt></ruby>は<ruby>単<rt>たん</rt></ruby>なる<ruby>形式<rt>けいしき</rt></ruby>的な<ruby>上下関係<rt>じょうげかんけい</rt></ruby>の<ruby>記号<rt>きごう</rt></ruby>ではない。<ruby>相手<rt>あいて</rt></ruby>との<ruby>心理的<rt>しんりてき</rt></ruby><ruby>距離<rt>きょり</rt></ruby>や<ruby>場<rt>ば</rt></ruby>の<ruby>性質<rt>せいしつ</rt></ruby>を<ruby>踏<rt>ふ</rt></ruby>まえつつ、<ruby>互<rt>たが</rt></ruby>いの<ruby>立場<rt>たちば</rt></ruby>を<ruby>尊重<rt>そんちょう</rt></ruby>する<ruby>潤滑油<rt>じゅんかつゆ</rt></ruby>として<ruby>機能<rt>きのう</rt></ruby>する。<ruby>過度<rt>かど</rt></ruby>な<ruby>敬語<rt>けいご</rt></ruby>がかえって<ruby>疎遠<rt>そえん</rt></ruby>な印象を<ruby>与<rt>あた</rt></ruby>えることがあるのも、そのためである。",
+    "questions": [
+      {
+        "question_ruby": "<ruby>過度<rt>かど</rt></ruby>な<ruby>敬語<rt>けいご</rt></ruby>が<ruby>疎遠<rt>そえん</rt></ruby>な印象を<ruby>与<rt>あた</rt></ruby>えることがある<ruby>理由<rt>りゆう</rt></ruby>として<ruby>本文<rt>ほんぶん</rt></ruby>に<ruby>合<rt>あ</rt></ruby>うのはどれか。",
+        "options": ["敬語が相手との心理的距離を調整する役割を持つから", "敬語は文法的に間違えやすいから", "現代では敬語を使う人が減ったから", "敬語は書き言葉専用だから"],
+        "answer_index": 0,
+        "explanation_id": "Keigo berfungsi menyesuaikan jarak psikologis & rasa hormat (心理的距離を踏まえつつ); jika berlebihan justru menciptakan kesan jauh/kaku."
+      }
+    ]
+  }
+]

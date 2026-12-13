@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Nihongo Dojo — Belajar Bahasa Jepang Modular & Gamified</title>
+  <meta name="description" content="Aplikasi belajar bahasa Jepang desktop-first untuk Kanji SD–SMA & JLPT N5–N1, SRS Flashcard, Quiz Arena, Kurikulum Buku Teks, dan Simulator Keigo Bisnis." />
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  <link rel="apple-touch-icon" href="./assets/icon-192.png" />
+  <meta name="theme-color" content="#0F766E" />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Shippori+Mincho:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./src/styles/tokens.css" />
+  <link rel="stylesheet" href="./src/styles/layout.css" />
+  <link rel="stylesheet" href="./src/styles/components.css" />
+</head>
+<body data-furigana="hover">
+  <div id="app-shell" class="app-shell">
+    <!-- Left Collapsible Sidebar -->
+    <aside class="sidebar" aria-label="Navigasi Utama">
+      <div class="sidebar-header">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">道</div>
+          <div class="brand-text">
+            <span class="brand-title">Nihongo Dojo</span>
+            <span class="brand-subtitle jp-serif">日本語道場</span>
+          </div>
+        </div>
+        <button id="btn-toggle-sidebar" class="btn btn-ghost btn-icon" title="Ciutkan / Perluas Sidebar" aria-label="Toggle Sidebar"></button>
+      </div>
+
+      <nav id="sidebar-nav" class="sidebar-nav" aria-label="Daftar Modul"></nav>
+
+      <div class="sidebar-footer">
+        <div class="sidebar-track-card">
+          <div class="sidebar-track-label">Jalur Belajar Aktif</div>
+          <div id="sidebar-track-value" class="sidebar-track-value">Sertifikasi JLPT (N5–N1)</div>
+        </div>
+        <div class="flex items-center justify-between text-xs text-muted sidebar-footer-text" style="padding: 2px 4px;">
+          <span>Pindah Modul</span>
+          <span><kbd class="kbd">Alt</kbd>+<kbd class="kbd">1–6</kbd></span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Right Column -->
+    <div class="main-column">
+      <!-- Slim Desktop Topbar -->
+      <header class="topbar">
+        <div class="topbar-left">
+          <div id="track-switcher" class="track-switcher" role="group" aria-label="Pilih Jalur Belajar">
+            <button class="track-btn" data-track="school" title="Kurikulum Sekolah Jepang (Kyōiku SD 1–6 & Jōyō SMP/SMA)">SD–SMA</button>
+            <button class="track-btn active" data-track="jlpt" title="Sertifikasi JLPT N5 hingga N1">JLPT N5–N1</button>
+            <button class="track-btn" data-track="business" title="Bahasa Bisnis, Hōrensō & Keigo">Bisnis</button>
+          </div>
+        </div>
+
+        <div class="topbar-center">
+          <button id="btn-quick-search" class="search-trigger" title="Cari Kanji, Tata Bahasa, atau Skenario (Ctrl+K)" aria-label="Pencarian Cepat">
+            <span class="search-trigger-left">
+              <span id="search-icon-slot"></span>
+              <span class="search-trigger-text">Cari kanji, grammar, keigo...</span>
+            </span>
+            <span class="search-kbd flex items-center gap-1"><kbd class="kbd">Ctrl</kbd><kbd class="kbd">K</kbd></span>
+          </button>
+        </div>
+
+        <div class="topbar-right">
+          <button id="btn-furigana-toggle" class="btn btn-sm furigana-pill" title="Ganti mode Furigana (Tekan F)">
+            <span id="furigana-icon-slot"></span>
+            <span class="furigana-label-wrap">Furigana: <strong id="furigana-mode-label">Hover</strong></span>
+            <kbd class="kbd">F</kbd>
+          </button>
+
+          <div class="topbar-xp-wrap" title="Progres Target XP Harian">
+            <span id="topbar-level-badge" class="badge badge-primary">Lv.1</span>
+            <div class="topbar-xp-bar">
+              <div id="topbar-xp-fill" class="topbar-xp-fill" style="width: 0%;"></div>
+            </div>
+            <span id="topbar-xp-text" class="topbar-xp-text">0 / 100 XP</span>
+          </div>
+
+          <div id="topbar-streak" class="topbar-stat-pill streak" title="Streak Harian Berturut-turut">
+            <span id="streak-icon-slot"></span>
+            <span id="topbar-streak-count">0 hari</span>
+          </div>
+        </div>
+      </header>
+
+      <!-- Dynamic Module Mount Point -->
+      <main id="module-root" class="workspace" tabindex="-1">
+        <div class="workspace-inner">
+          <div class="card">Memuat Nihongo Dojo...</div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+  <!-- Mobile Bottom Navigation Bar (< 768px) -->
+  <nav id="mobile-bottom-nav" class="mobile-bottom-nav" aria-label="Navigasi Mobile"></nav>
+
+  <!-- Mobile "Lainnya" Drawer (< 768px) -->
+  <div id="mobile-more-drawer" class="mobile-drawer-backdrop hidden" role="dialog" aria-modal="true" aria-label="Menu Modul Lainnya">
+    <div class="mobile-drawer-sheet">
+      <div class="flex items-center justify-between mb-3">
+        <strong style="font-size: 15px;">Menu Dojo & Modul</strong>
+        <button id="btn-close-mobile-drawer" class="btn btn-sm btn-ghost">Tutup</button>
+      </div>
+      <div id="mobile-drawer-modules" class="flex flex-col gap-2 mb-3"></div>
+      <div class="card-inset">
+        <div class="text-xs font-bold text-muted mb-2">JALUR BELAJAR AKTIF</div>
+        <div id="mobile-drawer-tracks" class="grid-3" style="gap: 6px;">
+          <button class="btn btn-sm" data-mobile-track="school">SD–SMA</button>
+          <button class="btn btn-sm" data-mobile-track="jlpt">JLPT</button>
+          <button class="btn btn-sm" data-mobile-track="business">Bisnis</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Raycast-Style Glassmorphic Quick Command Palette (Ctrl+K) -->
+  <div id="quick-search-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-label="Pencarian Cepat">
+    <div class="modal-dialog cmd-palette">
+      <div class="cmd-input-row">
+        <span id="modal-search-icon" class="cmd-search-icon"></span>
+        <input id="quick-search-input" class="cmd-input" type="text" placeholder="Ketik kanji (確), arti (pasti), pola (ておく), atau topik bisnis..." autocomplete="off" />
+        <kbd class="kbd">Esc</kbd>
+      </div>
+      <div id="quick-search-results" class="cmd-results"></div>
+      <div class="cmd-footer">
+        <div class="flex items-center gap-3">
+          <span><kbd class="kbd">↑</kbd> <kbd class="kbd">↓</kbd> Pilih</span>
+          <span><kbd class="kbd">↵</kbd> Buka</span>
+          <span><kbd class="kbd">Esc</kbd> Tutup</span>
+        </div>
+        <span class="jp-serif" style="color: var(--color-primary); font-weight: 600;">日本語道場 · Command Palette</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Global Toast Container -->
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

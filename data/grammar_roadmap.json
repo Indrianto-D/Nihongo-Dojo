@@ -1,0 +1,2302 @@
+[
+  {
+    "id": "g-n5-01",
+    "jlpt": "N5",
+    "textbook_ref": [
+      "Minna no Nihongo I - Ch. 14",
+      "Genki I - Ch. 6"
+    ],
+    "pattern": "〜てください",
+    "meaning_id": "Tolong lakukan ~ (permintaan sopan)",
+    "nuance_id": "Dipakai untuk permintaan sehari-hari atau instruksi sopan. Di kantor terhadap atasan/klien, lebih tepat menggunakan 〜ていただけますか agar tidak terkesan memerintah.",
+    "examples": [
+      {
+        "ruby": "この<ruby>書類<rt>しょるい</rt></ruby>を<ruby>確認<rt>かくにん</rt></ruby>してください。",
+        "id": "Tolong periksa dokumen ini."
+      },
+      {
+        "ruby": "ちょっと<ruby>待<rt>ま</rt></ruby>ってください。",
+        "id": "Tolong tunggu sebentar."
+      }
+    ],
+    "mini_quiz": {
+      "question_ruby": "ここに<ruby>名前<rt>なまえ</rt></ruby>を（　　）ください。",
+      "options": [
+        "かいて",
+        "かく",
+        "かいた",
+        "かかない"
+      ],
+      "answer_index": 0,
+      "explanation_id": "Pola 〜てください menggunakan kata kerja bentuk-て: 書く → 書いて."
+    },
+    "formula": "V-て + ください",
+    "context_id": "Permintaan sopan sehari-hari atau instruksi prosedural.",
+    "comparisons": [
+      {
+        "pattern": "〜てください",
+        "diff_id": "Permintaan langsung sopan (rekan/umum)"
+      },
+      {
+        "pattern": "〜ていただけますか",
+        "diff_id": "Permintaan sangat sopan untuk atasan/klien"
+      }
+    ],
+    "common_mistake_id": "Hindari memakai 〜てください langsung ke atasan/klien jika meminta bantuan berat; terdengar seperti perintah.",
+    "mini_drills": [
+      {
+        "question_ruby": "ここに<ruby>名前<rt>なまえ</rt></ruby>を（　　）ください。",
+        "options": [
+          "かいて",
+          "かく",
+          "かいた",
+          "かかない"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Pola 〜てください menggunakan kata kerja bentuk-て: 書く → 書いて."
+      },
+      {
+        "question_ruby": "Pola <strong>〜てください</strong> paling tepat digunakan untuk menyatakan:",
+        "options": [
+          "Tolong lakukan ~ (permintaan sopan)",
+          "Larangan keras dalam situasi darurat",
+          "Bentuk lampau kasual untuk teman dekat",
+          "Perbandingan dua benda secara fisik"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Makna inti 〜てください: Tolong lakukan ~ (permintaan sopan)."
+      },
+      {
+        "question_ruby": "Manakah rumus sambung yang benar untuk pola <strong>〜てください</strong>?",
+        "options": [
+          "V-て + ください",
+          "Adj-い + ながら + です",
+          "N + を + られる + ましょう",
+          "V-命令形 + かもしれません"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Rumus sambung standar: V-て + ください."
+      }
+    ]
+  },
+  {
+    "id": "g-n5-02",
+    "jlpt": "N5",
+    "textbook_ref": [
+      "Minna no Nihongo I - Ch. 15",
+      "Genki I - Ch. 6"
+    ],
+    "pattern": "〜てもいいですか",
+    "meaning_id": "Bolehkah saya ~ ? (meminta izin)",
+    "nuance_id": "Sangat praktis untuk meminta izin. Untuk situasi sangat formal dengan atasan, bisa ditingkatkan menjadi 〜てもよろしいでしょうか.",
+    "examples": [
+      {
+        "ruby": "<ruby>写真<rt>しゃしん</rt></ruby>を<ruby>撮<rt>と</rt></ruby>ってもいいですか。",
+        "id": "Bolehkah saya mengambil foto?"
+      },
+      {
+        "ruby": "ここで<ruby>休<rt>やす</rt></ruby>んでもいいですか。",
+        "id": "Bolehkah saya beristirahat di sini?"
+      }
+    ],
+    "mini_quiz": {
+      "question_ruby": "この<ruby>資料<rt>しりょう</rt></ruby>をコピーして（　　）ですか。",
+      "options": [
+        "もいい",
+        "はいい",
+        "ていい",
+        "がいい"
+      ],
+      "answer_index": 0,
+      "explanation_id": "Pola meminta izin menggunakan bentuk-て + もいいですか."
+    },
+    "formula": "V-て + もいいですか",
+    "context_id": "Meminta izin secara sopan sebelum melakukan suatu tindakan.",
+    "comparisons": [
+      {
+        "pattern": "〜てもいいですか",
+        "diff_id": "Izin sopan standar"
+      },
+      {
+        "pattern": "〜てもよろしいでしょうか",
+        "diff_id": "Izin sangat formal (bisnis/Keigo)"
+      }
+    ],
+    "common_mistake_id": "Jangan lupa partikel も — 〜ていいですか terasa terlalu kasual di kantor.",
+    "mini_drills": [
+      {
+        "question_ruby": "この<ruby>資料<rt>しりょう</rt></ruby>をコピーして（　　）ですか。",
+        "options": [
+          "もいい",
+          "はいい",
+          "ていい",
+          "がいい"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Pola meminta izin menggunakan bentuk-て + もいいですか."
+      },
+      {
+        "question_ruby": "Pola <strong>〜てもいいですか</strong> paling tepat digunakan untuk menyatakan:",
+        "options": [
+          "Bolehkah saya ~ ? (meminta izin)",
+          "Larangan keras dalam situasi darurat",
+          "Bentuk lampau kasual untuk teman dekat",
+          "Perbandingan dua benda secara fisik"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Makna inti 〜てもいいですか: Bolehkah saya ~ ? (meminta izin)."
+      },
+      {
+        "question_ruby": "Manakah rumus sambung yang benar untuk pola <strong>〜てもいいですか</strong>?",
+        "options": [
+          "V-て + もいいですか",
+          "Adj-い + ながら + です",
+          "N + を + られる + ましょう",
+          "V-命令形 + かもしれません"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Rumus sambung standar: V-て + もいいですか."
+      }
+    ]
+  },
+  {
+    "id": "g-n5-03",
+    "jlpt": "N5",
+    "textbook_ref": [
+      "Minna no Nihongo I - Ch. 17",
+      "Genki I - Ch. 12"
+    ],
+    "pattern": "〜なければなりません",
+    "meaning_id": "Harus melakukan ~ (kewajiban)",
+    "nuance_id": "Menyatakan kewajiban dari aturan atau situasi. Di percakapan kasual sering disingkat menjadi 〜なきゃ atau 〜ないと.",
+    "examples": [
+      {
+        "ruby": "<ruby>明日<rt>あした</rt></ruby>までに<ruby>レポート<rt>れぽーと</rt></ruby>を<ruby>出<rt>だ</rt></ruby>さなければなりません。",
+        "id": "Saya harus menyerahkan laporan paling lambat besok."
+      }
+    ],
+    "mini_quiz": {
+      "question_ruby": "<ruby>薬<rt>くすり</rt></ruby>を<ruby>飲<rt>の</rt></ruby>ま（　　）なりません。",
+      "options": [
+        "なければ",
+        "ないと",
+        "なくて",
+        "ないで"
+      ],
+      "answer_index": 0,
+      "explanation_id": "Bentuk wajib formal: V-ない (hilangkan い) + ければなりません."
+    },
+    "formula": "V-ない (hilangkan い) + ければなりません",
+    "context_id": "Menyatakan kewajiban berdasarkan aturan, tanggung jawab, atau tenggat.",
+    "comparisons": [
+      {
+        "pattern": "〜なければなりません",
+        "diff_id": "Kewajiban formal / tertulis"
+      },
+      {
+        "pattern": "〜なきゃ / 〜ないと",
+        "diff_id": "Bentuk pendek percakapan kasual"
+      }
+    ],
+    "common_mistake_id": "Perubahan dari bentuk-ない sering salah pada kata kerja kelompok 1 (mis. 行く → 行かなければなりません).",
+    "mini_drills": [
+      {
+        "question_ruby": "<ruby>薬<rt>くすり</rt></ruby>を<ruby>飲<rt>の</rt></ruby>ま（　　）なりません。",
+        "options": [
+          "なければ",
+          "ないと",
+          "なくて",
+          "ないで"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Bentuk wajib formal: V-ない (hilangkan い) + ければなりません."
+      },
+      {
+        "question_ruby": "Pola <strong>〜なければなりません</strong> paling tepat digunakan untuk menyatakan:",
+        "options": [
+          "Harus melakukan ~ (kewajiban)",
+          "Larangan keras dalam situasi darurat",
+          "Bentuk lampau kasual untuk teman dekat",
+          "Perbandingan dua benda secara fisik"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Makna inti 〜なければなりません: Harus melakukan ~ (kewajiban)."
+      },
+      {
+        "question_ruby": "Manakah rumus sambung yang benar untuk pola <strong>〜なければなりません</strong>?",
+        "options": [
+          "V-ない (hilangkan い) + ければなりません",
+          "Adj-い + ながら + です",
+          "N + を + られる + ましょう",
+          "V-命令形 + かもしれません"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Rumus sambung standar: V-ない (hilangkan い) + ければなりません."
+      }
+    ]
+  },
+  {
+    "id": "g-n5-04",
+    "jlpt": "N5",
+    "textbook_ref": [
+      "Minna no Nihongo I - Ch. 19",
+      "Genki I - Ch. 11"
+    ],
+    "pattern": "〜たことがあります",
+    "meaning_id": "Pernah melakukan ~ (pengalaman)",
+    "nuance_id": "Menyatakan pengalaman hidup (pernah / tidak pernah). Jangan dipakai untuk kejadian yang baru saja terjadi kemarin.",
+    "examples": [
+      {
+        "ruby": "<ruby>日本<rt>にほん</rt></ruby>へ<ruby>出張<rt>しゅっちょう</rt></ruby>したことがあります。",
+        "id": "Saya pernah pergi dinas ke Jepang."
+      }
+    ],
+    "mini_quiz": {
+      "question_ruby": "<ruby>富士山<rt>ふじさん</rt></ruby>に（　　）ことがありますか。",
+      "options": [
+        "登った",
+        "登る",
+        "登って",
+        "登り"
+      ],
+      "answer_index": 0,
+      "explanation_id": "Pola pengalaman selalu menggunakan bentuk lampau kasual (bentuk-た): 登ったことがあります."
+    },
+    "formula": "V-た + ことがあります",
+    "context_id": "Menyatakan pengalaman hidup (pernah / belum pernah).",
+    "comparisons": [
+      {
+        "pattern": "V-た + ことがあります",
+        "diff_id": "Pengalaman di masa lalu (pernah)"
+      },
+      {
+        "pattern": "V-辞書形 + ことがあります",
+        "diff_id": "Kadang-kadang terjadi (frekuensi)"
+      }
+    ],
+    "common_mistake_id": "Jangan gunakan bentuk kamus untuk pengalaman; 行くことがあります berarti kadang-kadang pergi, bukan pernah pergi.",
+    "mini_drills": [
+      {
+        "question_ruby": "<ruby>富士山<rt>ふじさん</rt></ruby>に（　　）ことがありますか。",
+        "options": [
+          "登った",
+          "登る",
+          "登って",
+          "登り"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Pola pengalaman selalu menggunakan bentuk lampau kasual (bentuk-た): 登ったことがあります."
+      },
+      {
+        "question_ruby": "Pola <strong>〜たことがあります</strong> paling tepat digunakan untuk menyatakan:",
+        "options": [
+          "Pernah melakukan ~ (pengalaman)",
+          "Larangan keras dalam situasi darurat",
+          "Bentuk lampau kasual untuk teman dekat",
+          "Perbandingan dua benda secara fisik"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Makna inti 〜たことがあります: Pernah melakukan ~ (pengalaman)."
+      },
+      {
+        "question_ruby": "Manakah rumus sambung yang benar untuk pola <strong>〜たことがあります</strong>?",
+        "options": [
+          "V-た + ことがあります",
+          "Adj-い + ながら + です",
+          "N + を + られる + ましょう",
+          "V-命令形 + かもしれません"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Rumus sambung standar: V-た + ことがあります."
+      }
+    ]
+  },
+  {
+    "id": "g-n5-05",
+    "jlpt": "N5",
+    "textbook_ref": [
+      "Minna no Nihongo I - Ch. 22",
+      "Genki I - Ch. 9"
+    ],
+    "pattern": "〜と思います",
+    "meaning_id": "Saya pikir / menurut saya ~",
+    "nuance_id": "Digunakan setelah bentuk biasa (futsuukei) untuk menyampaikan opini pribadi secara halus dan tidak memaksa.",
+    "examples": [
+      {
+        "ruby": "この<ruby>案<rt>あん</rt></ruby>はとても<ruby>良<rt>よ</rt></ruby>いと<ruby>思<rt>おも</rt></ruby>います。",
+        "id": "Menurut saya usulan ini sangat bagus."
+      }
+    ],
+    "mini_quiz": {
+      "question_ruby": "<ruby>明日<rt>あした</rt></ruby>は<ruby>雨<rt>あめ</rt></ruby>が（　　）と<ruby>思<rt>おも</rt></ruby>います。",
+      "options": [
+        "降る",
+        "降ります",
+        "降って",
+        "降り"
+      ],
+      "answer_index": 0,
+      "explanation_id": "Sebelum と思います, kata kerja harus dalam bentuk biasa (plain form): 降る."
+    },
+    "formula": "Bentuk Biasa (普通形) + と思います",
+    "context_id": "Menyatakan opini atau perkiraan pribadi secara halus.",
+    "comparisons": [
+      {
+        "pattern": "〜と思います",
+        "diff_id": "Opini saya saat ini"
+      },
+      {
+        "pattern": "〜と思っています",
+        "diff_id": "Opini/niat yang sudah lama dipikirkan atau opini orang ketiga"
+      }
+    ],
+    "common_mistake_id": "Untuk kata benda dan kata sifat-な, wajib tambahkan だ sebelum と思います (mis. 便利だと思います).",
+    "mini_drills": [
+      {
+        "question_ruby": "<ruby>明日<rt>あした</rt></ruby>は<ruby>雨<rt>あめ</rt></ruby>が（　　）と<ruby>思<rt>おも</rt></ruby>います。",
+        "options": [
+          "降る",
+          "降ります",
+          "降って",
+          "降り"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Sebelum と思います, kata kerja harus dalam bentuk biasa (plain form): 降る."
+      },
+      {
+        "question_ruby": "Pola <strong>〜と思います</strong> paling tepat digunakan untuk menyatakan:",
+        "options": [
+          "Saya pikir / menurut saya ~",
+          "Larangan keras dalam situasi darurat",
+          "Bentuk lampau kasual untuk teman dekat",
+          "Perbandingan dua benda secara fisik"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Makna inti 〜と思います: Saya pikir / menurut saya ~."
+      },
+      {
+        "question_ruby": "Manakah rumus sambung yang benar untuk pola <strong>〜と思います</strong>?",
+        "options": [
+          "Bentuk Biasa (普通形) + と思います",
+          "Adj-い + ながら + です",
+          "N + を + られる + ましょう",
+          "V-命令形 + かもしれません"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Rumus sambung standar: Bentuk Biasa (普通形) + と思います."
+      }
+    ]
+  },
+  {
+    "id": "g-n5-06",
+    "jlpt": "N5",
+    "textbook_ref": [
+      "Minna no Nihongo I - Ch. 18",
+      "Genki I - Ch. 8"
+    ],
+    "pattern": "〜ことができます",
+    "meaning_id": "Bisa / mampu melakukan ~",
+    "nuance_id": "Menyatakan kemampuan atau hal yang dimungkinkan oleh aturan. Sama fungsinya dengan bentuk potensial, namun terdengar sedikit lebih rapi/formal.",
+    "examples": [
+      {
+        "ruby": "<ruby>漢字<rt>かんじ</rt></ruby>を<ruby>読<rt>よ</rt></ruby>むことができます。",
+        "id": "Saya bisa membaca kanji."
+      }
+    ],
+    "mini_quiz": {
+      "question_ruby": "ここでカードを<ruby>使<rt>つか</rt></ruby>う（　　）ができます。",
+      "options": [
+        "こと",
+        "もの",
+        "の",
+        "ため"
+      ],
+      "answer_index": 0,
+      "explanation_id": "Kata kerja bentuk kamus + ことができます menyatakan kemampuan/izin."
+    },
+    "formula": "V-辞書形 + ことができます",
+    "context_id": "Menyatakan kemampuan atau izin yang dimungkinkan oleh aturan.",
+    "comparisons": [
+      {
+        "pattern": "V-辞書形 + ことができます",
+        "diff_id": "Lebih rapi & formal"
+      },
+      {
+        "pattern": "Bentuk Potensial (読める)",
+        "diff_id": "Lebih ringkas & alami di percakapan"
+      }
+    ],
+    "common_mistake_id": "Partikel objek を sering berubah menjadi が di bentuk potensial, tapi dengan ことができます partikel を tetap aman.",
+    "mini_drills": [
+      {
+        "question_ruby": "ここでカードを<ruby>使<rt>つか</rt></ruby>う（　　）ができます。",
+        "options": [
+          "こと",
+          "もの",
+          "の",
+          "ため"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Kata kerja bentuk kamus + ことができます menyatakan kemampuan/izin."
+      },
+      {
+        "question_ruby": "Pola <strong>〜ことができます</strong> paling tepat digunakan untuk menyatakan:",
+        "options": [
+          "Bisa / mampu melakukan ~",
+          "Larangan keras dalam situasi darurat",
+          "Bentuk lampau kasual untuk teman dekat",
+          "Perbandingan dua benda secara fisik"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Makna inti 〜ことができます: Bisa / mampu melakukan ~."
+      },
+      {
+        "question_ruby": "Manakah rumus sambung yang benar untuk pola <strong>〜ことができます</strong>?",
+        "options": [
+          "V-辞書形 + ことができます",
+          "Adj-い + ながら + です",
+          "N + を + られる + ましょう",
+          "V-命令形 + かもしれません"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Rumus sambung standar: V-辞書形 + ことができます."
+      }
+    ]
+  },
+  {
+    "id": "g-n4-01",
+    "jlpt": "N4",
+    "textbook_ref": [
+      "Minna no Nihongo II - Ch. 30",
+      "Genki II - Ch. 15"
+    ],
+    "pattern": "〜ておく",
+    "meaning_id": "Melakukan sesuatu terlebih dahulu sebagai persiapan",
+    "nuance_id": "Berbeda dengan 〜てある (menekankan kondisi hasil yang sudah ada), 〜ておく menekankan aksi aktif yang dilakukan demi persiapan ke depan.",
+    "examples": [
+      {
+        "ruby": "<ruby>会議<rt>かいぎ</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>に<ruby>資料<rt>しりょう</rt></ruby>を<ruby>準備<rt>じゅんび</rt></ruby>しておきます。",
+        "id": "Saya akan menyiapkan dokumen terlebih dahulu sebelum rapat."
+      }
+    ],
+    "mini_quiz": {
+      "question_ruby": "<ruby>出張<rt>しゅっちょう</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>にホテルを<ruby>予約<rt>よやく</rt></ruby>して（　　）ください。",
+      "options": [
+        "おいて",
+        "あって",
+        "しまって",
+        "みて"
+      ],
+      "answer_index": 0,
+      "explanation_id": "Memesan hotel sebelum dinas adalah tindakan persiapan → 〜ておく (bentuk て: おいて)."
+    },
+    "formula": "V-て + おく",
+    "context_id": "Melakukan tindakan terlebih dahulu sebagai persiapan sebelum acara/kejadian.",
+    "comparisons": [
+      {
+        "pattern": "〜ておく",
+        "diff_id": "Aksi aktif persiapan sebelum kejadian"
+      },
+      {
+        "pattern": "〜てある",
+        "diff_id": "Menekankan hasil kondisi yang sudah siap"
+      },
+      {
+        "pattern": "〜てしまう",
+        "diff_id": "Menyelesaikan tuntas atau penyesalan"
+      }
+    ],
+    "common_mistake_id": "Dalam obrolan cepat sehari-hari, 〜ておく sering disingkat menjadi 〜とく (mis. 買っておく → 買っとく).",
+    "mini_drills": [
+      {
+        "question_ruby": "<ruby>出張<rt>しゅっちょう</rt></ruby>の<ruby>前<rt>まえ</rt></ruby>にホテルを<ruby>予約<rt>よやく</rt></ruby>して（　　）ください。",
+        "options": [
+          "おいて",
+          "あって",
+          "しまって",
+          "みて"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Memesan hotel sebelum dinas adalah tindakan persiapan → 〜ておく (bentuk て: おいて)."
+      },
+      {
+        "question_ruby": "Pola <strong>〜ておく</strong> paling tepat digunakan untuk menyatakan:",
+        "options": [
+          "Melakukan sesuatu terlebih dahulu sebagai persiapan",
+          "Larangan keras dalam situasi darurat",
+          "Bentuk lampau kasual untuk teman dekat",
+          "Perbandingan dua benda secara fisik"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Makna inti 〜ておく: Melakukan sesuatu terlebih dahulu sebagai persiapan."
+      },
+      {
+        "question_ruby": "Manakah rumus sambung yang benar untuk pola <strong>〜ておく</strong>?",
+        "options": [
+          "V-て + おく",
+          "Adj-い + ながら + です",
+          "N + を + られる + ましょう",
+          "V-命令形 + かもしれません"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Rumus sambung standar: V-て + おく."
+      }
+    ]
+  },
+  {
+    "id": "g-n4-02",
+    "jlpt": "N4",
+    "textbook_ref": [
+      "Minna no Nihongo II - Ch. 29",
+      "Genki II - Ch. 18"
+    ],
+    "pattern": "〜てしまう",
+    "meaning_id": "Menyelesaikan tuntas / terlanjur (penyesalan)",
+    "nuance_id": "Memiliki dua nuansa: (1) menyelesaikan sesuatu sampai tuntas, atau (2) melakukan sesuatu secara tak sengaja / menimbulkan rasa sesal.",
+    "examples": [
+      {
+        "ruby": "<ruby>締切<rt>しめきり</rt></ruby>を<ruby>忘<rt>わす</rt></ruby>れてしまいました。",
+        "id": "Saya terlanjur melupakan tenggat waktunya."
+      },
+      {
+        "ruby": "この<ruby>本<rt>ほん</rt></ruby>を<ruby>全部<rt>ぜんぶ</rt></ruby><ruby>読<rt>よ</rt></ruby>んでしまいました。",
+        "id": "Saya sudah selesai membaca buku ini seluruhnya."
+      }
+    ],
+    "mini_quiz": {
+      "question_ruby": "<ruby>大切<rt>たいせつ</rt></ruby>なファイルを<ruby>消<rt>け</rt></ruby>して（　　）。",
+      "options": [
+        "しまいました",
+        "おきました",
+        "みました",
+        "ありました"
+      ],
+      "answer_index": 0,
+      "explanation_id": "Menghapus file penting tanpa sengaja menunjukkan penyesalan → 〜てしまいました."
+    },
+    "formula": "V-て + しまう",
+    "context_id": "Menyatakan penyelesaian tuntas ATAU kejadian tak sengaja yang disesali.",
+    "comparisons": [
+      {
+        "pattern": "〜てしまう",
+        "diff_id": "Tuntas / terlanjur (formal: 〜てしまいます)"
+      },
+      {
+        "pattern": "〜ちゃう / 〜じゃう",
+        "diff_id": "Kontraksi kasual sehari-hari"
+      }
+    ],
+    "common_mistake_id": "Konteks kalimat menentukan apakah nuansanya bangga (selesai baca seluruh buku) atau menyesal (terlanjur menghapus file).",
+    "mini_drills": [
+      {
+        "question_ruby": "<ruby>大切<rt>たいせつ</rt></ruby>なファイルを<ruby>消<rt>け</rt></ruby>して（　　）。",
+        "options": [
+          "しまいました",
+          "おきました",
+          "みました",
+          "ありました"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Menghapus file penting tanpa sengaja menunjukkan penyesalan → 〜てしまいました."
+      },
+      {
+        "question_ruby": "Pola <strong>〜てしまう</strong> paling tepat digunakan untuk menyatakan:",
+        "options": [
+          "Menyelesaikan tuntas / terlanjur (penyesalan)",
+          "Larangan keras dalam situasi darurat",
+          "Bentuk lampau kasual untuk teman dekat",
+          "Perbandingan dua benda secara fisik"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Makna inti 〜てしまう: Menyelesaikan tuntas / terlanjur (penyesalan)."
+      },
+      {
+        "question_ruby": "Manakah rumus sambung yang benar untuk pola <strong>〜てしまう</strong>?",
+        "options": [
+          "V-て + しまう",
+          "Adj-い + ながら + です",
+          "N + を + られる + ましょう",
+          "V-命令形 + かもしれません"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Rumus sambung standar: V-て + しまう."
+      }
+    ]
+  },
+  {
+    "id": "g-n4-03",
+    "jlpt": "N4",
+    "textbook_ref": [
+      "Minna no Nihongo II - Ch. 36",
+      "Genki II - Ch. 16"
+    ],
+    "pattern": "〜ようにする",
+    "meaning_id": "Berusaha membiasakan diri untuk ~",
+    "nuance_id": "Menunjukkan usaha sadar yang dilakukan rutin. Berbeda dengan 〜ようになる yang menunjukkan perubahan kemampuan secara bertahap.",
+    "examples": [
+      {
+        "ruby": "<ruby>毎日<rt>まいにち</rt></ruby>30<ruby>分<rt>ぷん</rt></ruby><ruby>日本語<rt>にほんご</rt></ruby>を<ruby>勉強<rt>べんきょう</rt></ruby>するようにしています。",
+        "id": "Saya berusaha membiasakan diri belajar bahasa Jepang 30 menit setiap hari."
+      }
+    ],
+    "mini_quiz": {
+      "question_ruby": "<ruby>遅刻<rt>ちこく</rt></ruby>しない（　　）しています。",
+      "options": [
+        "ように",
+        "ことに",
+        "ために",
+        "そうに"
+      ],
+      "answer_index": 0,
+      "explanation_id": "Pola berusaha/membiasakan diri: V-kamus / V-ない + ようにする."
+    },
+    "formula": "V-辞書形 / V-ない + ようにする",
+    "context_id": "Berusaha membiasakan diri melakukan (atau menghindari) suatu tindakan.",
+    "comparisons": [
+      {
+        "pattern": "〜ようにする",
+        "diff_id": "Usaha sadar rutin yang kita upayakan"
+      },
+      {
+        "pattern": "〜ようになる",
+        "diff_id": "Perubahan kemampuan/keadaan secara bertahap"
+      },
+      {
+        "pattern": "〜ことにする",
+        "diff_id": "Keputusan tegas yang sudah ditetapkan"
+      }
+    ],
+    "common_mistake_id": "Jangan tertukar dengan 〜ようになる: 毎日運動するようにしています (berusaha rutin olahraga).",
+    "mini_drills": [
+      {
+        "question_ruby": "<ruby>遅刻<rt>ちこく</rt></ruby>しない（　　）しています。",
+        "options": [
+          "ように",
+          "ことに",
+          "ために",
+          "そうに"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Pola berusaha/membiasakan diri: V-kamus / V-ない + ようにする."
+      },
+      {
+        "question_ruby": "Pola <strong>〜ようにする</strong> paling tepat digunakan untuk menyatakan:",
+        "options": [
+          "Berusaha membiasakan diri untuk ~",
+          "Larangan keras dalam situasi darurat",
+          "Bentuk lampau kasual untuk teman dekat",
+          "Perbandingan dua benda secara fisik"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Makna inti 〜ようにする: Berusaha membiasakan diri untuk ~."
+      },
+      {
+        "question_ruby": "Manakah rumus sambung yang benar untuk pola <strong>〜ようにする</strong>?",
+        "options": [
+          "V-辞書形 / V-ない + ようにする",
+          "Adj-い + ながら + です",
+          "N + を + られる + ましょう",
+          "V-命令形 + かもしれません"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Rumus sambung standar: V-辞書形 / V-ない + ようにする."
+      }
+    ]
+  },
+  {
+    "id": "g-n4-04",
+    "jlpt": "N4",
+    "textbook_ref": [
+      "Minna no Nihongo II - Ch. 44",
+      "Genki II - Ch. 13"
+    ],
+    "pattern": "〜すぎる",
+    "meaning_id": "Terlalu ~ (berlebihan)",
+    "nuance_id": "Menyatakan batas yang terlampaui (negatif/berlebihan). Dipasangkan pada V-stem atau stem kata sifat い/な.",
+    "examples": [
+      {
+        "ruby": "<ruby>昨日<rt>きのう</rt></ruby>は<ruby>残業<rt>ざんぎょう</rt></ruby>しすぎました。",
+        "id": "Kemarin saya lembur terlalu berlebihan."
+      }
+    ],
+    "mini_quiz": {
+      "question_ruby": "この<ruby>説明<rt>せつめい</rt></ruby>は<ruby>難<rt>むずか</rt></ruby>し（　　）ます。",
+      "options": [
+        "すぎ",
+        "やす",
+        "にく",
+        "そう"
+      ],
+      "answer_index": 0,
+      "explanation_id": "Kata sifat-い (hilangkan い) + すぎます = terlalu sulit."
+    },
+    "formula": "V-ます形 / Adj-い(x) / Adj-な + すぎる",
+    "context_id": "Menyatakan tingkat yang berlebihan atau melampaui batas wajar.",
+    "comparisons": [
+      {
+        "pattern": "〜すぎる",
+        "diff_id": "Terlalu berlebihan (umumnya negatif)"
+      },
+      {
+        "pattern": "とても〜",
+        "diff_id": "Sangat (netral/positif)"
+      }
+    ],
+    "common_mistake_id": "Khusus いい (baik) berubah menjadi よすぎる, bukan いすぎる.",
+    "mini_drills": [
+      {
+        "question_ruby": "この<ruby>説明<rt>せつめい</rt></ruby>は<ruby>難<rt>むずか</rt></ruby>し（　　）ます。",
+        "options": [
+          "すぎ",
+          "やす",
+          "にく",
+          "そう"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Kata sifat-い (hilangkan い) + すぎます = terlalu sulit."
+      },
+      {
+        "question_ruby": "Pola <strong>〜すぎる</strong> paling tepat digunakan untuk menyatakan:",
+        "options": [
+          "Terlalu ~ (berlebihan)",
+          "Larangan keras dalam situasi darurat",
+          "Bentuk lampau kasual untuk teman dekat",
+          "Perbandingan dua benda secara fisik"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Makna inti 〜すぎる: Terlalu ~ (berlebihan)."
+      },
+      {
+        "question_ruby": "Manakah rumus sambung yang benar untuk pola <strong>〜すぎる</strong>?",
+        "options": [
+          "V-ます形 / Adj-い(x) / Adj-な + すぎる",
+          "Adj-い + ながら + です",
+          "N + を + られる + ましょう",
+          "V-命令形 + かもしれません"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Rumus sambung standar: V-ます形 / Adj-い(x) / Adj-な + すぎる."
+      }
+    ]
+  },
+  {
+    "id": "g-n4-05",
+    "jlpt": "N4",
+    "textbook_ref": [
+      "Minna no Nihongo II - Ch. 49",
+      "Genki II - Ch. 19"
+    ],
+    "pattern": "お〜になる (Sonkeigo)",
+    "meaning_id": "Bentuk hormat untuk tindakan atasan/klien",
+    "nuance_id": "Digunakan HANYA untuk tindakan orang lain yang dihormati, BUKAN untuk diri sendiri. Untuk kata kerja tertentu ada bentuk khusus (mis. 見る → ご覧になる).",
+    "examples": [
+      {
+        "ruby": "<ruby>部長<rt>ぶちょう</rt></ruby>はもうお<ruby>帰<rt>かえ</rt></ruby>りになりました。",
+        "id": "Pak Manajer sudah pulang."
+      }
+    ],
+    "mini_quiz": {
+      "question_ruby": "<ruby>社長<rt>しゃちょう</rt></ruby>はこの<ruby>資料<rt>しりょう</rt></ruby>をお<ruby>読<rt>よ</rt></ruby>みに（　　）ましたか。",
+      "options": [
+        "なり",
+        "し",
+        "いたし",
+        "いただき"
+      ],
+      "answer_index": 0,
+      "explanation_id": "Pola Sonkeigo reguler: お + V-stem + になる."
+    },
+    "formula": "お + V-ます形 + になる (Sonkeigo)",
+    "context_id": "Meninggikan tindakan atasan, klien, atau orang yang dihormati.",
+    "comparisons": [
+      {
+        "pattern": "お〜になる",
+        "diff_id": "Sonkeigo reguler untuk tindakan orang lain"
+      },
+      {
+        "pattern": "お〜いたします",
+        "diff_id": "Kenjōgo untuk tindakan diri sendiri"
+      }
+    ],
+    "common_mistake_id": "DILARANG memakai お〜になる untuk tindakan sendiri atau rekan kantor sendiri di depan klien eksternal (aturan Uchi-Soto).",
+    "mini_drills": [
+      {
+        "question_ruby": "<ruby>社長<rt>しゃちょう</rt></ruby>はこの<ruby>資料<rt>しりょう</rt></ruby>をお<ruby>読<rt>よ</rt></ruby>みに（　　）ましたか。",
+        "options": [
+          "なり",
+          "し",
+          "いたし",
+          "いただき"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Pola Sonkeigo reguler: お + V-stem + になる."
+      },
+      {
+        "question_ruby": "Pola <strong>お〜になる (Sonkeigo)</strong> paling tepat digunakan untuk menyatakan:",
+        "options": [
+          "Bentuk hormat untuk tindakan atasan/klien",
+          "Larangan keras dalam situasi darurat",
+          "Bentuk lampau kasual untuk teman dekat",
+          "Perbandingan dua benda secara fisik"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Makna inti お〜になる (Sonkeigo): Bentuk hormat untuk tindakan atasan/klien."
+      },
+      {
+        "question_ruby": "Manakah rumus sambung yang benar untuk pola <strong>お〜になる (Sonkeigo)</strong>?",
+        "options": [
+          "お + V-ます形 + になる (Sonkeigo)",
+          "Adj-い + ながら + です",
+          "N + を + られる + ましょう",
+          "V-命令形 + かもしれません"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Rumus sambung standar: お + V-ます形 + になる (Sonkeigo)."
+      }
+    ]
+  },
+  {
+    "id": "g-n4-06",
+    "jlpt": "N4",
+    "textbook_ref": [
+      "Minna no Nihongo II - Ch. 50",
+      "Genki II - Ch. 20"
+    ],
+    "pattern": "お〜します / お〜いたします (Kenjōgo)",
+    "meaning_id": "Bentuk rendah hati untuk tindakan saya demi Anda",
+    "nuance_id": "Merendahkan tindakan diri sendiri yang ditujukan kepada atasan atau klien. Memakai いたします terasa jauh lebih formal dan profesional dalam bisnis.",
+    "examples": [
+      {
+        "ruby": "<ruby>後<rt>あと</rt></ruby>ほど<ruby>資料<rt>しりょう</rt></ruby>をお<ruby>送<rt>おく</rt></ruby>りいたします。",
+        "id": "Nanti akan segera saya kirimkan dokumennya kepada Anda."
+      }
+    ],
+    "mini_quiz": {
+      "question_ruby": "<ruby>荷物<rt>にもつ</rt></ruby>をお<ruby>持<rt>も</rt></ruby>ち（　　）。",
+      "options": [
+        "いたします",
+        "になります",
+        "なさいます",
+        "いらっしゃいます"
+      ],
+      "answer_index": 0,
+      "explanation_id": "Karena pembicara menawarkan diri membawa barang lawan bicara, gunakan Kenjōgo: お持ちいたします."
+    },
+    "formula": "お + V-ます形 + します / いたします (Kenjōgo)",
+    "context_id": "Merendahkan tindakan sendiri yang diarahkan demi kepentingan atasan/klien.",
+    "comparisons": [
+      {
+        "pattern": "お〜します",
+        "diff_id": "Kenjōgo standar"
+      },
+      {
+        "pattern": "お〜いたします",
+        "diff_id": "Kenjōgo sangat formal (standar bisnis)"
+      }
+    ],
+    "common_mistake_id": "Untuk kata kerja kelompok 3 (Suru-verb 2 kanji), gunakan ご + N + いたします (mis. ご連絡いたします).",
+    "mini_drills": [
+      {
+        "question_ruby": "<ruby>荷物<rt>にもつ</rt></ruby>をお<ruby>持<rt>も</rt></ruby>ち（　　）。",
+        "options": [
+          "いたします",
+          "になります",
+          "なさいます",
+          "いらっしゃいます"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Karena pembicara menawarkan diri membawa barang lawan bicara, gunakan Kenjōgo: お持ちいたします."
+      },
+      {
+        "question_ruby": "Pola <strong>お〜します / お〜いたします (Kenjōgo)</strong> paling tepat digunakan untuk menyatakan:",
+        "options": [
+          "Bentuk rendah hati untuk tindakan saya demi Anda",
+          "Larangan keras dalam situasi darurat",
+          "Bentuk lampau kasual untuk teman dekat",
+          "Perbandingan dua benda secara fisik"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Makna inti お〜します / お〜いたします (Kenjōgo): Bentuk rendah hati untuk tindakan saya demi Anda."
+      },
+      {
+        "question_ruby": "Manakah rumus sambung yang benar untuk pola <strong>お〜します / お〜いたします (Kenjōgo)</strong>?",
+        "options": [
+          "お + V-ます形 + します / いたします (Kenjōgo)",
+          "Adj-い + ながら + です",
+          "N + を + られる + ましょう",
+          "V-命令形 + かもしれません"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Rumus sambung standar: お + V-ます形 + します / いたします (Kenjōgo)."
+      }
+    ]
+  },
+  {
+    "id": "g-n3-01",
+    "jlpt": "N3",
+    "textbook_ref": [
+      "Nihongo Sō-Matome N3 - W1",
+      "Shin Kanzen Master N3 - Ch. 2"
+    ],
+    "pattern": "〜ことにしている",
+    "meaning_id": "Menetapkan sebagai aturan/kebiasaan pribadi",
+    "nuance_id": "Lebih kuat dan tegas daripada 〜ようにしている. Menunjukkan aturan hidup yang benar-benar diputuskan sendiri (mis. 'Saya selalu...').",
+    "examples": [
+      {
+        "ruby": "<ruby>毎日<rt>まいにち</rt></ruby>メールを<ruby>朝<rt>あさ</rt></ruby>9<ruby>時<rt>じ</rt></ruby>に<ruby>確認<rt>かくにん</rt></ruby>することにしています。",
+        "id": "Saya membiasakan/menetapkan aturan untuk mengecek email tiap jam 9 pagi."
+      }
+    ],
+    "mini_quiz": {
+      "question_ruby": "<ruby>仕事<rt>しごと</rt></ruby>の<ruby>後<rt>あと</rt></ruby>は<ruby>必<rt>かなら</rt></ruby>ず<ruby>机<rt>つくえ</rt></ruby>を<ruby>片付<rt>かたづ</rt></ruby>ける（　　）にしています。",
+      "options": [
+        "こと",
+        "よう",
+        "もの",
+        "わけ"
+      ],
+      "answer_index": 0,
+      "explanation_id": "Kebiasaan yang ditetapkan secara tegas sebagai aturan pribadi menggunakan V-kamus + ことにしています."
+    },
+    "formula": "V-辞書形 / V-ない + ことにしている",
+    "context_id": "Menetapkan aturan atau prinsip kebiasaan pribadi yang dijalankan konsisten.",
+    "comparisons": [
+      {
+        "pattern": "〜ことにしている",
+        "diff_id": "Aturan pribadi yang tegas"
+      },
+      {
+        "pattern": "〜ようにしている",
+        "diff_id": "Usaha membiasakan diri (lebih lunak)"
+      }
+    ],
+    "common_mistake_id": "Gunakan bentuk ことにしている (sedang berlangsung) untuk kebiasaan rutin, bukan ことにした (keputusan sekali).",
+    "mini_drills": [
+      {
+        "question_ruby": "<ruby>仕事<rt>しごと</rt></ruby>の<ruby>後<rt>あと</rt></ruby>は<ruby>必<rt>かなら</rt></ruby>ず<ruby>机<rt>つくえ</rt></ruby>を<ruby>片付<rt>かたづ</rt></ruby>ける（　　）にしています。",
+        "options": [
+          "こと",
+          "よう",
+          "もの",
+          "わけ"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Kebiasaan yang ditetapkan secara tegas sebagai aturan pribadi menggunakan V-kamus + ことにしています."
+      },
+      {
+        "question_ruby": "Pola <strong>〜ことにしている</strong> paling tepat digunakan untuk menyatakan:",
+        "options": [
+          "Menetapkan sebagai aturan/kebiasaan pribadi",
+          "Larangan keras dalam situasi darurat",
+          "Bentuk lampau kasual untuk teman dekat",
+          "Perbandingan dua benda secara fisik"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Makna inti 〜ことにしている: Menetapkan sebagai aturan/kebiasaan pribadi."
+      },
+      {
+        "question_ruby": "Manakah rumus sambung yang benar untuk pola <strong>〜ことにしている</strong>?",
+        "options": [
+          "V-辞書形 / V-ない + ことにしている",
+          "Adj-い + ながら + です",
+          "N + を + られる + ましょう",
+          "V-命令形 + かもしれません"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Rumus sambung standar: V-辞書形 / V-ない + ことにしている."
+      }
+    ]
+  },
+  {
+    "id": "g-n3-02",
+    "jlpt": "N3",
+    "textbook_ref": [
+      "Nihongo Sō-Matome N3 - W2",
+      "Shin Kanzen Master N3 - Ch. 4"
+    ],
+    "pattern": "〜おかげで / 〜せいで",
+    "meaning_id": "Berkat ~ (positif) / Gara-gara ~ (negatif)",
+    "nuance_id": "おかげで dipakai untuk hasil positif yang disyukuri; せいで dipakai untuk menyalahkan penyebab hasil buruk. Di bisnis, hindari memakai せいで terhadap klien/atasan!",
+    "examples": [
+      {
+        "ruby": "<ruby>皆様<rt>みなさま</rt></ruby>のご<ruby>協力<rt>きょうりょく</rt></ruby>のおかげで、<ruby>目標<rt>もくひょう</rt></ruby>を<ruby>達成<rt>たっせい</rt></ruby>できました。",
+        "id": "Berkat kerja sama Anda sekalian, kami berhasil mencapai target."
+      }
+    ],
+    "mini_quiz": {
+      "question_ruby": "<ruby>先輩<rt>せんぱい</rt></ruby>に<ruby>教<rt>おし</rt></ruby>えてもらった（　　）、<ruby>問題<rt>もんだい</rt></ruby>が<ruby>解決<rt>かいけつ</rt></ruby>しました。",
+      "options": [
+        "おかげで",
+        "せいで",
+        "くせに",
+        "わりに"
+      ],
+      "answer_index": 0,
+      "explanation_id": "Hasilnya positif (masalah terselesaikan berkat bantuan senior) → gunakan おかげで."
+    },
+    "formula": "Bentuk Biasa / Nの + おかげで (positif) · せいで (negatif)",
+    "context_id": "Menyatakan penyebab hasil baik (おかげで) atau hasil buruk (せいで).",
+    "comparisons": [
+      {
+        "pattern": "〜おかげで",
+        "diff_id": "Berkat ~ (rasa syukur, hasil baik)"
+      },
+      {
+        "pattern": "〜せいで",
+        "diff_id": "Gara-gara ~ (menyalahkan, hasil buruk)"
+      }
+    ],
+    "common_mistake_id": "Hindari memakai せいで dalam komunikasi bisnis formal; ganti dengan 〜ため atau 〜により agar terdengar objektif.",
+    "mini_drills": [
+      {
+        "question_ruby": "<ruby>先輩<rt>せんぱい</rt></ruby>に<ruby>教<rt>おし</rt></ruby>えてもらった（　　）、<ruby>問題<rt>もんだい</rt></ruby>が<ruby>解決<rt>かいけつ</rt></ruby>しました。",
+        "options": [
+          "おかげで",
+          "せいで",
+          "くせに",
+          "わりに"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Hasilnya positif (masalah terselesaikan berkat bantuan senior) → gunakan おかげで."
+      },
+      {
+        "question_ruby": "Pola <strong>〜おかげで / 〜せいで</strong> paling tepat digunakan untuk menyatakan:",
+        "options": [
+          "Berkat ~ (positif) / Gara-gara ~ (negatif)",
+          "Larangan keras dalam situasi darurat",
+          "Bentuk lampau kasual untuk teman dekat",
+          "Perbandingan dua benda secara fisik"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Makna inti 〜おかげで / 〜せいで: Berkat ~ (positif) / Gara-gara ~ (negatif)."
+      },
+      {
+        "question_ruby": "Manakah rumus sambung yang benar untuk pola <strong>〜おかげで / 〜せいで</strong>?",
+        "options": [
+          "Bentuk Biasa / Nの + おかげで (positif) · せいで (negatif)",
+          "Adj-い + ながら + です",
+          "N + を + られる + ましょう",
+          "V-命令形 + かもしれません"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Rumus sambung standar: Bentuk Biasa / Nの + おかげで (positif) · せいで (negatif)."
+      }
+    ]
+  },
+  {
+    "id": "g-n3-03",
+    "jlpt": "N3",
+    "textbook_ref": [
+      "Nihongo Sō-Matome N3 - W3",
+      "Shin Kanzen Master N3 - Ch. 5"
+    ],
+    "pattern": "〜に関して（は）",
+    "meaning_id": "Terkait / mengenai ~ (formal)",
+    "nuance_id": "Versi lebih formal dan bisnis dari 〜について. Sangat sering muncul di email kerja, rapat, dan dokumen laporan.",
+    "examples": [
+      {
+        "ruby": "<ruby>納期<rt>のうき</rt></ruby>に<ruby>関<rt>かん</rt></ruby>して、<ruby>改<rt>あらた</rt></ruby>めてご<ruby>連絡<rt>れんらく</rt></ruby>いたします。",
+        "id": "Terkait tenggat pengiriman, saya akan menghubungi Anda kembali."
+      }
+    ],
+    "mini_quiz": {
+      "question_ruby": "この<ruby>計画<rt>けいかく</rt></ruby>（　　）、ご<ruby>意見<rt>いけん</rt></ruby>をお<ruby>聞<rt>き</rt></ruby>かせください。",
+      "options": [
+        "に関して",
+        "に対して",
+        "にとって",
+        "によって"
+      ],
+      "answer_index": 0,
+      "explanation_id": "Menanyakan pendapat 'mengenai/terkait' rencana ini → に関して."
+    },
+    "formula": "N + に関して（は） / に関する + N",
+    "context_id": "Membahas topik secara formal dan menyeluruh (versi bisnis dari について).",
+    "comparisons": [
+      {
+        "pattern": "〜に関して",
+        "diff_id": "Terkait/mengenai (formal, email & rapat)"
+      },
+      {
+        "pattern": "〜に対して",
+        "diff_id": "Terhadap (sasaran sikap/tindakan)"
+      }
+    ],
+    "common_mistake_id": "Jika memodifikasi kata benda di belakangnya, wajib ubah menjadi に関する (mis. 納期に関する質問).",
+    "mini_drills": [
+      {
+        "question_ruby": "この<ruby>計画<rt>けいかく</rt></ruby>（　　）、ご<ruby>意見<rt>いけん</rt></ruby>をお<ruby>聞<rt>き</rt></ruby>かせください。",
+        "options": [
+          "に関して",
+          "に対して",
+          "にとって",
+          "によって"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Menanyakan pendapat 'mengenai/terkait' rencana ini → に関して."
+      },
+      {
+        "question_ruby": "Pola <strong>〜に関して（は）</strong> paling tepat digunakan untuk menyatakan:",
+        "options": [
+          "Terkait / mengenai ~ (formal)",
+          "Larangan keras dalam situasi darurat",
+          "Bentuk lampau kasual untuk teman dekat",
+          "Perbandingan dua benda secara fisik"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Makna inti 〜に関して（は）: Terkait / mengenai ~ (formal)."
+      },
+      {
+        "question_ruby": "Manakah rumus sambung yang benar untuk pola <strong>〜に関して（は）</strong>?",
+        "options": [
+          "N + に関して（は） / に関する + N",
+          "Adj-い + ながら + です",
+          "N + を + られる + ましょう",
+          "V-命令形 + かもしれません"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Rumus sambung standar: N + に関して（は） / に関する + N."
+      }
+    ]
+  },
+  {
+    "id": "g-n3-04",
+    "jlpt": "N3",
+    "textbook_ref": [
+      "Nihongo Sō-Matome N3 - W4",
+      "Shin Kanzen Master N3 - Ch. 6"
+    ],
+    "pattern": "〜わけではない",
+    "meaning_id": "Bukan berarti ~ (penolakan parsial)",
+    "nuance_id": "Dipakai untuk meluruskan kesalahpahaman secara halus (mis. 'Bukan berarti saya menolak, hanya saja...'). Sangat diplomatis dalam komunikasi Jepang.",
+    "examples": [
+      {
+        "ruby": "<ruby>反対<rt>はんたい</rt></ruby>しているわけではありませんが、<ruby>時間<rt>じかん</rt></ruby>が<ruby>足<rt>た</rt></ruby>りないと思います。",
+        "id": "Bukan berarti saya menentang, tapi menurut saya waktunya kurang."
+      }
+    ],
+    "mini_quiz": {
+      "question_ruby": "<ruby>日本語<rt>にほんご</rt></ruby>が<ruby>嫌<rt>きら</rt></ruby>いな（　　）が、<ruby>敬語<rt>けいご</rt></ruby>は<ruby>難<rt>むずか</rt></ruby>しいです。",
+      "options": [
+        "わけではない",
+        "はずがない",
+        "にちがいない",
+        "ばかりだ"
+      ],
+      "answer_index": 0,
+      "explanation_id": "Menyangkal sebagian ('bukan berarti tidak suka, tapi...') → わけではない."
+    },
+    "formula": "Bentuk Biasa / Nの + わけではない",
+    "context_id": "Menyangkal kesimpulan ekstrem secara diplomatis (bukan berarti sepenuhnya...).",
+    "comparisons": [
+      {
+        "pattern": "〜わけではない",
+        "diff_id": "Bukan berarti ~ (penolakan parsial halus)"
+      },
+      {
+        "pattern": "〜はずがない",
+        "diff_id": "Mustahil / tidak mungkin (keyakinan kuat)"
+      }
+    ],
+    "common_mistake_id": "Sangat berguna saat berbeda pendapat di rapat Jepang agar tidak terdengar menolak mentah-mentah.",
+    "mini_drills": [
+      {
+        "question_ruby": "<ruby>日本語<rt>にほんご</rt></ruby>が<ruby>嫌<rt>きら</rt></ruby>いな（　　）が、<ruby>敬語<rt>けいご</rt></ruby>は<ruby>難<rt>むずか</rt></ruby>しいです。",
+        "options": [
+          "わけではない",
+          "はずがない",
+          "にちがいない",
+          "ばかりだ"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Menyangkal sebagian ('bukan berarti tidak suka, tapi...') → わけではない."
+      },
+      {
+        "question_ruby": "Pola <strong>〜わけではない</strong> paling tepat digunakan untuk menyatakan:",
+        "options": [
+          "Bukan berarti ~ (penolakan parsial)",
+          "Larangan keras dalam situasi darurat",
+          "Bentuk lampau kasual untuk teman dekat",
+          "Perbandingan dua benda secara fisik"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Makna inti 〜わけではない: Bukan berarti ~ (penolakan parsial)."
+      },
+      {
+        "question_ruby": "Manakah rumus sambung yang benar untuk pola <strong>〜わけではない</strong>?",
+        "options": [
+          "Bentuk Biasa / Nの + わけではない",
+          "Adj-い + ながら + です",
+          "N + を + られる + ましょう",
+          "V-命令形 + かもしれません"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Rumus sambung standar: Bentuk Biasa / Nの + わけではない."
+      }
+    ]
+  },
+  {
+    "id": "g-n3-05",
+    "jlpt": "N3",
+    "textbook_ref": [
+      "Nihongo Sō-Matome N3 - W5",
+      "Shin Kanzen Master N3 - Ch. 7"
+    ],
+    "pattern": "〜うちに",
+    "meaning_id": "Selagi / mumpung ~ (sebelum kondisi berubah)",
+    "nuance_id": "Berbeda dengan 〜あいだに, pola 〜うちに menekankan urgensi untuk bertindak sebelum keadaan saat ini berubah.",
+    "examples": [
+      {
+        "ruby": "<ruby>忘<rt>わす</rt></ruby>れないうちにメモを<ruby>取<rt>と</rt></ruby>っておきましょう。",
+        "id": "Mari kita catat selagi belum lupa."
+      }
+    ],
+    "mini_quiz": {
+      "question_ruby": "<ruby>時間<rt>じかん</rt></ruby>がある（　　）、<ruby>準備<rt>じゅんび</rt></ruby>を<ruby>進<rt>すす</rt></ruby>めておきます。",
+      "options": [
+        "うちに",
+        "とおりに",
+        "たびに",
+        "かわりに"
+      ],
+      "answer_index": 0,
+      "explanation_id": "Melakukan persiapan 'mumpung masih ada waktu' → うちに."
+    },
+    "formula": "V-辞書形 / V-ない / Adj / Nの + うちに",
+    "context_id": "Melakukan sesuatu selagi kondisi masih memungkinkan sebelum berubah.",
+    "comparisons": [
+      {
+        "pattern": "〜うちに",
+        "diff_id": "Selagi/mumpung (ada urgensi sebelum berubah)"
+      },
+      {
+        "pattern": "〜あいだに",
+        "diff_id": "Selama rentang waktu (netral)"
+      }
+    ],
+    "common_mistake_id": "Jangan pakai 〜うちに untuk jadwal pasti yang tidak punya nuansa perubahan mendadak.",
+    "mini_drills": [
+      {
+        "question_ruby": "<ruby>時間<rt>じかん</rt></ruby>がある（　　）、<ruby>準備<rt>じゅんび</rt></ruby>を<ruby>進<rt>すす</rt></ruby>めておきます。",
+        "options": [
+          "うちに",
+          "とおりに",
+          "たびに",
+          "かわりに"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Melakukan persiapan 'mumpung masih ada waktu' → うちに."
+      },
+      {
+        "question_ruby": "Pola <strong>〜うちに</strong> paling tepat digunakan untuk menyatakan:",
+        "options": [
+          "Selagi / mumpung ~ (sebelum kondisi berubah)",
+          "Larangan keras dalam situasi darurat",
+          "Bentuk lampau kasual untuk teman dekat",
+          "Perbandingan dua benda secara fisik"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Makna inti 〜うちに: Selagi / mumpung ~ (sebelum kondisi berubah)."
+      },
+      {
+        "question_ruby": "Manakah rumus sambung yang benar untuk pola <strong>〜うちに</strong>?",
+        "options": [
+          "V-辞書形 / V-ない / Adj / Nの + うちに",
+          "Adj-い + ながら + です",
+          "N + を + られる + ましょう",
+          "V-命令形 + かもしれません"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Rumus sambung standar: V-辞書形 / V-ない / Adj / Nの + うちに."
+      }
+    ]
+  },
+  {
+    "id": "g-n3-06",
+    "jlpt": "N3",
+    "textbook_ref": [
+      "Nihongo Sō-Matome N3 - W6",
+      "Shin Kanzen Master N3 - Ch. 8"
+    ],
+    "pattern": "〜ていただく / 〜ていただけますか",
+    "meaning_id": "Memohon dengan sangat sopan agar lawan bicara melakukan ~",
+    "nuance_id": "Standar emas permintaan bisnis di Jepang. Jauh lebih hormat dibanding 〜てください.",
+    "examples": [
+      {
+        "ruby": "<ruby>明日<rt>あした</rt></ruby>までにご<ruby>確認<rt>かくにん</rt></ruby>いただけますでしょうか。",
+        "id": "Apakah Anda berkenan memeriksanya paling lambat besok?"
+      }
+    ],
+    "mini_quiz": {
+      "question_ruby": "こちらにサインをして（　　）でしょうか。",
+      "options": [
+        "いただけます",
+        "くださいます",
+        "あげます",
+        "もらいます"
+      ],
+      "answer_index": 0,
+      "explanation_id": "Permintaan paling sopan dan standar bisnis: 〜ていただけますでしょうか."
+    },
+    "formula": "V-て + いただく / いただけますでしょうか",
+    "context_id": "Memohon tindakan atasan/klien dengan sangat hormat (standar emas email bisnis).",
+    "comparisons": [
+      {
+        "pattern": "〜ていただけますか",
+        "diff_id": "Bisakah Anda ~ (sopan bisnis)"
+      },
+      {
+        "pattern": "〜ていただけますでしょうか",
+        "diff_id": "Apakah Anda berkenan ~ (sangat hormat)"
+      }
+    ],
+    "common_mistake_id": "Jangan digabung ganda dengan くださる secara keliru; cukup ご確認いただけますでしょうか.",
+    "mini_drills": [
+      {
+        "question_ruby": "こちらにサインをして（　　）でしょうか。",
+        "options": [
+          "いただけます",
+          "くださいます",
+          "あげます",
+          "もらいます"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Permintaan paling sopan dan standar bisnis: 〜ていただけますでしょうか."
+      },
+      {
+        "question_ruby": "Pola <strong>〜ていただく / 〜ていただけますか</strong> paling tepat digunakan untuk menyatakan:",
+        "options": [
+          "Memohon dengan sangat sopan agar lawan bicara melakukan ~",
+          "Larangan keras dalam situasi darurat",
+          "Bentuk lampau kasual untuk teman dekat",
+          "Perbandingan dua benda secara fisik"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Makna inti 〜ていただく / 〜ていただけますか: Memohon dengan sangat sopan agar lawan bicara melakukan ~."
+      },
+      {
+        "question_ruby": "Manakah rumus sambung yang benar untuk pola <strong>〜ていただく / 〜ていただけますか</strong>?",
+        "options": [
+          "V-て + いただく / いただけますでしょうか",
+          "Adj-い + ながら + です",
+          "N + を + られる + ましょう",
+          "V-命令形 + かもしれません"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Rumus sambung standar: V-て + いただく / いただけますでしょうか."
+      }
+    ]
+  },
+  {
+    "id": "g-n2-01",
+    "jlpt": "N2",
+    "textbook_ref": [
+      "Nihongo Sō-Matome N2 - W1",
+      "Shin Kanzen Master N2 - Ch. 1"
+    ],
+    "pattern": "〜次第（しだい）",
+    "meaning_id": "Segera setelah ~ / bergantung pada ~",
+    "nuance_id": "Dengan V-stem (分かり次第), berarti 'segera setelah' (sangat sering dipakai di email bisnis!). Dengan kata benda (努力次第), berarti 'tergantung pada'.",
+    "examples": [
+      {
+        "ruby": "<ruby>詳細<rt>しょうさい</rt></ruby>が<ruby>分<rt>わ</rt></ruby>かり<ruby>次第<rt>しだい</rt></ruby>、ご<ruby>連絡<rt>れんらく</rt></ruby>いたします。",
+        "id": "Segera setelah detailnya diketahui, saya akan menghubungi Anda."
+      }
+    ],
+    "mini_quiz": {
+      "question_ruby": "<ruby>準備<rt>じゅんび</rt></ruby>が（　　）<ruby>次第<rt>しだい</rt></ruby>、<ruby>出荷<rt>しゅっか</rt></ruby>いたします。",
+      "options": [
+        "でき",
+        "できる",
+        "できた",
+        "できて"
+      ],
+      "answer_index": 0,
+      "explanation_id": "Pola 'segera setelah' menggunakan V-stem (masu-stem) + 次第: でき次第."
+    },
+    "formula": "V-ます形 + 次第 (segera setelah) · N + 次第 (tergantung)",
+    "context_id": "Menyatakan tindakan langsung menyusul setelah syarat terpenuhi.",
+    "comparisons": [
+      {
+        "pattern": "V-stem + 次第",
+        "diff_id": "Segera setelah ~ (sangat umum di email)"
+      },
+      {
+        "pattern": "N + 次第だ",
+        "diff_id": "Tergantung pada ~"
+      }
+    ],
+    "common_mistake_id": "Kalimat belakang V-stem + 次第 harus berupa niat/rencana masa depan, BUKAN kejadian lampau.",
+    "mini_drills": [
+      {
+        "question_ruby": "<ruby>準備<rt>じゅんび</rt></ruby>が（　　）<ruby>次第<rt>しだい</rt></ruby>、<ruby>出荷<rt>しゅっか</rt></ruby>いたします。",
+        "options": [
+          "でき",
+          "できる",
+          "できた",
+          "できて"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Pola 'segera setelah' menggunakan V-stem (masu-stem) + 次第: でき次第."
+      },
+      {
+        "question_ruby": "Pola <strong>〜次第（しだい）</strong> paling tepat digunakan untuk menyatakan:",
+        "options": [
+          "Segera setelah ~ / bergantung pada ~",
+          "Larangan keras dalam situasi darurat",
+          "Bentuk lampau kasual untuk teman dekat",
+          "Perbandingan dua benda secara fisik"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Makna inti 〜次第（しだい）: Segera setelah ~ / bergantung pada ~."
+      },
+      {
+        "question_ruby": "Manakah rumus sambung yang benar untuk pola <strong>〜次第（しだい）</strong>?",
+        "options": [
+          "V-ます形 + 次第 (segera setelah) · N + 次第 (tergantung)",
+          "Adj-い + ながら + です",
+          "N + を + られる + ましょう",
+          "V-命令形 + かもしれません"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Rumus sambung standar: V-ます形 + 次第 (segera setelah) · N + 次第 (tergantung)."
+      }
+    ]
+  },
+  {
+    "id": "g-n2-02",
+    "jlpt": "N2",
+    "textbook_ref": [
+      "Nihongo Sō-Matome N2 - W2",
+      "Shin Kanzen Master N2 - Ch. 3"
+    ],
+    "pattern": "〜に基づいて（もとづいて）",
+    "meaning_id": "Berdasarkan ~ (data, fakta, aturan)",
+    "nuance_id": "Menunjukkan dasar objektif yang terverifikasi (mis. hasil survei, hukum, kontrak). Sangat umum di presentasi dan laporan analisis.",
+    "examples": [
+      {
+        "ruby": "<ruby>調査<rt>ちょうさ</rt></ruby><ruby>結果<rt>けっか</rt></ruby>に<ruby>基<rt>もと</rt></ruby>づいて、<ruby>改善案<rt>かいぜんあん</rt></ruby>を<ruby>作成<rt>さくせい</rt></ruby>しました。",
+        "id": "Berdasarkan hasil investigasi, saya menyusun rencana perbaikan."
+      }
+    ],
+    "mini_quiz": {
+      "question_ruby": "<ruby>実際<rt>じっさい</rt></ruby>のデータに（　　）、<ruby>計画<rt>けいかく</rt></ruby>を<ruby>見直<rt>みなお</rt></ruby>します。",
+      "options": [
+        "基づいて",
+        "向けて",
+        "対して",
+        "応じて"
+      ],
+      "answer_index": 0,
+      "explanation_id": "'Berdasarkan data aktual' → に基づいて."
+    },
+    "formula": "N + に基づいて / に基づく + N",
+    "context_id": "Menyatakan keputusan/karya yang berlandaskan fakta, data, kontrak, atau aturan objektif.",
+    "comparisons": [
+      {
+        "pattern": "〜に基づいて",
+        "diff_id": "Berdasarkan data/aturan objektif"
+      },
+      {
+        "pattern": "〜を踏まえて",
+        "diff_id": "Dengan mempertimbangkan konteks/pengalaman"
+      }
+    ],
+    "common_mistake_id": "Di depan kata benda, gunakan に基づく (mis. データに基づく分析).",
+    "mini_drills": [
+      {
+        "question_ruby": "<ruby>実際<rt>じっさい</rt></ruby>のデータに（　　）、<ruby>計画<rt>けいかく</rt></ruby>を<ruby>見直<rt>みなお</rt></ruby>します。",
+        "options": [
+          "基づいて",
+          "向けて",
+          "対して",
+          "応じて"
+        ],
+        "answer_index": 0,
+        "explanation_id": "'Berdasarkan data aktual' → に基づいて."
+      },
+      {
+        "question_ruby": "Pola <strong>〜に基づいて（もとづいて）</strong> paling tepat digunakan untuk menyatakan:",
+        "options": [
+          "Berdasarkan ~ (data, fakta, aturan)",
+          "Larangan keras dalam situasi darurat",
+          "Bentuk lampau kasual untuk teman dekat",
+          "Perbandingan dua benda secara fisik"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Makna inti 〜に基づいて（もとづいて）: Berdasarkan ~ (data, fakta, aturan)."
+      },
+      {
+        "question_ruby": "Manakah rumus sambung yang benar untuk pola <strong>〜に基づいて（もとづいて）</strong>?",
+        "options": [
+          "N + に基づいて / に基づく + N",
+          "Adj-い + ながら + です",
+          "N + を + られる + ましょう",
+          "V-命令形 + かもしれません"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Rumus sambung standar: N + に基づいて / に基づく + N."
+      }
+    ]
+  },
+  {
+    "id": "g-n2-03",
+    "jlpt": "N2",
+    "textbook_ref": [
+      "Nihongo Sō-Matome N2 - W3",
+      "Shin Kanzen Master N2 - Ch. 5"
+    ],
+    "pattern": "〜を踏まえて（ふまえて）",
+    "meaning_id": "Dengan mempertimbangkan / berpijak pada ~",
+    "nuance_id": "Lebih bernuansa strategis dibanding に基づいて: memperhitungkan konteks, masukan, atau pengalaman sebelumnya saat mengambil keputusan.",
+    "examples": [
+      {
+        "ruby": "<ruby>前回<rt>ぜんかい</rt></ruby>の<ruby>反省<rt>はんせい</rt></ruby>を<ruby>踏<rt>ふ</rt></ruby>まえて、<ruby>手順<rt>てじゅん</rt></ruby>を<ruby>修正<rt>しゅうせい</rt></ruby>しました。",
+        "id": "Dengan mempertimbangkan evaluasi sebelumnya, kami merevisi prosedurnya."
+      }
+    ],
+    "mini_quiz": {
+      "question_ruby": "<ruby>顧客<rt>こきゃく</rt></ruby>からの<ruby>要望<rt>ようぼう</rt></ruby>を（　　）、<ruby>仕様<rt>しよう</rt></ruby>を<ruby>決定<rt>けってい</rt></ruby>しました。",
+      "options": [
+        "踏まえて",
+        "めぐって",
+        "通じて",
+        "込めて"
+      ],
+      "answer_index": 0,
+      "explanation_id": "Memutuskan spesifikasi dengan mempertimbangkan permintaan klien → を踏まえて."
+    },
+    "formula": "N + を踏まえて / を踏まえた + N",
+    "context_id": "Mengambil langkah strategis dengan memperhitungkan masukan atau evaluasi sebelumnya.",
+    "comparisons": [
+      {
+        "pattern": "〜を踏まえて",
+        "diff_id": "Berpijak pada evaluasi/konteks"
+      },
+      {
+        "pattern": "〜に応じて",
+        "diff_id": "Menyesuaikan dengan perubahan kondisi"
+      }
+    ],
+    "common_mistake_id": "Gunakan partikel を (bukan に) sebelum 踏まえて.",
+    "mini_drills": [
+      {
+        "question_ruby": "<ruby>顧客<rt>こきゃく</rt></ruby>からの<ruby>要望<rt>ようぼう</rt></ruby>を（　　）、<ruby>仕様<rt>しよう</rt></ruby>を<ruby>決定<rt>けってい</rt></ruby>しました。",
+        "options": [
+          "踏まえて",
+          "めぐって",
+          "通じて",
+          "込めて"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Memutuskan spesifikasi dengan mempertimbangkan permintaan klien → を踏まえて."
+      },
+      {
+        "question_ruby": "Pola <strong>〜を踏まえて（ふまえて）</strong> paling tepat digunakan untuk menyatakan:",
+        "options": [
+          "Dengan mempertimbangkan / berpijak pada ~",
+          "Larangan keras dalam situasi darurat",
+          "Bentuk lampau kasual untuk teman dekat",
+          "Perbandingan dua benda secara fisik"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Makna inti 〜を踏まえて（ふまえて）: Dengan mempertimbangkan / berpijak pada ~."
+      },
+      {
+        "question_ruby": "Manakah rumus sambung yang benar untuk pola <strong>〜を踏まえて（ふまえて）</strong>?",
+        "options": [
+          "N + を踏まえて / を踏まえた + N",
+          "Adj-い + ながら + です",
+          "N + を + られる + ましょう",
+          "V-命令形 + かもしれません"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Rumus sambung standar: N + を踏まえて / を踏まえた + N."
+      }
+    ]
+  },
+  {
+    "id": "g-n2-04",
+    "jlpt": "N2",
+    "textbook_ref": [
+      "Nihongo Sō-Matome N2 - W4",
+      "Shin Kanzen Master N2 - Ch. 7"
+    ],
+    "pattern": "〜に伴い（ともない）",
+    "meaning_id": "Seiring dengan / bersamaan dengan perubahan ~",
+    "nuance_id": "Bahasa resmi/tertulis untuk menggambarkan dua perubahan yang terjadi beriringan (mis. revisi sistem diikuti perubahan jadwal).",
+    "examples": [
+      {
+        "ruby": "システム<ruby>更新<rt>こうしん</rt></ruby>に<ruby>伴<rt>ともな</rt></ruby>い、サービスを<ruby>一時<rt>いちじ</rt></ruby><ruby>停止<rt>ていし</rt></ruby>いたします。",
+        "id": "Seiring pembaruan sistem, layanan akan dihentikan sementara."
+      }
+    ],
+    "mini_quiz": {
+      "question_ruby": "<ruby>生産量<rt>せいさんりょう</rt></ruby>の<ruby>増加<rt>ぞうか</rt></ruby>に（　　）、<ruby>人員<rt>じんいん</rt></ruby>を<ruby>増<rt>ふ</rt></ruby>やします。",
+      "options": [
+        "伴い",
+        "反し",
+        "対し",
+        "限り"
+      ],
+      "answer_index": 0,
+      "explanation_id": "Penambahan personel terjadi seiring peningkatan produksi → に伴い."
+    },
+    "formula": "N / V-辞書形 + に伴い / に伴って",
+    "context_id": "Menyatakan dua perubahan besar yang berjalan beriringan secara resmi.",
+    "comparisons": [
+      {
+        "pattern": "〜に伴い",
+        "diff_id": "Seiring dengan (perubahan besar/resmi)"
+      },
+      {
+        "pattern": "〜につれて",
+        "diff_id": "Semakin ~ semakin ~ (gradual alami)"
+      }
+    ],
+    "common_mistake_id": "Lebih sering dipakai pada pengumuman perusahaan, sistem IT, dan laporan ekonomi.",
+    "mini_drills": [
+      {
+        "question_ruby": "<ruby>生産量<rt>せいさんりょう</rt></ruby>の<ruby>増加<rt>ぞうか</rt></ruby>に（　　）、<ruby>人員<rt>じんいん</rt></ruby>を<ruby>増<rt>ふ</rt></ruby>やします。",
+        "options": [
+          "伴い",
+          "反し",
+          "対し",
+          "限り"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Penambahan personel terjadi seiring peningkatan produksi → に伴い."
+      },
+      {
+        "question_ruby": "Pola <strong>〜に伴い（ともない）</strong> paling tepat digunakan untuk menyatakan:",
+        "options": [
+          "Seiring dengan / bersamaan dengan perubahan ~",
+          "Larangan keras dalam situasi darurat",
+          "Bentuk lampau kasual untuk teman dekat",
+          "Perbandingan dua benda secara fisik"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Makna inti 〜に伴い（ともない）: Seiring dengan / bersamaan dengan perubahan ~."
+      },
+      {
+        "question_ruby": "Manakah rumus sambung yang benar untuk pola <strong>〜に伴い（ともない）</strong>?",
+        "options": [
+          "N / V-辞書形 + に伴い / に伴って",
+          "Adj-い + ながら + です",
+          "N + を + られる + ましょう",
+          "V-命令形 + かもしれません"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Rumus sambung standar: N / V-辞書形 + に伴い / に伴って."
+      }
+    ]
+  },
+  {
+    "id": "g-n2-05",
+    "jlpt": "N2",
+    "textbook_ref": [
+      "Nihongo Sō-Matome N2 - W5",
+      "Shin Kanzen Master N2 - Ch. 9"
+    ],
+    "pattern": "〜かねます",
+    "meaning_id": "Mohon maaf tidak dapat ~ (penolakan halus bisnis)",
+    "nuance_id": "Cara menolak permintaan secara sangat profesional dengan menyiratkan 'meskipun ingin, situasinya tidak memungkinkan'. Dipasang pada V-stem.",
+    "examples": [
+      {
+        "ruby": "ご<ruby>要望<rt>ようぼう</rt></ruby>にはお<ruby>応<rt>こた</rt></ruby>えしかねます。",
+        "id": "Mohon maaf, kami tidak dapat memenuhi permintaan tersebut."
+      }
+    ],
+    "mini_quiz": {
+      "question_ruby": "<ruby>個人情報<rt>こじんじょうほう</rt></ruby>についてはお<ruby>答<rt>こた</rt></ruby>えし（　　）。",
+      "options": [
+        "かねます",
+        "がちです",
+        "きれます",
+        "ぬきます"
+      ],
+      "answer_index": 0,
+      "explanation_id": "Penolakan sopan dalam layanan/bisnis menggunakan V-stem + かねます."
+    },
+    "formula": "V-ます形 + かねます",
+    "context_id": "Penolakan bisnis yang sangat sopan: meskipun ingin, situasi tidak memungkinkan.",
+    "comparisons": [
+      {
+        "pattern": "〜かねます",
+        "diff_id": "Mohon maaf tidak dapat ~ (penolakan halus)"
+      },
+      {
+        "pattern": "〜かねない",
+        "diff_id": "Berisiko / bisa saja terjadi hal buruk"
+      }
+    ],
+    "common_mistake_id": "Hati-hati! かねます (tidak sanggup) dan かねない (berisiko terjadi) punya makna sangat berbeda!",
+    "mini_drills": [
+      {
+        "question_ruby": "<ruby>個人情報<rt>こじんじょうほう</rt></ruby>についてはお<ruby>答<rt>こた</rt></ruby>えし（　　）。",
+        "options": [
+          "かねます",
+          "がちです",
+          "きれます",
+          "ぬきます"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Penolakan sopan dalam layanan/bisnis menggunakan V-stem + かねます."
+      },
+      {
+        "question_ruby": "Pola <strong>〜かねます</strong> paling tepat digunakan untuk menyatakan:",
+        "options": [
+          "Mohon maaf tidak dapat ~ (penolakan halus bisnis)",
+          "Larangan keras dalam situasi darurat",
+          "Bentuk lampau kasual untuk teman dekat",
+          "Perbandingan dua benda secara fisik"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Makna inti 〜かねます: Mohon maaf tidak dapat ~ (penolakan halus bisnis)."
+      },
+      {
+        "question_ruby": "Manakah rumus sambung yang benar untuk pola <strong>〜かねます</strong>?",
+        "options": [
+          "V-ます形 + かねます",
+          "Adj-い + ながら + です",
+          "N + を + られる + ましょう",
+          "V-命令形 + かもしれません"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Rumus sambung standar: V-ます形 + かねます."
+      }
+    ]
+  },
+  {
+    "id": "g-n2-06",
+    "jlpt": "N2",
+    "textbook_ref": [
+      "Nihongo Sō-Matome N2 - W6",
+      "Shin Kanzen Master N2 - Ch. 11"
+    ],
+    "pattern": "〜ざるを得ない（ざるをえない）",
+    "meaning_id": "Mau tidak mau harus ~ (terpaksa oleh situasi)",
+    "nuance_id": "Menyatakan keputusan berat yang terpaksa diambil karena tidak ada pilihan lain. Khusus する berubah menjadi せざるを得ない.",
+    "examples": [
+      {
+        "ruby": "<ruby>部品<rt>ぶひん</rt></ruby><ruby>不足<rt>ぶそく</rt></ruby>のため、<ruby>出荷<rt>しゅっか</rt></ruby>を<ruby>延期<rt>えんき</rt></ruby>せざるを<ruby>得<rt>え</rt></ruby>ません。",
+        "id": "Karena kekurangan suku cadang, mau tidak mau kami harus menunda pengiriman."
+      }
+    ],
+    "mini_quiz": {
+      "question_ruby": "<ruby>予算<rt>よさん</rt></ruby>が<ruby>足<rt>た</rt></ruby>りず、<ruby>計画<rt>けいかく</rt></ruby>を<ruby>中止<rt>ちゅうし</rt></ruby>（　　）を<ruby>得<rt>え</rt></ruby>ない。",
+      "options": [
+        "せざる",
+        "しざる",
+        "すざる",
+        "さざる"
+      ],
+      "answer_index": 0,
+      "explanation_id": "Bentuk khusus kata kerja する sebelum ざるを得ない adalah せざるを得ない."
+    },
+    "formula": "V-ない(x) + ざるを得ない · する → せざるを得ない",
+    "context_id": "Terpaksa mengambil keputusan berat karena tidak ada alternatif lain.",
+    "comparisons": [
+      {
+        "pattern": "〜ざるを得ない",
+        "diff_id": "Mau tidak mau harus ~ (keputusan terpaksa)"
+      },
+      {
+        "pattern": "〜なければならない",
+        "diff_id": "Kewajiban umum/aturan biasa"
+      }
+    ],
+    "common_mistake_id": "Kata kerja する memiliki bentuk khusus せざるを得ない (BUKAN しざるを得ない).",
+    "mini_drills": [
+      {
+        "question_ruby": "<ruby>予算<rt>よさん</rt></ruby>が<ruby>足<rt>た</rt></ruby>りず、<ruby>計画<rt>けいかく</rt></ruby>を<ruby>中止<rt>ちゅうし</rt></ruby>（　　）を<ruby>得<rt>え</rt></ruby>ない。",
+        "options": [
+          "せざる",
+          "しざる",
+          "すざる",
+          "さざる"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Bentuk khusus kata kerja する sebelum ざるを得ない adalah せざるを得ない."
+      },
+      {
+        "question_ruby": "Pola <strong>〜ざるを得ない（ざるをえない）</strong> paling tepat digunakan untuk menyatakan:",
+        "options": [
+          "Mau tidak mau harus ~ (terpaksa oleh situasi)",
+          "Larangan keras dalam situasi darurat",
+          "Bentuk lampau kasual untuk teman dekat",
+          "Perbandingan dua benda secara fisik"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Makna inti 〜ざるを得ない（ざるをえない）: Mau tidak mau harus ~ (terpaksa oleh situasi)."
+      },
+      {
+        "question_ruby": "Manakah rumus sambung yang benar untuk pola <strong>〜ざるを得ない（ざるをえない）</strong>?",
+        "options": [
+          "V-ない(x) + ざるを得ない · する → せざるを得ない",
+          "Adj-い + ながら + です",
+          "N + を + られる + ましょう",
+          "V-命令形 + かもしれません"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Rumus sambung standar: V-ない(x) + ざるを得ない · する → せざるを得ない."
+      }
+    ]
+  },
+  {
+    "id": "g-n1-01",
+    "jlpt": "N1",
+    "textbook_ref": [
+      "Nihongo Sō-Matome N1 - W1",
+      "Shin Kanzen Master N1 - Ch. 1"
+    ],
+    "pattern": "〜を余儀なくされる（よぎなくされる）",
+    "meaning_id": "Terpaksa harus mengalami/melakukan ~ (formal/berita)",
+    "nuance_id": "Versi lebih formal dan objektif dari ざるを得ない; sering dipakai dalam laporan perusahaan, berita ekonomi, dan pernyataan resmi.",
+    "examples": [
+      {
+        "ruby": "<ruby>台風<rt>たいふう</rt></ruby>の<ruby>影響<rt>えいきょう</rt></ruby>で、<ruby>工場<rt>こうじょう</rt></ruby>は<ruby>操業<rt>そうぎょう</rt></ruby><ruby>停止<rt>ていし</rt></ruby>を<ruby>余儀<rt>よぎ</rt></ruby>なくされた。",
+        "id": "Akibat topan, pabrik terpaksa menghentikan operasionalnya."
+      }
+    ],
+    "mini_quiz": {
+      "question_ruby": "<ruby>市場<rt>しじょう</rt></ruby>の<ruby>変化<rt>へんか</rt></ruby>により、<ruby>戦略<rt>せんりゃく</rt></ruby>の<ruby>見直<rt>みなお</rt></ruby>しを（　　）。",
+      "options": [
+        "余儀なくされた",
+        "禁じ得なかった",
+        "免れなかった",
+        "極まりなかった"
+      ],
+      "answer_index": 0,
+      "explanation_id": "Dipaksa oleh situasi eksternal untuk merevisi strategi → を余儀なくされた."
+    },
+    "formula": "N + を余儀なくされる",
+    "context_id": "Bentuk pasif sangat formal/jurnalistik untuk keadaan terpaksa oleh faktor eksternal.",
+    "comparisons": [
+      {
+        "pattern": "〜を余儀なくされる",
+        "diff_id": "Dipaksa keadaan (berita/laporan resmi)"
+      },
+      {
+        "pattern": "〜ざるを得ない",
+        "diff_id": "Keputusan terpaksa (lebih personal/umum)"
+      }
+    ],
+    "common_mistake_id": "Selalu didahului kata benda aksi (mis. 中止, 変更, 停止) + を余儀なくされる.",
+    "mini_drills": [
+      {
+        "question_ruby": "<ruby>市場<rt>しじょう</rt></ruby>の<ruby>変化<rt>へんか</rt></ruby>により、<ruby>戦略<rt>せんりゃく</rt></ruby>の<ruby>見直<rt>みなお</rt></ruby>しを（　　）。",
+        "options": [
+          "余儀なくされた",
+          "禁じ得なかった",
+          "免れなかった",
+          "極まりなかった"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Dipaksa oleh situasi eksternal untuk merevisi strategi → を余儀なくされた."
+      },
+      {
+        "question_ruby": "Pola <strong>〜を余儀なくされる（よぎなくされる）</strong> paling tepat digunakan untuk menyatakan:",
+        "options": [
+          "Terpaksa harus mengalami/melakukan ~ (formal/berita)",
+          "Larangan keras dalam situasi darurat",
+          "Bentuk lampau kasual untuk teman dekat",
+          "Perbandingan dua benda secara fisik"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Makna inti 〜を余儀なくされる（よぎなくされる）: Terpaksa harus mengalami/melakukan ~ (formal/berita)."
+      },
+      {
+        "question_ruby": "Manakah rumus sambung yang benar untuk pola <strong>〜を余儀なくされる（よぎなくされる）</strong>?",
+        "options": [
+          "N + を余儀なくされる",
+          "Adj-い + ながら + です",
+          "N + を + られる + ましょう",
+          "V-命令形 + かもしれません"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Rumus sambung standar: N + を余儀なくされる."
+      }
+    ]
+  },
+  {
+    "id": "g-n1-02",
+    "jlpt": "N1",
+    "textbook_ref": [
+      "Nihongo Sō-Matome N1 - W2",
+      "Shin Kanzen Master N1 - Ch. 3"
+    ],
+    "pattern": "〜いかんによらず / 〜いかんにかかわらず",
+    "meaning_id": "Terlepas dari bagaimana pun ~",
+    "nuance_id": "Dipakai dalam aturan resmi, kontrak, atau kebijakan perusahaan ('tanpa memandang alasan/hasilnya').",
+    "examples": [
+      {
+        "ruby": "<ruby>理由<rt>りゆう</rt></ruby>のいかんにかかわらず、<ruby>安全<rt>あんぜん</rt></ruby><ruby>規定<rt>きてい</rt></ruby>を<ruby>守<rt>まも</rt></ruby>ってください。",
+        "id": "Terlepas dari apa pun alasannya, harap patuhi peraturan keselamatan."
+      }
+    ],
+    "mini_quiz": {
+      "question_ruby": "<ruby>結果<rt>けっか</rt></ruby>の（　　）にかかわらず、<ruby>全力<rt>ぜんりょく</rt></ruby>を<ruby>尽<rt>つ</rt></ruby>くします。",
+      "options": [
+        "いかん",
+        "ところ",
+        "かぎり",
+        "あまり"
+      ],
+      "answer_index": 0,
+      "explanation_id": "Pola resmi N1: Kata benda + のいかんにかかわらず (terlepas dari bagaimana pun)."
+    },
+    "formula": "N + のいかんにかかわらず / のいかんによらず",
+    "context_id": "Menyatakan aturan yang berlaku mutlak tanpa memandang kondisi/alasan.",
+    "comparisons": [
+      {
+        "pattern": "〜のいかんにかかわらず",
+        "diff_id": "Terlepas dari bagaimana pun ~ (aturan/kontrak)"
+      },
+      {
+        "pattern": "〜にもかかわらず",
+        "diff_id": "Meskipun ~ (kontras fakta)"
+      }
+    ],
+    "common_mistake_id": "Diikuti kata benda abstrak seperti 理由, 結果, 経験, 国籍.",
+    "mini_drills": [
+      {
+        "question_ruby": "<ruby>結果<rt>けっか</rt></ruby>の（　　）にかかわらず、<ruby>全力<rt>ぜんりょく</rt></ruby>を<ruby>尽<rt>つ</rt></ruby>くします。",
+        "options": [
+          "いかん",
+          "ところ",
+          "かぎり",
+          "あまり"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Pola resmi N1: Kata benda + のいかんにかかわらず (terlepas dari bagaimana pun)."
+      },
+      {
+        "question_ruby": "Pola <strong>〜いかんによらず / 〜いかんにかかわらず</strong> paling tepat digunakan untuk menyatakan:",
+        "options": [
+          "Terlepas dari bagaimana pun ~",
+          "Larangan keras dalam situasi darurat",
+          "Bentuk lampau kasual untuk teman dekat",
+          "Perbandingan dua benda secara fisik"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Makna inti 〜いかんによらず / 〜いかんにかかわらず: Terlepas dari bagaimana pun ~."
+      },
+      {
+        "question_ruby": "Manakah rumus sambung yang benar untuk pola <strong>〜いかんによらず / 〜いかんにかかわらず</strong>?",
+        "options": [
+          "N + のいかんにかかわらず / のいかんによらず",
+          "Adj-い + ながら + です",
+          "N + を + られる + ましょう",
+          "V-命令形 + かもしれません"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Rumus sambung standar: N + のいかんにかかわらず / のいかんによらず."
+      }
+    ]
+  },
+  {
+    "id": "g-n1-03",
+    "jlpt": "N1",
+    "textbook_ref": [
+      "Nihongo Sō-Matome N1 - W3",
+      "Shin Kanzen Master N1 - Ch. 5"
+    ],
+    "pattern": "〜を踏まえつつ / 〜かたがた",
+    "meaning_id": "Sambil sekaligus melakukan ~ (formal, mis. salam & laporan)",
+    "nuance_id": "かたがた khusus dipakai pada situasi bisnis formal ketika satu kunjungan/surat memiliki dua tujuan sekaligus (mis. memberi salam sekaligus melapor).",
+    "examples": [
+      {
+        "ruby": "ご<ruby>挨拶<rt>あいさつ</rt></ruby>かたがた、<ruby>新製品<rt>しんせいひん</rt></ruby>のご<ruby>案内<rt>あんない</rt></ruby>に<ruby>伺<rt>うかが</rt></ruby>いました。",
+        "id": "Sekalian bersilaturahmi/memberi salam, saya datang untuk memperkenalkan produk baru."
+      }
+    ],
+    "mini_quiz": {
+      "question_ruby": "お<ruby>礼<rt>れい</rt></ruby>（　　）、<ruby>経過<rt>けいか</rt></ruby>をご<ruby>報告<rt>ほうこく</rt></ruby>に<ruby>参<rt>まい</rt></ruby>りました。",
+      "options": [
+        "かたがた",
+        "がてら",
+        "ながら",
+        "つつも"
+      ],
+      "answer_index": 0,
+      "explanation_id": "かたがた dipakai khusus untuk ungkapan bisnis formal yang menggabungkan dua maksud (ucapan terima kasih sekaligus laporan)."
+    },
+    "formula": "N + かたがた",
+    "context_id": "Satu kunjungan atau surat resmi yang membawa dua maksud sekaligus.",
+    "comparisons": [
+      {
+        "pattern": "〜かたがた",
+        "diff_id": "Sambil sekaligus (khusus bisnis formal/salam)"
+      },
+      {
+        "pattern": "〜がてら",
+        "diff_id": "Sekalian (aktivitas santai sehari-hari)"
+      }
+    ],
+    "common_mistake_id": "Jangan pakai かたがた untuk aktivitas santai seperti belanja sekalian jalan-jalan — pakai がてら.",
+    "mini_drills": [
+      {
+        "question_ruby": "お<ruby>礼<rt>れい</rt></ruby>（　　）、<ruby>経過<rt>けいか</rt></ruby>をご<ruby>報告<rt>ほうこく</rt></ruby>に<ruby>参<rt>まい</rt></ruby>りました。",
+        "options": [
+          "かたがた",
+          "がてら",
+          "ながら",
+          "つつも"
+        ],
+        "answer_index": 0,
+        "explanation_id": "かたがた dipakai khusus untuk ungkapan bisnis formal yang menggabungkan dua maksud (ucapan terima kasih sekaligus laporan)."
+      },
+      {
+        "question_ruby": "Pola <strong>〜を踏まえつつ / 〜かたがた</strong> paling tepat digunakan untuk menyatakan:",
+        "options": [
+          "Sambil sekaligus melakukan ~ (formal, mis. salam & laporan)",
+          "Larangan keras dalam situasi darurat",
+          "Bentuk lampau kasual untuk teman dekat",
+          "Perbandingan dua benda secara fisik"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Makna inti 〜を踏まえつつ / 〜かたがた: Sambil sekaligus melakukan ~ (formal, mis. salam & laporan)."
+      },
+      {
+        "question_ruby": "Manakah rumus sambung yang benar untuk pola <strong>〜を踏まえつつ / 〜かたがた</strong>?",
+        "options": [
+          "N + かたがた",
+          "Adj-い + ながら + です",
+          "N + を + られる + ましょう",
+          "V-命令形 + かもしれません"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Rumus sambung standar: N + かたがた."
+      }
+    ]
+  },
+  {
+    "id": "g-n1-04",
+    "jlpt": "N1",
+    "textbook_ref": [
+      "Nihongo Sō-Matome N1 - W4",
+      "Shin Kanzen Master N1 - Ch. 7"
+    ],
+    "pattern": "〜を機に（おきに）",
+    "meaning_id": "Menjadikan ~ sebagai momentum / titik balik",
+    "nuance_id": "Menandai sebuah peristiwa penting sebagai pemicu perubahan besar ke arah baru.",
+    "examples": [
+      {
+        "ruby": "<ruby>今回<rt>こんかい</rt></ruby>の<ruby>異動<rt>いどう</rt></ruby>を<ruby>機<rt>き</rt></ruby>に、<ruby>英語<rt>えいご</rt></ruby>と<ruby>日本語<rt>にほんご</rt></ruby>をさらに<ruby>磨<rt>みが</rt></ruby>きたい。",
+        "id": "Menjadikan mutasi kali ini sebagai momentum, saya ingin semakin mengasah bahasa Inggris dan Jepang."
+      }
+    ],
+    "mini_quiz": {
+      "question_ruby": "<ruby>新社長<rt>しんしゃちょう</rt></ruby>の<ruby>就任<rt>しゅうにん</rt></ruby>（　　）、<ruby>社内<rt>しゃない</rt></ruby><ruby>改革<rt>かいかく</rt></ruby>が<ruby>始<rt>はじ</rt></ruby>まった。",
+      "options": [
+        "を機に",
+        "を限りに",
+        "をよそに",
+        "を皮切りに"
+      ],
+      "answer_index": 0,
+      "explanation_id": "Menjadikan pelantikan direktur baru sebagai titik balik/momentum → を機に."
+    },
+    "formula": "N + を機に / を契機に",
+    "context_id": "Menjadikan sebuah momen penting sebagai titik balik perubahan positif.",
+    "comparisons": [
+      {
+        "pattern": "〜を機に",
+        "diff_id": "Menjadikan ~ sebagai momentum perubahan"
+      },
+      {
+        "pattern": "〜を皮切りに",
+        "diff_id": "Dimulai dari ~ lalu merembet beruntun"
+      }
+    ],
+    "common_mistake_id": "Sering dipakai dalam pidato, wawancara kerja, dan artikel bisnis.",
+    "mini_drills": [
+      {
+        "question_ruby": "<ruby>新社長<rt>しんしゃちょう</rt></ruby>の<ruby>就任<rt>しゅうにん</rt></ruby>（　　）、<ruby>社内<rt>しゃない</rt></ruby><ruby>改革<rt>かいかく</rt></ruby>が<ruby>始<rt>はじ</rt></ruby>まった。",
+        "options": [
+          "を機に",
+          "を限りに",
+          "をよそに",
+          "を皮切りに"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Menjadikan pelantikan direktur baru sebagai titik balik/momentum → を機に."
+      },
+      {
+        "question_ruby": "Pola <strong>〜を機に（おきに）</strong> paling tepat digunakan untuk menyatakan:",
+        "options": [
+          "Menjadikan ~ sebagai momentum / titik balik",
+          "Larangan keras dalam situasi darurat",
+          "Bentuk lampau kasual untuk teman dekat",
+          "Perbandingan dua benda secara fisik"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Makna inti 〜を機に（おきに）: Menjadikan ~ sebagai momentum / titik balik."
+      },
+      {
+        "question_ruby": "Manakah rumus sambung yang benar untuk pola <strong>〜を機に（おきに）</strong>?",
+        "options": [
+          "N + を機に / を契機に",
+          "Adj-い + ながら + です",
+          "N + を + られる + ましょう",
+          "V-命令形 + かもしれません"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Rumus sambung standar: N + を機に / を契機に."
+      }
+    ]
+  },
+  {
+    "id": "g-n1-05",
+    "jlpt": "N1",
+    "textbook_ref": [
+      "Nihongo Sō-Matome N1 - W5",
+      "Shin Kanzen Master N1 - Ch. 9"
+    ],
+    "pattern": "〜に先立ち（さきだち）",
+    "meaning_id": "Menjelang / sebelum dimulainya acara resmi ~",
+    "nuance_id": "Jauh lebih formal daripada 〜前に; dipakai untuk pembukaan rapat besar, peluncuran produk, atau pengumuman resmi.",
+    "examples": [
+      {
+        "ruby": "<ruby>会議<rt>かいぎ</rt></ruby>の<ruby>開始<rt>かいし</rt></ruby>に<ruby>先立<rt>さきだ</rt></ruby>ち、<ruby>資料<rt>しりょう</rt></ruby>をご<ruby>確認<rt>かくにん</rt></ruby>ください。",
+        "id": "Sebelum dimulainya rapat, mohon periksa dokumennya terlebih dahulu."
+      }
+    ],
+    "mini_quiz": {
+      "question_ruby": "<ruby>新工場<rt>しんこうじょう</rt></ruby>の<ruby>稼働<rt>かどう</rt></ruby>に（　　）、<ruby>安全<rt>あんぜん</rt></ruby><ruby>点検<rt>てんけん</rt></ruby>を<ruby>実施<rt>じっし</rt></ruby>した。",
+      "options": [
+        "先立ち",
+        "至り",
+        "応じ",
+        "際し"
+      ],
+      "answer_index": 0,
+      "explanation_id": "Inspeksi dilakukan 'sebelum dimulainya' operasi pabrik baru → に先立ち."
+    },
+    "formula": "N + に先立ち / に先立って",
+    "context_id": "Menyatakan persiapan resmi tepat sebelum dimulainya acara besar/proyek.",
+    "comparisons": [
+      {
+        "pattern": "〜に先立ち",
+        "diff_id": "Menjelang dimulainya acara resmi"
+      },
+      {
+        "pattern": "〜に際して",
+        "diff_id": "Pada kesempatan / saat ~ berlangsung"
+      }
+    ],
+    "common_mistake_id": "Tidak dipakai untuk rutinitas sepele (mis. sebelum makan); khusus peristiwa resmi/proyek.",
+    "mini_drills": [
+      {
+        "question_ruby": "<ruby>新工場<rt>しんこうじょう</rt></ruby>の<ruby>稼働<rt>かどう</rt></ruby>に（　　）、<ruby>安全<rt>あんぜん</rt></ruby><ruby>点検<rt>てんけん</rt></ruby>を<ruby>実施<rt>じっし</rt></ruby>した。",
+        "options": [
+          "先立ち",
+          "至り",
+          "応じ",
+          "際し"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Inspeksi dilakukan 'sebelum dimulainya' operasi pabrik baru → に先立ち."
+      },
+      {
+        "question_ruby": "Pola <strong>〜に先立ち（さきだち）</strong> paling tepat digunakan untuk menyatakan:",
+        "options": [
+          "Menjelang / sebelum dimulainya acara resmi ~",
+          "Larangan keras dalam situasi darurat",
+          "Bentuk lampau kasual untuk teman dekat",
+          "Perbandingan dua benda secara fisik"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Makna inti 〜に先立ち（さきだち）: Menjelang / sebelum dimulainya acara resmi ~."
+      },
+      {
+        "question_ruby": "Manakah rumus sambung yang benar untuk pola <strong>〜に先立ち（さきだち）</strong>?",
+        "options": [
+          "N + に先立ち / に先立って",
+          "Adj-い + ながら + です",
+          "N + を + られる + ましょう",
+          "V-命令形 + かもしれません"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Rumus sambung standar: N + に先立ち / に先立って."
+      }
+    ]
+  },
+  {
+    "id": "g-n1-06",
+    "jlpt": "N1",
+    "textbook_ref": [
+      "Nihongo Sō-Matome N1 - W6",
+      "Shin Kanzen Master N1 - Ch. 11"
+    ],
+    "pattern": "〜の極み（きわみ） / 〜極まりない",
+    "meaning_id": "Puncak dari ~ / amat sangat ~",
+    "nuance_id": "Dipakai untuk menekankan emosi atau penilaian secara sangat formal (mis. 感謝の極み = puncak rasa terima kasih; 遺憾の極み = amat disayangkan).",
+    "examples": [
+      {
+        "ruby": "<ruby>大変<rt>たいへん</rt></ruby><ruby>光栄<rt>こうえい</rt></ruby>の<ruby>極<rt>きわ</rt></ruby>みでございます。",
+        "id": "Ini merupakan kehormatan yang setinggi-tingginya bagi kami."
+      }
+    ],
+    "mini_quiz": {
+      "question_ruby": "<ruby>安全<rt>あんぜん</rt></ruby><ruby>確認<rt>かくにん</rt></ruby>を<ruby>怠<rt>おこた</rt></ruby>るのは<ruby>危険<rt>きけん</rt></ruby>（　　）。",
+      "options": [
+        "極まりない",
+        "どころではない",
+        "にたえない",
+        "をえない"
+      ],
+      "answer_index": 0,
+      "explanation_id": "Kata sifat-な + 極まりない menekankan tingkat ekstrem secara formal ('amat sangat berbahaya')."
+    },
+    "formula": "N + の極み · Adj-な + 極まりない",
+    "context_id": "Menekankan tingkat tertinggi atau ekstrem secara sangat formal/sastra.",
+    "comparisons": [
+      {
+        "pattern": "N + の極み",
+        "diff_id": "Puncak dari ~ (mis. 光栄の極み)"
+      },
+      {
+        "pattern": "Adj-な + 極まりない",
+        "diff_id": "Amat sangat ~ (sering bernada penilaian keras)"
+      }
+    ],
+    "common_mistake_id": "Jangan campurkan partikel の pada Adj-な + 極まりない (langsung 危険極まりない).",
+    "mini_drills": [
+      {
+        "question_ruby": "<ruby>安全<rt>あんぜん</rt></ruby><ruby>確認<rt>かくにん</rt></ruby>を<ruby>怠<rt>おこた</rt></ruby>るのは<ruby>危険<rt>きけん</rt></ruby>（　　）。",
+        "options": [
+          "極まりない",
+          "どころではない",
+          "にたえない",
+          "をえない"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Kata sifat-な + 極まりない menekankan tingkat ekstrem secara formal ('amat sangat berbahaya')."
+      },
+      {
+        "question_ruby": "Pola <strong>〜の極み（きわみ） / 〜極まりない</strong> paling tepat digunakan untuk menyatakan:",
+        "options": [
+          "Puncak dari ~ / amat sangat ~",
+          "Larangan keras dalam situasi darurat",
+          "Bentuk lampau kasual untuk teman dekat",
+          "Perbandingan dua benda secara fisik"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Makna inti 〜の極み（きわみ） / 〜極まりない: Puncak dari ~ / amat sangat ~."
+      },
+      {
+        "question_ruby": "Manakah rumus sambung yang benar untuk pola <strong>〜の極み（きわみ） / 〜極まりない</strong>?",
+        "options": [
+          "N + の極み · Adj-な + 極まりない",
+          "Adj-い + ながら + です",
+          "N + を + られる + ましょう",
+          "V-命令形 + かもしれません"
+        ],
+        "answer_index": 0,
+        "explanation_id": "Rumus sambung standar: N + の極み · Adj-な + 極まりない."
+      }
+    ]
+  }
+]
