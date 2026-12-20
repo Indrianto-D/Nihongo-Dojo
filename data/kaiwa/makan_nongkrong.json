@@ -1,0 +1,450 @@
+[
+  {
+    "id": "mn-01",
+    "category": "makan_nongkrong",
+    "scene": "makan_kafe",
+    "title_id": "Lawan bicara: 'Habis ini makan bareng yuk!'",
+    "incoming_ruby": "このあと<ruby>一緒<rt>いっしょ</rt></ruby>にご<ruby>飯<rt>はん</rt></ruby><ruby>行<rt>い</rt></ruby>かない？",
+    "incoming_id": "Habis ini mau makan bareng nggak?",
+    "responses": [
+      {
+        "intent_id": "Mau banget! Makan apa nih? (Santai)",
+        "register": "casual",
+        "ruby": "いいね！<ruby>行<rt>い</rt></ruby>こう<ruby>行<rt>い</rt></ruby>こう！<ruby>何<rt>なに</rt></ruby><ruby>食<rt>た</rt></ruby>べたい？",
+        "note_id": "Antusias untuk teman."
+      },
+      {
+        "intent_id": "Mau! Terima kasih sudah mengajak (Rekan)",
+        "register": "teineigo",
+        "ruby": "ぜひ！お<ruby>誘<rt>さそ</rt></ruby>いいただきありがとうございます！",
+        "note_id": "お誘いいただきありがとうございます sangat sopan."
+      },
+      {
+        "intent_id": "Tolak halus (Ada urusan lain)",
+        "register": "teineigo",
+        "ruby": "お<ruby>誘<rt>さそ</rt></ruby>いありがとうございます！<ruby>今日<rt>きょう</rt></ruby>はちょっと<ruby>先約<rt>せんやく</rt></ruby>があって…また<ruby>今度<rt>こんど</rt></ruby>ぜひ<ruby>行<rt>い</rt></ruby>きましょう！",
+        "note_id": "Sebutkan terima kasih + 先約 (janji lain) + ajakan lain kali."
+      }
+    ]
+  },
+  {
+    "id": "mn-02",
+    "category": "makan_nongkrong",
+    "scene": "makan_kafe",
+    "title_id": "Lawan bicara mentraktir makan/kopi",
+    "incoming_ruby": "<ruby>今日<rt>きょう</rt></ruby>は<ruby>私<rt>わたし</rt></ruby>がおごるよ！ / ここは<ruby>私<rt>わたし</rt></ruby>が<ruby>出<rt>だ</rt></ruby>します。",
+    "incoming_id": "Hari ini aku yang traktir ya!",
+    "responses": [
+      {
+        "intent_id": "Serius? Makasih banget! (Santai)",
+        "register": "casual",
+        "ruby": "えっ、マジで！？ありがとう！ごちそうさまです！",
+        "note_id": "Tetap ucapkan ごちそうさま."
+      },
+      {
+        "intent_id": "Terima kasih banyak, lain kali giliran saya (Rekan)",
+        "register": "teineigo",
+        "ruby": "いいんですか？ありがとうございます！<ruby>次<rt>つぎ</rt></ruby>は<ruby>私<rt>わたし</rt></ruby>に<ruby>出<rt>だ</rt></ruby>させてくださいね！",
+        "note_id": "Sangat natural di budaya Jepang."
+      },
+      {
+        "intent_id": "Menerima traktiran atasan (Keigo)",
+        "register": "keigo",
+        "ruby": "よろしいのでしょうか。ありがとうございます。お<ruby>言葉<rt>ことば</rt></ruby>に<ruby>甘<rt>あま</rt></ruby>えて、ごちそうになります！",
+        "note_id": "Jangan menolak terlalu keras berkali-kali jika atasan sudah berniat mentraktir."
+      }
+    ]
+  },
+  {
+    "id": "mn-03",
+    "category": "makan_nongkrong",
+    "scene": "makan_kafe",
+    "title_id": "Lawan bicara: 'Makanannya enak nggak?'",
+    "incoming_ruby": "これ、おいしい？",
+    "incoming_id": "Ini enak nggak?",
+    "responses": [
+      {
+        "intent_id": "Enak banget! Cobain deh! (Santai)",
+        "register": "casual",
+        "ruby": "めっちゃうまいよ！<ruby>一口<rt>ひとくち</rt></ruby><ruby>食<rt>た</rt></ruby>べてみる？",
+        "note_id": "一口 (hitokuchi) = 'sesuap/sedikit'."
+      },
+      {
+        "intent_id": "Enak sekali! Pas banget rasanya (Rekan)",
+        "register": "teineigo",
+        "ruby": "すごくおいしいです！<ruby>味<rt>あじ</rt></ruby>もちょうどいいですね。",
+        "note_id": "Sopan dan antusias."
+      },
+      {
+        "intent_id": "Memuji restoran pilihan atasan/klien",
+        "register": "keigo",
+        "ruby": "<ruby>大変<rt>たいへん</rt></ruby><ruby>美味<rt>おい</rt></ruby>しゅうございます。<ruby>素敵<rt>すてき</rt></ruby>なお<ruby>店<rt>みせ</rt></ruby>ですね。",
+        "note_id": "Memuji pilihan tempat tuan rumah adalah etiket penting."
+      }
+    ]
+  },
+  {
+    "id": "mn-04",
+    "category": "makan_nongkrong",
+    "scene": "makan_kafe",
+    "title_id": "Lawan bicara: 'Boleh duduk di sini?'",
+    "incoming_ruby": "ここ、<ruby>座<rt>すわ</rt></ruby>ってもいいですか？",
+    "incoming_id": "Boleh saya duduk di sini?",
+    "responses": [
+      {
+        "intent_id": "Boleh, silakan! (Santai)",
+        "register": "casual",
+        "ruby": "うん、どうぞどうぞ！",
+        "note_id": "Ramah dan cepat."
+      },
+      {
+        "intent_id": "Ya, silakan duduk! (Rekan/Umum)",
+        "register": "teineigo",
+        "ruby": "はい、どうぞ！<ruby>空<rt>あ</rt></ruby>いていますよ。",
+        "note_id": "空いています = 'kosong/tersedia'."
+      },
+      {
+        "intent_id": "Jika kursinya sudah ada teman",
+        "register": "teineigo",
+        "ruby": "すみません、ここは<ruby>連<rt>つ</rt></ruby>れが<ruby>来<rt>く</rt></ruby>る<ruby>予定<rt>よてい</rt></ruby>なんです。",
+        "note_id": "連れ (tsure) = 'teman yang datang bersama saya'."
+      }
+    ]
+  },
+  {
+    "id": "mn-05",
+    "category": "makan_nongkrong",
+    "scene": "makan_kafe",
+    "title_id": "Di restoran: 'Mau pesan apa?'",
+    "incoming_ruby": "<ruby>何<rt>なに</rt></ruby>にする？<ruby>決<rt>き</rt></ruby>まった？",
+    "incoming_id": "Mau pesan apa? Udah milih?",
+    "responses": [
+      {
+        "intent_id": "Aku samaan aja deh! (Santai)",
+        "register": "casual",
+        "ruby": "うーん、<ruby>私<rt>わたし</rt></ruby>も<ruby>同<rt>おな</rt></ruby>じのにしようかな！",
+        "note_id": "Sangat sering dipakai di Jepang."
+      },
+      {
+        "intent_id": "Masih bingung, ada rekomendasi? (Rekan)",
+        "register": "teineigo",
+        "ruby": "まだ<ruby>迷<rt>まよ</rt></ruby>っています。おすすめってありますか？",
+        "note_id": "迷う (mayou) = 'bingung memilih'."
+      },
+      {
+        "intent_id": "Sudah mantap memilih",
+        "register": "teineigo",
+        "ruby": "はい、これに<ruby>決<rt>き</rt></ruby>めました！",
+        "note_id": "Singkat dan jelas."
+      }
+    ]
+  },
+  {
+    "id": "mn-06",
+    "category": "makan_nongkrong",
+    "scene": "makan_kafe",
+    "title_id": "Saat bayar: 'Split bill / patungan ya!'",
+    "incoming_ruby": "お<ruby>会計<rt>かいけい</rt></ruby>、<ruby>割<rt>わ</rt></ruby>り<ruby>勘<rt>かん</rt></ruby>でいい？",
+    "incoming_id": "Bayarnya patungan (split bill) aja ya?",
+    "responses": [
+      {
+        "intent_id": "Oke! Jadi berapa per orang? (Santai)",
+        "register": "casual",
+        "ruby": "うん、もちろん！<ruby>一人<rt>ひとり</rt></ruby>いくらになる？",
+        "note_id": "割り勘 (warikan) = patungan."
+      },
+      {
+        "intent_id": "Baik, saya bayar bagian saya (Rekan)",
+        "register": "teineigo",
+        "ruby": "はい、<ruby>助<rt>たす</rt></ruby>かります！いくらお<ruby>渡<rt>わた</rt></ruby>しすればいいですか？",
+        "note_id": "Sopan saat rekan yang membayarkan di kasir dulu."
+      },
+      {
+        "intent_id": "Jika mau transfer PayPay/cash",
+        "register": "casual",
+        "ruby": "PayPayで<ruby>送<rt>おく</rt></ruby>ってもいい？<ruby>現金<rt>げんきん</rt></ruby>の<ruby>方<rt>ほう</rt></ruby>がいい？",
+        "note_id": "Super relevan di Jepang modern!"
+      }
+    ]
+  },
+  {
+    "id": "mn-07",
+    "category": "makan_nongkrong",
+    "scene": "makan_kafe",
+    "title_id": "Lawan bicara: 'Seru banget hari ini!'",
+    "incoming_ruby": "<ruby>今日<rt>きょう</rt></ruby>はめっちゃ<ruby>楽<rt>たの</rt></ruby>しかったね！",
+    "incoming_id": "Hari ini seru banget ya!",
+    "responses": [
+      {
+        "intent_id": "Bener banget! Kapan-kapan lagi ya! (Santai)",
+        "register": "casual",
+        "ruby": "それな！ほんと<ruby>楽<rt>たの</rt></ruby>しかった！また<ruby>遊<rt>あそ</rt></ruby>ぼうね！",
+        "note_id": "Akrab dan penuh energi."
+      },
+      {
+        "intent_id": "Saya juga senang sekali hari ini (Rekan)",
+        "register": "teineigo",
+        "ruby": "<ruby>私<rt>わたし</rt></ruby>もすごく<ruby>楽<rt>たの</rt></ruby>しかったです！またぜひ<ruby>行<rt>い</rt></ruby>きましょうね。",
+        "note_id": "Hangat untuk rekan kerja."
+      },
+      {
+        "intent_id": "Menutup acara makan malam dengan atasan",
+        "register": "keigo",
+        "ruby": "<ruby>本日<rt>ほんじつ</rt></ruby>は<ruby>大変<rt>たいへん</rt></ruby><ruby>楽<rt>たの</rt></ruby>しい<ruby>時間<rt>じかん</rt></ruby>をありがとうございました。ごちそうさまでした。",
+        "note_id": "Jangan lupa ucapkan ごちそうさまでした."
+      }
+    ]
+  },
+  {
+    "id": "mn-08",
+    "category": "makan_nongkrong",
+    "scene": "makan_kafe",
+    "title_id": "Ayo bersulang! ('Kanpai!')",
+    "incoming_ruby": "じゃあ、<ruby>乾杯<rt>かんぱい</rt></ruby>〜！",
+    "incoming_id": "Ayo, bersulang (Kanpai)!",
+    "responses": [
+      {
+        "intent_id": "Kanpai! Selamat kerja keras! (Santai)",
+        "register": "casual",
+        "ruby": "<ruby>乾杯<rt>かんぱい</rt></ruby>〜！おつかれさまー！",
+        "note_id": "Angkat gelas sejajar untuk teman."
+      },
+      {
+        "intent_id": "Kanpai! (Dengan atasan — posisi gelas!)",
+        "register": "teineigo",
+        "ruby": "<ruby>乾杯<rt>かんぱい</rt></ruby>！お<ruby>疲<rt>つか</rt></ruby>れ<ruby>様<rt>さま</rt></ruby>です！",
+        "note_id": "Etiket Jepang: saat bersulang dengan atasan, posisikan bibir gelas Anda sedikit LEBIH RENDAH dari gelas atasan."
+      },
+      {
+        "intent_id": "Jika tidak minum alkohol",
+        "register": "teineigo",
+        "ruby": "すみません、お<ruby>酒<rt>さけ</rt></ruby>が<ruby>飲<rt>の</rt></ruby>めないのでウーロン<ruby>茶<rt>ちゃ</rt></ruby>で<ruby>乾杯<rt>かんぱい</rt></ruby>します！",
+        "note_id": "Sangat normal dan dihormati di Jepang."
+      }
+    ]
+  },
+  {
+    "id": "mn-09",
+    "category": "makan_nongkrong",
+    "scene": "makan_kafe",
+    "title_id": "Lawan bicara: 'Mau nambah minum lagi?'",
+    "incoming_ruby": "おかわりどう？もう<ruby>一杯<rt>いっぱい</rt></ruby><ruby>飲<rt>の</rt></ruby>む？",
+    "incoming_id": "Mau nambah? Minum segelas lagi?",
+    "responses": [
+      {
+        "intent_id": "Boleh! Aku pesan sama aja (Santai)",
+        "register": "casual",
+        "ruby": "うん、<ruby>同<rt>おな</rt></ruby>じのお<ruby>願<rt>ねが</rt></ruby>い！ありがとう！",
+        "note_id": "Akrab di izakaya."
+      },
+      {
+        "intent_id": "Sudah cukup, terima kasih (Rekan)",
+        "register": "teineigo",
+        "ruby": "ありがとうございます！<ruby>今<rt>いま</rt></ruby>はこれで<ruby>十分<rt>じゅうぶん</rt></ruby>です。",
+        "note_id": "Menolak halus dengan senyum."
+      },
+      {
+        "intent_id": "Pesan teh/air saja",
+        "register": "teineigo",
+        "ruby": "次は<ruby>お茶<rt>おちゃ</rt></ruby>にしますね！ありがとうございます。",
+        "note_id": "Ringan dan sopan."
+      }
+    ]
+  },
+  {
+    "id": "mn-10",
+    "category": "makan_nongkrong",
+    "scene": "makan_kafe",
+    "title_id": "Lawan bicara: 'Kenyang banget!'",
+    "incoming_ruby": "あー、お<ruby>腹<rt>なか</rt></ruby>いっぱい！",
+    "incoming_id": "Aduh, kenyang banget!",
+    "responses": [
+      {
+        "intent_id": "Sama! Enak banget semua tadi (Santai)",
+        "register": "casual",
+        "ruby": "<ruby>私<rt>わたし</rt></ruby>も！<ruby>全部<rt>ぜんぶ</rt></ruby>おいしくて<ruby>食<rt>た</rt></ruby>べすぎちゃった！",
+        "note_id": "食べすぎちゃった = 'kekenyangan / kebanyakan makan'."
+      },
+      {
+        "intent_id": "Benar-benar puas ya! (Rekan)",
+        "register": "teineigo",
+        "ruby": "<ruby>本当<rt>ほんとう</rt></ruby>に<ruby>大満足<rt>だいまんぞく</rt></ruby>ですね！ごちそうさまでした。",
+        "note_id": "大満足 = sangat puas."
+      },
+      {
+        "intent_id": "Sambil bersiap pulang",
+        "register": "casual",
+        "ruby": "ちょっと<ruby>歩<rt>ある</rt></ruby>いて<ruby>帰<rt>かえ</rt></ruby>ろうか！",
+        "note_id": "Ajakan jalan santai setelah makan."
+      }
+    ]
+  },
+  {
+    "id": "mn-11",
+    "category": "makan_nongkrong",
+    "scene": "makan_kafe",
+    "title_id": "Lawan bicara: 'Ada rekomendasi restoran enak?'",
+    "incoming_ruby": "このへんにいいお<ruby>店<rt>みせ</rt></ruby>ある？",
+    "incoming_id": "Di sekitar sini ada tempat makan enak nggak?",
+    "responses": [
+      {
+        "intent_id": "Ada! Ramen dekat stasiun enak banget",
+        "register": "casual",
+        "ruby": "<ruby>駅前<rt>えきまえ</rt></ruby>のラーメン<ruby>屋<rt>や</rt></ruby>、めっちゃおいしいよ！",
+        "note_id": "Langsung beri rekomendasi spesifik."
+      },
+      {
+        "intent_id": "Kalau suka masakan Jepang, tempat ini bagus",
+        "register": "teineigo",
+        "ruby": "<ruby>和食<rt>わしょく</rt></ruby>がお<ruby>好<rt>す</rt></ruby>きでしたら、あちらのお<ruby>店<rt>みせ</rt></ruby>がおすすめです。",
+        "note_id": "Sopan untuk rekan atau tamu."
+      },
+      {
+        "intent_id": "Belum tahu, ayo cari bareng!",
+        "register": "casual",
+        "ruby": "うーん、あまり<ruby>知<rt>し</rt></ruby>らないんだよね。<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>探<rt>さが</rt></ruby>そう！",
+        "note_id": "Natural jika memang belum tahu."
+      }
+    ]
+  },
+  {
+    "id": "mn-12",
+    "category": "makan_nongkrong",
+    "scene": "makan_kafe",
+    "title_id": "Lawan bicara: 'Ayo foto bareng!'",
+    "incoming_ruby": "<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>写真<rt>しゃしん</rt></ruby><ruby>撮<rt>と</rt></ruby>ろうよ！",
+    "incoming_id": "Ayo foto bareng!",
+    "responses": [
+      {
+        "intent_id": "Ayo! Nanti kirim ke aku ya! (Santai)",
+        "register": "casual",
+        "ruby": "いいね、<ruby>撮<rt>と</rt></ruby>ろう！あとで<ruby>送<rt>おく</rt></ruby>ってね！",
+        "note_id": "Akrab dan ceria."
+      },
+      {
+        "intent_id": "Tentu! Boleh saya yang pegang HP? (Rekan)",
+        "register": "teineigo",
+        "ruby": "ぜひ！<ruby>私<rt>わたし</rt></ruby>が<ruby>撮<rt>と</rt></ruby>りましょうか？",
+        "note_id": "Ramah dan membantu."
+      },
+      {
+        "intent_id": "Jika kurang suka difoto",
+        "register": "teineigo",
+        "ruby": "あ、<ruby>私<rt>わたし</rt></ruby>がカメラマンやりますよ！はい、チーズ！",
+        "note_id": "Cara ceria menghindari masuk frame tanpa merusak suasana."
+      }
+    ]
+  },
+  {
+    "id": "mn-13",
+    "category": "makan_nongkrong",
+    "scene": "makan_kafe",
+    "title_id": "Lawan bicara: 'Ini oleh-oleh dari kampung/liburan'",
+    "incoming_ruby": "これ、お<ruby>土産<rt>みやげ</rt></ruby>です！よかったらどうぞ。",
+    "incoming_id": "Ini oleh-oleh! Silakan diambil ya.",
+    "responses": [
+      {
+        "intent_id": "Wah makasih! Kelihatannya enak banget!",
+        "register": "casual",
+        "ruby": "わあ、ありがとう！めっちゃおいしそう！いただくね！",
+        "note_id": "いただく = menerima/makan."
+      },
+      {
+        "intent_id": "Terima kasih banyak perhatiannya! (Rekan)",
+        "register": "teineigo",
+        "ruby": "わあ、ありがとうございます！お<ruby>気遣<rt>きづか</rt></ruby>いいただいて<ruby>嬉<rt>うれ</rt></ruby>しいです。",
+        "note_id": "Jangan lupa bilang enak setelah mencicipinya nanti!"
+      },
+      {
+        "intent_id": "Menerima oleh-oleh dari atasan/klien",
+        "register": "keigo",
+        "ruby": "<ruby>恐<rt>おそ</rt></ruby>れ<ruby>入<rt>い</rt></ruby>ります。ありがたく<ruby>頂戴<rt>ちょうだい</rt></ruby>いたします。",
+        "note_id": "頂戴いたします = Kenjōgo dari もらう."
+      }
+    ]
+  },
+  {
+    "id": "mn-14",
+    "category": "makan_nongkrong",
+    "scene": "makan_kafe",
+    "title_id": "Lawan bicara: 'Pedes nggak? Bisa makan pedes?'",
+    "incoming_ruby": "<ruby>辛<rt>から</rt></ruby>いの<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>？",
+    "incoming_id": "Kamu bisa makan pedas nggak?",
+    "responses": [
+      {
+        "intent_id": "Suka banget! Makin pedas makin mantap",
+        "register": "casual",
+        "ruby": "<ruby>大好<rt>だいす</rt></ruby>きだよ！<ruby>辛<rt>から</rt></ruby>ければ<ruby>辛<rt>から</rt></ruby>いほどいい！",
+        "note_id": "Akrab dan ekspresif."
+      },
+      {
+        "intent_id": "Sedikit pedas masih oke (Rekan)",
+        "register": "teineigo",
+        "ruby": "ちょっとした<ruby>辛<rt>から</rt></ruby>さなら<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>です！",
+        "note_id": "Jelas dan aman."
+      },
+      {
+        "intent_id": "Kurang tahan pedas",
+        "register": "teineigo",
+        "ruby": "すみません、<ruby>辛<rt>から</rt></ruby>いのはちょっと<ruby>苦手<rt>にがて</rt></ruby>なんです。",
+        "note_id": "苦手 (nigate) lebih halus daripada 嫌い (benci)."
+      }
+    ]
+  },
+  {
+    "id": "mn-15",
+    "category": "makan_nongkrong",
+    "scene": "makan_kafe",
+    "title_id": "Lawan bicara: 'Kapan-kapan main lagi ya!'",
+    "incoming_ruby": "また<ruby>今度<rt>こんど</rt></ruby><ruby>遊<rt>あそ</rt></ruby>ぼうね！",
+    "incoming_id": "Kapan-kapan kita main lagi ya!",
+    "responses": [
+      {
+        "intent_id": "Pasti! Bulan depan yuk! (Santai)",
+        "register": "casual",
+        "ruby": "うん、<ruby>絶対<rt>ぜったい</rt></ruby>！また<ruby>来月<rt>らいげつ</rt></ruby>あたり<ruby>予定<rt>よてい</rt></ruby><ruby>合<rt>あ</rt></ruby>わせようね！",
+        "note_id": "Menunjukkan antusiasme sungguhan."
+      },
+      {
+        "intent_id": "Tentu, saya tunggu ya! (Rekan)",
+        "register": "teineigo",
+        "ruby": "ぜひ！またお<ruby>声<rt>こえ</rt></ruby>かけくださいね。",
+        "note_id": "Sopan dan terbuka."
+      },
+      {
+        "intent_id": "Jika sudah punya ide tempat",
+        "register": "casual",
+        "ruby": "うん！<ruby>次<rt>つぎ</rt></ruby>はあのカフェ<ruby>行<rt>い</rt></ruby>ってみようよ！",
+        "note_id": "Membuat rencana berikutnya terasa nyata."
+      }
+    ]
+  },
+  {
+    "id": "mn-16",
+    "category": "makan_nongkrong",
+    "scene": "makan_kafe",
+    "title_id": "Lawan bicara: 'Maaf ya, aku nggak bisa ikut hari ini'",
+    "incoming_ruby": "ごめん、<ruby>今日<rt>きょう</rt></ruby>はどうしても<ruby>行<rt>い</rt></ruby>けなくなっちゃって…",
+    "incoming_id": "Maaf banget, hari ini aku beneran nggak bisa ikut...",
+    "responses": [
+      {
+        "intent_id": "Gapapa kok! Lain kali aja ya! (Santai)",
+        "register": "casual",
+        "ruby": "<ruby>全然<rt>ぜんぜん</rt></ruby><ruby>大丈夫<rt>だいじょうぶ</rt></ruby>だよ！<ruby>残念<rt>ざんねん</rt></ruby>だけど、また<ruby>次<rt>つぎ</rt></ruby><ruby>絶対<rt>ぜったい</rt></ruby><ruby>行<rt>い</rt></ruby>こうね！",
+        "note_id": "Sedikit kecewa (残念) tapi tetap hangat = sangat natural."
+      },
+      {
+        "intent_id": "Tidak apa-apa, terima kasih sudah mengabari",
+        "register": "teineigo",
+        "ruby": "ご<ruby>連絡<rt>れんらく</rt></ruby>ありがとうございます！<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>ですよ、また<ruby>次回<rt>じかい</rt></ruby>ぜひご<ruby>一緒<rt>いっしょ</rt></ruby>しましょう。",
+        "note_id": "Sopan dan pengertian."
+      },
+      {
+        "intent_id": "Jika batal karena sakit/lembur",
+        "register": "teineigo",
+        "ruby": "それは<ruby>大変<rt>たいへん</rt></ruby>ですね。<ruby>無理<rt>むり</rt></ruby>なさらず、ゆっくりお<ruby>休<rt>やす</rt></ruby>みくださいね！",
+        "note_id": "Tunjukkan empati."
+      }
+    ]
+  }
+]

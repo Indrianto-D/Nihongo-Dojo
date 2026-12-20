@@ -1,0 +1,42 @@
+[
+  {
+    "id": "pamit_salam",
+    "title": "Pamit, Pulang & Perjalanan",
+    "scene": "pulang_senja",
+    "desc": "Otsukaresama, sampai jumpa Senin, hati-hati di jalan, salam harian",
+    "count": 16,
+    "file": "./data/kaiwa/pamit_salam.json"
+  },
+  {
+    "id": "kantor_horenso",
+    "title": "Kantor, Hōrensō & Rapat",
+    "scene": "rapat_kantor",
+    "desc": "Laporan progres, minta waktu, bantu rekan, Uchi–Soto klien",
+    "count": 16,
+    "file": "./data/kaiwa/kantor_horenso.json"
+  },
+  {
+    "id": "chat_email",
+    "title": "Chat, Email & Janji",
+    "scene": "meja_chat",
+    "desc": "Kutunggu balasanmu, maaf baru balas, konfirmasi & geser jadwal",
+    "count": 16,
+    "file": "./data/kaiwa/chat_email.json"
+  },
+  {
+    "id": "makan_nongkrong",
+    "title": "Makan, Nongkrong & Undangan",
+    "scene": "makan_kafe",
+    "desc": "Ajakan makan, traktiran, menolak halus, seru hari ini",
+    "count": 16,
+    "file": "./data/kaiwa/makan_nongkrong.json"
+  },
+  {
+    "id": "maaf_empati",
+    "title": "Maaf, Pujian & Empati",
+    "scene": "empati_sehat",
+    "desc": "Telat, sakit, capek, ucapan selamat, menerima pujian, semangat",
+    "count": 16,
+    "file": "./data/kaiwa/maaf_empati.json"
+  }
+]

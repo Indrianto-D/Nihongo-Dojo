@@ -201,6 +201,40 @@ export function createDataLoader() {
     }
   }
 
+  async function loadKanjiMnemonics() {
+    if (cache.has('kanjiMnemonics')) return cache.get('kanjiMnemonics');
+    try {
+      const data = await fetchJson('./data/kanji_mnemonics.json');
+      cache.set('kanjiMnemonics', data);
+      return data;
+    } catch {
+      return {};
+    }
+  }
+
+  async function loadKaiwaManifest() {
+    if (cache.has('kaiwaManifest')) return cache.get('kaiwaManifest');
+    try {
+      const data = await fetchJson('./data/kaiwa/manifest.json');
+      cache.set('kaiwaManifest', data);
+      return data;
+    } catch {
+      return [];
+    }
+  }
+
+  async function loadKaiwaPack(packId) {
+    const key = `kaiwaPack:${packId}`;
+    if (cache.has(key)) return cache.get(key);
+    try {
+      const data = await fetchJson(`./data/kaiwa/${encodeURIComponent(packId)}.json`);
+      cache.set(key, data);
+      return data;
+    } catch {
+      return [];
+    }
+  }
+
   function clearCache() {
     cache.clear();
   }
@@ -220,6 +254,9 @@ export function createDataLoader() {
     loadOnomatopoeia,
     loadCoreExpressions,
     loadMicroReaders,
+    loadKanjiMnemonics,
+    loadKaiwaManifest,
+    loadKaiwaPack,
     clearCache
   };
 }

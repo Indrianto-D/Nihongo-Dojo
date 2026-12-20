@@ -1,0 +1,450 @@
+[
+  {
+    "id": "ps-01",
+    "category": "pamit_salam",
+    "scene": "pulang_senja",
+    "title_id": "Lawan bicara: 'Sampai jumpa hari Senin!'",
+    "incoming_ruby": "また<ruby>月曜日<rt>げつようび</rt></ruby>ね！お<ruby>疲<rt>つか</rt></ruby>れ<ruby>様<rt>さま</rt></ruby>！",
+    "incoming_id": "Sampai jumpa hari Senin ya! Terima kasih kerja kerasnya!",
+    "responses": [
+      {
+        "intent_id": "Hati-hati di jalan pulang (Santai)",
+        "register": "casual",
+        "ruby": "<ruby>気<rt>き</rt></ruby>をつけて<ruby>帰<rt>かえ</rt></ruby>ってね！いい<ruby>週末<rt>しゅうまつ</rt></ruby>を！",
+        "note_id": "Paling natural untuk teman akrab saat berpisah di hari Jumat."
+      },
+      {
+        "intent_id": "Semoga sampai rumah dengan selamat (Rekan)",
+        "register": "teineigo",
+        "ruby": "お<ruby>疲<rt>つか</rt></ruby>れ<ruby>様<rt>さま</rt></ruby>でした！<ruby>無事<rt>ぶじ</rt></ruby>にお<ruby>家<rt>うち</rt></ruby>に<ruby>着<rt>つ</rt></ruby>きますように。また<ruby>来週<rt>らいしゅう</rt></ruby>！",
+        "note_id": "Hangat dan perhatian, terutama jika cuaca buruk atau pulang malam."
+      },
+      {
+        "intent_id": "Hati-hati di jalan & selamat akhir pekan (Atasan)",
+        "register": "keigo",
+        "ruby": "お<ruby>疲<rt>つか</rt></ruby>れ<ruby>様<rt>さま</rt></ruby>でございました。お<ruby>気<rt>き</rt></ruby>をつけてお<ruby>帰<rt>かえ</rt></ruby>りください。よい<ruby>週末<rt>しゅうまつ</rt></ruby>をお<ruby>過<rt>す</rt></ruby>ごしください。",
+        "note_id": "Sopan sempurna untuk atasan/senior di akhir pekan."
+      }
+    ]
+  },
+  {
+    "id": "ps-02",
+    "category": "pamit_salam",
+    "scene": "pulang_senja",
+    "title_id": "Lawan bicara: 'Otsukaresama desu / deshita'",
+    "incoming_ruby": "お<ruby>疲<rt>つか</rt></ruby>れ<ruby>様<rt>さま</rt></ruby>です！",
+    "incoming_id": "Terima kasih atas kerja kerasnya!",
+    "responses": [
+      {
+        "intent_id": "Balas cepat ke teman sebaya",
+        "register": "casual",
+        "ruby": "おつかれ〜！<ruby>今日<rt>きょう</rt></ruby>も<ruby>頑張<rt>がんば</rt></ruby>ったね！",
+        "note_id": "Akrab dan santai untuk teman satu tim sebaya."
+      },
+      {
+        "intent_id": "Balas standar di kantor / lorong",
+        "register": "teineigo",
+        "ruby": "お<ruby>疲<rt>つか</rt></ruby>れ<ruby>様<rt>さま</rt></ruby>です！<ruby>今日<rt>きょう</rt></ruby>もありがとうございました。",
+        "note_id": "Aman untuk semua rekan kerja di Jepang."
+      },
+      {
+        "intent_id": "Balas penuh hormat ke atasan saat pulang",
+        "register": "keigo",
+        "ruby": "お<ruby>疲<rt>つか</rt></ruby>れ<ruby>様<rt>さま</rt></ruby>でございました。<ruby>本日<rt>ほんじつ</rt></ruby>もありがとうございました。",
+        "note_id": "Jangan pakai ご苦労様 (gokurōsama) ke atasan — itu hanya dari atasan ke bawahan."
+      }
+    ]
+  },
+  {
+    "id": "ps-03",
+    "category": "pamit_salam",
+    "scene": "pulang_senja",
+    "title_id": "Lawan bicara pamit: 'Saya pulang duluan ya' (Osaki ni)",
+    "incoming_ruby": "お<ruby>先<rt>さき</rt></ruby>に<ruby>失礼<rt>しつれい</rt></ruby>します。",
+    "incoming_id": "Permisi, saya pulang duluan ya.",
+    "responses": [
+      {
+        "intent_id": "Balas ke teman akrab",
+        "register": "casual",
+        "ruby": "おつかれ！<ruby>気<rt>き</rt></ruby>をつけて<ruby>帰<rt>かえ</rt></ruby>ってね〜！",
+        "note_id": "Akrab; menambahkan 気をつけて帰ってね membuatnya terasa hangat."
+      },
+      {
+        "intent_id": "Balas standar di kantor",
+        "register": "teineigo",
+        "ruby": "お<ruby>疲<rt>つか</rt></ruby>れ<ruby>様<rt>さま</rt></ruby>でした！また<ruby>明日<rt>あした</rt></ruby>よろしくお<ruby>願<rt>ねが</rt></ruby>いします。",
+        "note_id": "Frasa wajib saat rekan kantor pamit pulang lebih dulu."
+      },
+      {
+        "intent_id": "Balas saat atasan pulang duluan",
+        "register": "keigo",
+        "ruby": "お<ruby>疲<rt>つか</rt></ruby>れ<ruby>様<rt>さま</rt></ruby>でございました。お<ruby>気<rt>き</rt></ruby>をつけてお<ruby>帰<rt>かえ</rt></ruby>りくださいませ。",
+        "note_id": "Berdiri sejenak atau membungkuk ringan sambil mengucapkan ini."
+      }
+    ]
+  },
+  {
+    "id": "ps-04",
+    "category": "pamit_salam",
+    "scene": "stasiun_jalan",
+    "title_id": "Lawan bicara: 'Aku berangkat sekarang ya!'",
+    "incoming_ruby": "そろそろ<ruby>出<rt>で</rt></ruby>かけるね！ / <ruby>行<rt>い</rt></ruby>ってきます！",
+    "incoming_id": "Aku berangkat sekarang ya!",
+    "responses": [
+      {
+        "intent_id": "Hati-hati di jalan (Teman/Keluarga)",
+        "register": "casual",
+        "ruby": "<ruby>行<rt>い</rt></ruby>ってらっしゃい！<ruby>気<rt>き</rt></ruby>をつけてね！",
+        "note_id": "Pasangan alami dari 行ってきます."
+      },
+      {
+        "intent_id": "Hati-hati & semoga lancar (Rekan)",
+        "register": "teineigo",
+        "ruby": "<ruby>行<rt>い</rt></ruby>ってらっしゃいませ。<ruby>気<rt>き</rt></ruby>をつけて<ruby>行<rt>い</rt></ruby>ってきてください。",
+        "note_id": "Sopan saat rekan keluar untuk kunjungan luar kantor."
+      },
+      {
+        "intent_id": "Melepas atasan dinas luar",
+        "register": "keigo",
+        "ruby": "お<ruby>気<rt>き</rt></ruby>をつけて<ruby>行<rt>い</rt></ruby>ってらっしゃいませ。",
+        "note_id": "Gunakan お気をつけて untuk atasan yang pergi perjalanan dinas."
+      }
+    ]
+  },
+  {
+    "id": "ps-05",
+    "category": "pamit_salam",
+    "scene": "stasiun_jalan",
+    "title_id": "Lawan bicara: 'Aku sudah sampai rumah!'",
+    "incoming_ruby": "ただいま！<ruby>無事<rt>ぶじ</rt></ruby>に<ruby>家<rt>いえ</rt></ruby>に<ruby>着<rt>つ</rt></ruby>いたよ。",
+    "incoming_id": "Aku pulang / Sudah sampai rumah dengan selamat nih.",
+    "responses": [
+      {
+        "intent_id": "Syukurlah! Istirahat ya (Santai)",
+        "register": "casual",
+        "ruby": "おかえり！よかった〜！ゆっくり<ruby>休<rt>やす</rt></ruby>んでね！",
+        "note_id": "Sangat natural di chat setelah nongkrong malam."
+      },
+      {
+        "intent_id": "Syukurlah sudah sampai (Rekan)",
+        "register": "teineigo",
+        "ruby": "ご<ruby>連絡<rt>れんらく</rt></ruby>ありがとうございます！<ruby>無事<rt>ぶじ</rt></ruby>に<ruby>着<rt>つ</rt></ruby>いてよかったです。ゆっくりお<ruby>休<rt>やす</rt></ruby>みください。",
+        "note_id": "Sopan dan menunjukkan perhatian tulus."
+      },
+      {
+        "intent_id": "Balas pesan atasan setelah acara kantor",
+        "register": "keigo",
+        "ruby": "ご<ruby>無事<rt>ぶじ</rt></ruby>にお<ruby>着<rt>つ</rt></ruby>きになり<ruby>安心<rt>あんしん</rt></ruby>いたしました。<ruby>本日<rt>ほんじつ</rt></ruby>は<ruby>誠<rt>まこと</rt></ruby>にありがとうございました。",
+        "note_id": "Formal setelah nomikai atau dinas bersama."
+      }
+    ]
+  },
+  {
+    "id": "ps-06",
+    "category": "pamit_salam",
+    "scene": "stasiun_jalan",
+    "title_id": "Lawan bicara mau naik pesawat / perjalanan jauh",
+    "incoming_ruby": "<ruby>明日<rt>あした</rt></ruby>から<ruby>出張<rt>しゅっちょう</rt></ruby>（<ruby>旅行<rt>りょこう</rt></ruby>）に<ruby>行<rt>い</rt></ruby>ってくるよ。",
+    "incoming_id": "Besok aku mau berangkat dinas / liburan nih.",
+    "responses": [
+      {
+        "intent_id": "Hati-hati & have fun! (Teman)",
+        "register": "casual",
+        "ruby": "いいね！<ruby>気<rt>き</rt></ruby>をつけて<ruby>楽<rt>たの</rt></ruby>しんできてね！<ruby>着<rt>つ</rt></ruby>いたら<ruby>連絡<rt>れんらく</rt></ruby>してね。",
+        "note_id": "Akrab dan meminta kabar saat sudah sampai."
+      },
+      {
+        "intent_id": "Semoga perjalanan selamat (Rekan)",
+        "register": "teineigo",
+        "ruby": "お<ruby>気<rt>き</rt></ruby>をつけて<ruby>行<rt>い</rt></ruby>ってきてください。<ruby>道中<rt>どうちゅう</rt></ruby>ご<ruby>無事<rt>ぶじ</rt></ruby>をお<ruby>祈<rt>いの</rt></ruby>りしています。",
+        "note_id": "道中ご無事 berarti 'semoga selamat di perjalanan'."
+      },
+      {
+        "intent_id": "Melepas atasan/klien bepergian",
+        "register": "keigo",
+        "ruby": "どうぞお<ruby>気<rt>き</rt></ruby>をつけてお<ruby>出<rt>で</rt></ruby>かけくださいませ。<ruby>無事<rt>ぶじ</rt></ruby>のお<ruby>戻<rt>もど</rt></ruby>りをお<ruby>待<rt>ま</rt></ruby>ちしております。",
+        "note_id": "Sangat elegan untuk melepas atasan atau klien."
+      }
+    ]
+  },
+  {
+    "id": "ps-07",
+    "category": "pamit_salam",
+    "scene": "salam_harian",
+    "title_id": "Lawan bicara: 'Lama tidak bertemu!'",
+    "incoming_ruby": "お<ruby>久<rt>ひさ</rt></ruby>しぶり！<ruby>元気<rt>げんき</rt></ruby>だった？",
+    "incoming_id": "Lama nggak ketemu! Kamu sehat?",
+    "responses": [
+      {
+        "intent_id": "Sehat banget! Kamu gimana? (Santai)",
+        "register": "casual",
+        "ruby": "<ruby>久<rt>ひさ</rt></ruby>しぶり〜！めっちゃ<ruby>元気<rt>げんき</rt></ruby>だよ！そっちはどう？",
+        "note_id": "Hangat dan langsung melempar balik pertanyaan."
+      },
+      {
+        "intent_id": "Alhamdulillah sehat, terima kasih (Rekan)",
+        "register": "teineigo",
+        "ruby": "お<ruby>久<rt>ひさ</rt></ruby>しぶりです！おかげさまで<ruby>元気<rt>げんき</rt></ruby>にしております。○○さんはいかがですか？",
+        "note_id": "おかげさまで ('berkat doa/dukungan Anda') sangat disukai orang Jepang."
+      },
+      {
+        "intent_id": "Sapaan formal lama tidak bertemu klien",
+        "register": "keigo",
+        "ruby": "ご<ruby>無沙汰<rt>ぶさた</rt></ruby>しております。おかげさまで<ruby>変<rt>か</rt></ruby>わりなく<ruby>過<rt>す</rt></ruby>ごしております。",
+        "note_id": "ご無沙汰しております adalah bentuk Keigo dari お久しぶりです."
+      }
+    ]
+  },
+  {
+    "id": "ps-08",
+    "category": "pamit_salam",
+    "scene": "stasiun_jalan",
+    "title_id": "Di luar sedang hujan deras / dingin saat pamit",
+    "incoming_ruby": "<ruby>外<rt>そと</rt></ruby>、<ruby>雨<rt>あめ</rt></ruby>すごいね。じゃあ帰るね。",
+    "incoming_id": "Di luar hujannya deras banget ya. Ya udah aku pulang ya.",
+    "responses": [
+      {
+        "intent_id": "Hati-hati licin & jangan sampai masuk angin!",
+        "register": "casual",
+        "ruby": "<ruby>足元<rt>あしもと</rt></ruby><ruby>気<rt>き</rt></ruby>をつけてね！<ruby>濡<rt>ぬ</rt></ruby>れて<ruby>風邪<rt>かぜ</rt></ruby>ひかないようにね！",
+        "note_id": "足元気をつけて = 'hati-hati melangkah/jalan licin'."
+      },
+      {
+        "intent_id": "Hati-hati di jalan hujan (Rekan)",
+        "register": "teineigo",
+        "ruby": "<ruby>雨<rt>あめ</rt></ruby>が<ruby>強<rt>つよ</rt></ruby>いので、お<ruby>足元<rt>あしもと</rt></ruby>に<ruby>気<rt>き</rt></ruby>をつけてお<ruby>帰<rt>かえ</rt></ruby>りください。",
+        "note_id": "Sangat natural diucapkan saat cuaca buruk."
+      },
+      {
+        "intent_id": "Kepada klien/tamu saat hujan",
+        "register": "keigo",
+        "ruby": "お<ruby>足元<rt>あしもと</rt></ruby>の<ruby>悪<rt>わる</rt></ruby>い<ruby>中<rt>なか</rt></ruby>ありがとうございました。どうぞお<ruby>気<rt>き</rt></ruby>をつけてお<ruby>帰<rt>かえ</rt></ruby>りください。",
+        "note_id": "お足元の悪い中 = 'di tengah kondisi jalan yang buruk/hujan'."
+      }
+    ]
+  },
+  {
+    "id": "ps-09",
+    "category": "pamit_salam",
+    "scene": "salam_harian",
+    "title_id": "Lawan bicara: 'Titip salam buat X ya!'",
+    "incoming_ruby": "<ruby>田中<rt>たなか</rt></ruby>さんにもよろしくお<ruby>伝<rt>つた</rt></ruby>えください。",
+    "incoming_id": "Tolong sampaikan salam saya untuk Tanaka-san juga ya.",
+    "responses": [
+      {
+        "intent_id": "Oke, nanti kusampaikan! (Santai)",
+        "register": "casual",
+        "ruby": "うん、<ruby>伝<rt>つた</rt></ruby>えとくね！きっと<ruby>喜<rt>よろこ</rt></ruby>ぶよ。",
+        "note_id": "伝えとく = kontraksi dari 伝えておく."
+      },
+      {
+        "intent_id": "Baik, pasti saya sampaikan (Rekan)",
+        "register": "teineigo",
+        "ruby": "ありがとうございます。<ruby>必<rt>かなら</rt></ruby>ず<ruby>伝<rt>つた</rt></ruby>えておきますね！",
+        "note_id": "Ramah dan meyakinkan."
+      },
+      {
+        "intent_id": "Kepada klien/atasan (Keigo)",
+        "register": "keigo",
+        "ruby": "ありがとうございます。<ruby>申<rt>もう</rt></ruby>し<ruby>伝<rt>つた</rt></ruby>えておきます。",
+        "note_id": "申し伝える adalah bentuk Kenjōgo dari 伝える."
+      }
+    ]
+  },
+  {
+    "id": "ps-10",
+    "category": "pamit_salam",
+    "scene": "salam_harian",
+    "title_id": "Lawan bicara: 'Selamat pagi!' (Ohayō)",
+    "incoming_ruby": "おはようございます！",
+    "incoming_id": "Selamat pagi!",
+    "responses": [
+      {
+        "intent_id": "Pagi! Semangat hari ini (Santai)",
+        "register": "casual",
+        "ruby": "おはよ〜！<ruby>今日<rt>きょう</rt></ruby>も<ruby>頑張<rt>がんば</rt></ruby>ろうね！",
+        "note_id": "Ceria untuk teman akrab."
+      },
+      {
+        "intent_id": "Pagi! Mohon kerja samanya hari ini (Rekan)",
+        "register": "teineigo",
+        "ruby": "おはようございます！<ruby>今日<rt>きょう</rt></ruby>もよろしくお<ruby>願<rt>ねが</rt></ruby>いします。",
+        "note_id": "Standar emas sapaan pagi di kantor Jepang."
+      },
+      {
+        "intent_id": "Pagi kepada atasan/direktur",
+        "register": "keigo",
+        "ruby": "おはようございます。<ruby>本日<rt>ほんじつ</rt></ruby>もよろしくお<ruby>願<rt>ねが</rt></ruby>いいたします。",
+        "note_id": "Tambahkan 本日もよろしくお願いいたします."
+      }
+    ]
+  },
+  {
+    "id": "ps-11",
+    "category": "pamit_salam",
+    "scene": "pulang_senja",
+    "title_id": "Lawan bicara: 'Sampai jumpa besok!'",
+    "incoming_ruby": "また<ruby>明日<rt>あした</rt></ruby>ね！",
+    "incoming_id": "Sampai ketemu besok ya!",
+    "responses": [
+      {
+        "intent_id": "Sip, sampai besok! Hati-hati ya (Santai)",
+        "register": "casual",
+        "ruby": "うん、また<ruby>明日<rt>あした</rt></ruby>！<ruby>気<rt>き</rt></ruby>をつけてね！",
+        "note_id": "Ringkas dan akrab."
+      },
+      {
+        "intent_id": "Sampai besok, terima kasih hari ini (Rekan)",
+        "register": "teineigo",
+        "ruby": "はい、また<ruby>明日<rt>あした</rt></ruby>よろしくお<ruby>願<rt>ねが</rt></ruby>いします！お<ruby>疲<rt>つか</rt></ruby>れ<ruby>様<rt>さま</rt></ruby>でした。",
+        "note_id": "Sopan untuk rekan kerja."
+      },
+      {
+        "intent_id": "Pamit ke atasan/klien untuk besok",
+        "register": "keigo",
+        "ruby": "それでは、<ruby>明日<rt>あした</rt></ruby>またよろしくお<ruby>願<rt>ねが</rt></ruby>いいたします。<ruby>失礼<rt>しつれい</rt></ruby>いたします。",
+        "note_id": "Rapi untuk menutup pertemuan sebelum besok bertemu lagi."
+      }
+    ]
+  },
+  {
+    "id": "ps-12",
+    "category": "pamit_salam",
+    "scene": "salam_harian",
+    "title_id": "Lawan bicara: 'Selamat menikmati liburan!'",
+    "incoming_ruby": "いい<ruby>連休<rt>れんきゅう</rt></ruby>（<ruby>休暇<rt>きゅうか</rt></ruby>）を<ruby>過<rt>す</rt></ruby>ごしてね！",
+    "incoming_id": "Selamat menikmati libur panjang ya!",
+    "responses": [
+      {
+        "intent_id": "Makasih! Kamu juga ya! (Santai)",
+        "register": "casual",
+        "ruby": "ありがとう！○○もゆっくり<ruby>休<rt>やす</rt></ruby>んでね！",
+        "note_id": "Akrab sebelum libur Golden Week / Obon / Tahun Baru."
+      },
+      {
+        "intent_id": "Terima kasih, Anda juga! (Rekan)",
+        "register": "teineigo",
+        "ruby": "ありがとうございます！○○さんもリフレッシュしてきてくださいね。",
+        "note_id": "リフレッシュ = menyegarkan pikiran."
+      },
+      {
+        "intent_id": "Kepada atasan/klien sebelum liburan",
+        "register": "keigo",
+        "ruby": "ありがとうございます。○○<ruby>様<rt>さま</rt></ruby>もどうぞよいお<ruby>休<rt>やす</rt></ruby>みをお<ruby>過<rt>す</rt></ruby>ごしください。",
+        "note_id": "Formal dan hangat."
+      }
+    ]
+  },
+  {
+    "id": "ps-13",
+    "category": "pamit_salam",
+    "scene": "pulang_senja",
+    "title_id": "Lawan bicara: 'Terima kasih banyak untuk hari ini'",
+    "incoming_ruby": "<ruby>今日<rt>きょう</rt></ruby>は<ruby>本当<rt>ほんとう</rt></ruby>にありがとうございました。",
+    "incoming_id": "Terima kasih banyak untuk hari ini.",
+    "responses": [
+      {
+        "intent_id": "Sama-sama! Seru banget kok (Santai)",
+        "register": "casual",
+        "ruby": "こちらこそありがとう！めっちゃ<ruby>楽<rt>たの</rt></ruby>しかったよ！",
+        "note_id": "こちらこそ = 'saya yang seharusnya berterima kasih'."
+      },
+      {
+        "intent_id": "Sama-sama, saya juga berterima kasih (Rekan)",
+        "register": "teineigo",
+        "ruby": "こちらこそありがとうございました！とても<ruby>助<rt>たす</rt></ruby>かりました。",
+        "note_id": "Standar sopan yang hangat."
+      },
+      {
+        "intent_id": "Kepada klien setelah rapat/kunjungan",
+        "register": "keigo",
+        "ruby": "こちらこそ、<ruby>本日<rt>ほんじつ</rt></ruby>は<ruby>貴重<rt>きちょう</rt></ruby>なお<ruby>時間<rt>じかん</rt></ruby>をいただき<ruby>誠<rt>まこと</rt></ruby>にありがとうございました。",
+        "note_id": "Sangat profesional untuk klien B2B."
+      }
+    ]
+  },
+  {
+    "id": "ps-14",
+    "category": "pamit_salam",
+    "scene": "stasiun_jalan",
+    "title_id": "Berpisah di stasiun saat kereta datang",
+    "incoming_ruby": "あ、<ruby>電車<rt>でんしゃ</rt></ruby><ruby>来<rt>き</rt></ruby>た！じゃあね！",
+    "incoming_id": "Eh, keretanya datang! Dah ya!",
+    "responses": [
+      {
+        "intent_id": "Dah! Hati-hati, kabari kalau sudah sampai!",
+        "register": "casual",
+        "ruby": "ばいばーい！<ruby>着<rt>つ</rt></ruby>いたらLINEしてね！",
+        "note_id": "Super natural di stasiun Jepang."
+      },
+      {
+        "intent_id": "Hati-hati di jalan, sampai jumpa lagi!",
+        "register": "teineigo",
+        "ruby": "お<ruby>気<rt>き</rt></ruby>をつけて！また<ruby>近<rt>ちか</rt></ruby>いうちに！",
+        "note_id": "また近いうちに = 'sampai jumpa dalam waktu dekat'."
+      },
+      {
+        "intent_id": "Mengantar tamu/klien ke stasiun",
+        "register": "keigo",
+        "ruby": "どうぞお<ruby>気<rt>き</rt></ruby>をつけてお<ruby>帰<rt>かえ</rt></ruby>りくださいませ。またお<ruby>目<rt>め</rt></ruby>にかかれるのを<ruby>楽<rt>たの</rt></ruby>しみにしております。",
+        "note_id": "お目にかかる = Kenjōgo dari 'bertemu'."
+      }
+    ]
+  },
+  {
+    "id": "ps-15",
+    "category": "pamit_salam",
+    "scene": "salam_harian",
+    "title_id": "Lawan bicara: 'Selamat malam / selamat tidur' (Chat)",
+    "incoming_ruby": "もう<ruby>寝<rt>ね</rt></ruby>るね！おやすみ〜",
+    "incoming_id": "Aku tidur dulu ya! Selamat malam~",
+    "responses": [
+      {
+        "intent_id": "Met tidur! Mimpi indah (Santai)",
+        "register": "casual",
+        "ruby": "おやすみ〜！ゆっくり<ruby>寝<rt>ね</rt></ruby>てね！また<ruby>明日<rt>あした</rt></ruby>！",
+        "note_id": "Akrab untuk chat malam."
+      },
+      {
+        "intent_id": "Selamat istirahat ya (Rekan akrab)",
+        "register": "teineigo",
+        "ruby": "お<ruby>休<rt>やす</rt></ruby>みなさい！<ruby>今日<rt>きょう</rt></ruby>も<ruby>一日<rt>いちにち</rt></ruby>お<ruby>疲<rt>つか</rt></ruby>れ<ruby>様<rt>さま</rt></ruby>でした。",
+        "note_id": "Sopan tapi tetap hangat."
+      },
+      {
+        "intent_id": "Catatan untuk atasan/klien",
+        "register": "keigo",
+        "ruby": "<ruby>本日<rt>ほんじつ</rt></ruby>はありがとうございました。<ruby>失礼<rt>しつれい</rt></ruby>いたします。",
+        "note_id": "Di Jepang, おやすみなさい jarang dipakai ke atasan/klien; gunakan 失礼いたします."
+      }
+    ]
+  },
+  {
+    "id": "ps-16",
+    "category": "pamit_salam",
+    "scene": "salam_harian",
+    "title_id": "Lawan bicara baru pindah / perpisahan kerja",
+    "incoming_ruby": "これまで<ruby>本当<rt>ほんとう</rt></ruby>にお<ruby>世話<rt>せわ</rt></ruby>になりました。",
+    "incoming_id": "Selama ini saya sangat banyak dibantu oleh Anda.",
+    "responses": [
+      {
+        "intent_id": "Sukses di tempat baru, tetap kontak ya!",
+        "register": "casual",
+        "ruby": "こちらこそありがとう！<ruby>新<rt>あたら</rt></ruby>しいところでも<ruby>頑張<rt>がんば</rt></ruby>ってね！また<ruby>連絡<rt>れんらく</rt></ruby>しよう！",
+        "note_id": "Hangat untuk rekan sebaya yang pindah."
+      },
+      {
+        "intent_id": "Terima kasih banyak & semoga sukses (Rekan)",
+        "register": "teineigo",
+        "ruby": "こちらこそありがとうございました。<ruby>新天地<rt>しんてんち</rt></ruby>でのご<ruby>活躍<rt>かつやく</rt></ruby>を<ruby>応援<rt>おうえん</rt></ruby>しています！",
+        "note_id": "新天地でのご活躍 = 'kesuksesan di tempat baru'."
+      },
+      {
+        "intent_id": "Kepada atasan/senior yang pindah tugas",
+        "register": "keigo",
+        "ruby": "こちらこそ<ruby>大変<rt>たいへん</rt></ruby>お<ruby>世話<rt>せわ</rt></ruby>になりました。<ruby>新<rt>あたら</rt></ruby>しい<ruby>環境<rt>かんきょう</rt></ruby>でのますますのご<ruby>活躍<rt>かつやく</rt></ruby>をお<ruby>祈<rt>いの</rt></ruby>り<ruby>申<rt>もう</rt></ruby>し<ruby>上<rt>あ</rt></ruby>げます。",
+        "note_id": "Standar formal perpisahan (Sōbetsukai)."
+      }
+    ]
+  }
+]

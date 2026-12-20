@@ -22,7 +22,7 @@
   {
     "id": "kanji-dojo",
     "title": "Kanji Dojo",
-    "subtitle": "SRS, Font & Goresan",
+    "subtitle": "Kanji, Kartu & Goresan",
     "icon": "book-open",
     "path": "./src/modules/kanji-dojo/index.js",
     "enabled": true,
@@ -32,7 +32,7 @@
   {
     "id": "kanji-writing",
     "title": "Studio Tulis & Ketik",
-    "subtitle": "KanjiVG & Kalimat IME",
+    "subtitle": "Urutan Goresan & Ketik",
     "icon": "pen",
     "path": "./src/modules/kanji-writing/index.js",
     "enabled": true,

@@ -157,6 +157,7 @@ export function createKanjiDefenseEngine({
   // FX collections
   const particles = [];
   const slashes = [];
+  const beams = [];
   const floatTexts = [];
   let waveBanner = { text: `WAVE 1 · ${preset.label.toUpperCase()}`, alpha: 1, t: 0 };
   let shakeFrames = 0;
@@ -400,6 +401,16 @@ export function createKanjiDefenseEngine({
       alpha: 1
     });
 
+    beams.push({
+      x0: width / 2,
+      y0: height - 56,
+      x1: target.x,
+      y1: target.y,
+      isBoss: target.isBoss,
+      life: 14,
+      maxLife: 14
+    });
+
     rawInput = '';
     kanaLive = '';
     kanaFlush = '';
@@ -492,6 +503,20 @@ export function createKanjiDefenseEngine({
     ctx.restore();
 
     const gateY = height - 44;
+    // Castle / Torii HP Energy Shield Pulse
+    const shieldPulse = 0.25 + 0.2 * Math.sin(nowSec * (lives === 1 ? 8 : 3.2));
+    const shieldColor = lives === 3 ? `rgba(42, 179, 166, ${shieldPulse})` : lives === 2 ? `rgba(217, 149, 82, ${shieldPulse + 0.1})` : `rgba(224, 108, 83, ${shieldPulse + 0.22})`;
+    ctx.save();
+    ctx.strokeStyle = shieldColor;
+    ctx.lineWidth = lives === 1 ? 3.5 : 2.5;
+    ctx.shadowColor = lives === 3 ? '#2AB3A6' : lives === 2 ? '#D99552' : '#E06C53';
+    ctx.shadowBlur = 14;
+    ctx.beginPath();
+    ctx.moveTo(12, gateY - 2);
+    ctx.quadraticCurveTo(width / 2, gateY - 26, width - 12, gateY - 2);
+    ctx.stroke();
+    ctx.restore();
+
     const barGrad = ctx.createLinearGradient(0, gateY, 0, height);
     barGrad.addColorStop(0, '#3B2618');
     barGrad.addColorStop(1, '#1E120A');
@@ -640,6 +665,26 @@ export function createKanjiDefenseEngine({
   }
 
   function drawFx() {
+    // Laser / Projectile Trails from Torii Turret to Destroyed Kanji
+    for (let i = beams.length - 1; i >= 0; i--) {
+      const b = beams[i];
+      const ratio = b.life / b.maxLife;
+      ctx.save();
+      ctx.globalAlpha = ratio;
+      ctx.strokeStyle = b.isBoss ? '#FCD34D' : '#5EEAD4';
+      ctx.lineWidth = (b.isBoss ? 6 : 3.5) * ratio;
+      ctx.shadowColor = b.isBoss ? '#F59E0B' : '#2AB3A6';
+      ctx.shadowBlur = 16;
+      ctx.lineCap = 'round';
+      ctx.beginPath();
+      ctx.moveTo(b.x0, b.y0);
+      ctx.lineTo(b.x1, b.y1);
+      ctx.stroke();
+      ctx.restore();
+      b.life -= 1;
+      if (b.life <= 0) beams.splice(i, 1);
+    }
+
     for (let i = slashes.length - 1; i >= 0; i--) {
       const s = slashes[i];
       const prog = 1 - s.life / s.maxLife;

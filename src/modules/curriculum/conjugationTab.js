@@ -11,6 +11,67 @@ import { icon } from '../../core/icons.js';
 
 const DRILL_TARGETS = ['masu', 'nai', 'zu', 'te', 'ta', 'tai', 'potential', 'passive', 'causative', 'volitional'];
 
+const MORPH_FORM_KEYS = ['te', 'nai', 'masu', 'ta', 'tai', 'potential', 'passive', 'causative', 'volitional', 'zu'];
+
+const FORM_RULE_HINTS = {
+  dict: 'Bentuk kamus dasar sebelum perubahan.',
+  masu: 'Bentuk sopan (Teineigo): geser ke baris-i (Godan) atau buang る (Ichidan) + ます.',
+  nai: 'Bentuk negatif kasual: geser ke baris-a (Godan) / buang る (Ichidan) + ない.',
+  zu: 'Tanpa melakukan (formal/tulisan): stem baris-a + ずに (する → せずに).',
+  te: 'Bentuk sambung (〜て): ikuti hukum perubahan konsonan (っ/い/ん/し) untuk Godan.',
+  ta: 'Bentuk lampau kasual: pola sama persis dengan 〜て, ganti て→た / で→だ.',
+  tai: 'Menyatakan keinginan ("ingin…"): stem sopan (baris-i) + たい.',
+  potential: 'Kemampuan ("bisa…"): Godan geser baris-e + る; Ichidan buang る + られる.',
+  passive: 'Bentuk pasif ("di…"): Godan geser baris-a + れる; Ichidan + られる.',
+  causative: 'Menyuruh / membiarkan: Godan geser baris-a + せる; Ichidan + させる.',
+  volitional: 'Ajakan / niat ("ayo…"): Godan geser baris-o + う; Ichidan + よう.'
+};
+
+function decomposeConjugation(dict, group, formKey, result) {
+  const w = String(dict || '').trim();
+  const res = String(result || '—');
+  if (!w || res === '—') {
+    return { stem: w || '—', origEnd: '', outStem: w || '—', shift: '', suffix: res, ruleNote: 'Bentuk ini tidak tersedia untuk golongan kata ini.' };
+  }
+  if (formKey === 'dict') {
+    return { stem: w.slice(0, -1) || w, origEnd: w.length > 1 ? w.slice(-1) : '', outStem: w.slice(0, -1) || w, shift: '', suffix: w.length > 1 ? w.slice(-1) : '', ruleNote: FORM_RULE_HINTS.dict };
+  }
+
+  let stem = w.slice(0, -1);
+  let origEnd = w.slice(-1);
+  if (group === 'irregular' && w.endsWith('する')) {
+    stem = w.slice(0, -2);
+    origEnd = 'する';
+  } else if (group === 'na-adj') {
+    stem = w.endsWith('だ') ? w.slice(0, -1) : w;
+    origEnd = 'だ';
+  }
+
+  const outStem = res.startsWith(stem) && stem.length > 0 ? stem : '';
+  const tail = outStem ? res.slice(outStem.length) : res;
+
+  // Separate connecting vowel shift (1 kana) from standard suffix where applicable
+  const knownSuffixes = ['くなります', 'くなり得る', 'くなりたい', 'くさせる', 'ではない', 'になりたい', 'にさせる', 'かった', 'くない', 'くなく', 'くて', 'かろう', 'だった', 'だろう', 'でなく', 'られる', 'させる', 'ます', 'ない', 'ずに', 'たい', 'れる', 'せる', 'よう', 'です', 'て', 'で', 'た', 'だ', 'る', 'う'];
+  let shift = '';
+  let suffix = tail;
+  for (const sfx of knownSuffixes) {
+    if (tail.endsWith(sfx) && tail.length > sfx.length) {
+      shift = tail.slice(0, tail.length - sfx.length);
+      suffix = sfx;
+      break;
+    }
+  }
+
+  return {
+    stem: stem || '∅',
+    origEnd,
+    outStem: outStem || '∅',
+    shift,
+    suffix,
+    ruleNote: FORM_RULE_HINTS[formKey] || ''
+  };
+}
+
 export function createConjugationTabController({ data, store, showToast, onRender }) {
   const patterns = data?.patterns || [];
   const pairs = data?.transitivePairs || [];
@@ -19,6 +80,7 @@ export function createConjugationTabController({ data, store, showToast, onRende
   const state = {
     view: 'sandbox', // 'sandbox' | 'patterns' | 'pairs' | 'drill'
     selectedVerbIdx: 0,
+    activeFormKey: 'te',
     customDict: '',
     customGroup: 'godan',
     drillVerbIdx: 0,
@@ -116,20 +178,63 @@ export function createConjugationTabController({ data, store, showToast, onRende
                </div>
 
                <div class="card">
-                 <div class="flex items-center justify-between mb-3">
+                 <div class="flex items-center justify-between gap-2 flex-wrap mb-3">
                    <div>
                      <span class="badge badge-primary">${escapeHtml(activeVerb.group)}</span>
                      <h3 class="jp-serif mt-1" style="font-size: 24px; color: var(--color-primary); margin: 4px 0 0;">${escapeHtml(activeVerb.dict)} <span class="text-sm text-muted">(${escapeHtml(activeVerb.meaning_id)})</span></h3>
                    </div>
+                   <span class="text-xs text-muted">Klik bentuk di bawah untuk melihat animasi transformasi</span>
                  </div>
+
+                 ${(() => {
+                   const activeResult = forms[state.activeFormKey] || '—';
+                   const parts = decomposeConjugation(activeVerb.dict, activeVerb.group, state.activeFormKey, activeResult);
+                   const activeLabel = CONJUGATION_LABELS[state.activeFormKey] || state.activeFormKey;
+                   return `
+                     <div class="conj-morph-stage" aria-live="polite">
+                       <div class="flex items-center justify-between gap-2 flex-wrap mb-2">
+                         <span class="text-xs font-bold text-muted" style="letter-spacing: 0.04em;">TRANSFORMASI MORFOLOGI · ${escapeHtml(activeLabel.toUpperCase())}</span>
+                         <div class="flex items-center gap-1 flex-wrap">
+                           ${MORPH_FORM_KEYS.slice(0, 7)
+                             .map(
+                               (fk) => `<button type="button" class="btn btn-sm ${state.activeFormKey === fk ? 'btn-primary' : ''}" data-conj-form="${fk}" style="padding: 3px 8px; font-size: 11px;">${escapeHtml((CONJUGATION_LABELS[fk] || fk).split(' ')[0])}</button>`
+                             )
+                             .join('')}
+                         </div>
+                       </div>
+
+                       <div class="conj-morph-flow">
+                         <div class="conj-block-group" title="Bentuk Kamus Dasar">
+                           ${parts.stem !== '∅' ? `<span class="conj-chip is-stem"><span class="conj-chip-label">Akar</span><span class="conj-chip-jp">${escapeHtml(parts.stem)}</span></span>` : ''}
+                           ${parts.origEnd ? `<span class="conj-chip is-orig-end"><span class="conj-chip-label">Asal</span><span class="conj-chip-jp">${escapeHtml(parts.origEnd)}</span></span>` : ''}
+                         </div>
+
+                         <span class="conj-morph-arrow" aria-hidden="true">
+                           <svg width="26" height="20" viewBox="0 0 26 20" fill="none"><path d="M2 10h20M16 4l6 6-6 6" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                         </span>
+
+                         <div class="conj-block-group" title="Hasil Konjugasi">
+                           ${parts.outStem !== '∅' ? `<span class="conj-chip is-stem"><span class="conj-chip-label">Akar</span><span class="conj-chip-jp">${escapeHtml(parts.outStem)}</span></span>` : ''}
+                           ${parts.shift ? `<span class="conj-chip is-shift"><span class="conj-chip-label">Geser</span><span class="conj-chip-jp">${escapeHtml(parts.shift)}</span></span>` : ''}
+                           <span class="conj-chip is-suffix"><span class="conj-chip-label">Akhiran</span><span class="conj-chip-jp">${escapeHtml(parts.suffix)}</span></span>
+                         </div>
+                       </div>
+
+                       <div class="text-xs text-muted" style="text-align: center; line-height: 1.5;">
+                         <strong style="color: var(--color-primary);">Aturan:</strong> ${escapeHtml(parts.ruleNote)}
+                       </div>
+                     </div>
+                   `;
+                 })()}
+
                  <div class="grid-2" style="gap: 10px;">
                    ${Object.entries(CONJUGATION_LABELS)
                      .map(
                        ([k, lbl]) => `
-                       <div class="card-inset" style="padding: 10px 12px;">
+                       <button type="button" class="card-inset conj-form-card ${state.activeFormKey === k ? 'is-selected' : ''}" data-conj-form="${k}" style="padding: 10px 12px;">
                          <div class="text-xs text-muted">${escapeHtml(lbl)}</div>
-                         <div class="jp font-bold mt-1" style="font-size: 16.5px; color: var(--color-text);">${escapeHtml(forms[k] || '—')}</div>
-                       </div>
+                         <div class="jp font-bold mt-1" style="font-size: 16.5px; color: ${state.activeFormKey === k ? 'var(--color-primary)' : 'var(--color-text)'};">${escapeHtml(forms[k] || '—')}</div>
+                       </button>
                      `
                      )
                      .join('')}
@@ -251,6 +356,12 @@ export function createConjugationTabController({ data, store, showToast, onRende
   }
 
   function bind(container) {
+    container.querySelectorAll('[data-conj-form]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        state.activeFormKey = btn.dataset.conjForm;
+        onRender();
+      });
+    });
     container.querySelectorAll('[data-conj-view]').forEach((btn) => {
       btn.addEventListener('click', () => {
         state.view = btn.dataset.conjView;

@@ -15,6 +15,8 @@ import { createParticlesTabController } from './particlesTab.js';
 import { createConjugationTabController } from './conjugationTab.js';
 import { createVocabLabController } from './vocabLabTab.js';
 import { createMicroReaderController } from './microReaderTab.js';
+import { createLinguisticsLabController } from './linguisticsLabTab.js';
+import { getTabEmblem, injectCurriculumStyles } from './curriculumVisuals.js';
 
 const TEXTBOOKS = [
   { id: 'ALL', label: 'Semua Buku', desc: 'Seluruh peta JLPT N5 → N1' },
@@ -30,17 +32,19 @@ export default {
   icon: 'map',
 
   async mount(container, appContext) {
+    injectCurriculumStyles();
     const { store, dataLoader, showToast, routeParams = {} } = appContext;
-    const [allGrammar, particlesData, conjData, onoList, coreExpList, readersList] = await Promise.all([
+    const [allGrammar, particlesData, conjData, onoList, coreExpList, readersList, realJpData] = await Promise.all([
       dataLoader.loadGrammar(),
       dataLoader.loadParticles(),
       dataLoader.loadConjugations(),
       dataLoader.loadOnomatopoeia(),
       dataLoader.loadCoreExpressions(),
-      dataLoader.loadMicroReaders()
+      dataLoader.loadMicroReaders(),
+      dataLoader.loadRealJapanese ? dataLoader.loadRealJapanese() : Promise.resolve({ contractions: [], slang: [], fillers: [], drills: [] })
     ]);
 
-    const allowedMainTabs = ['grammar', 'particles', 'conjugation', 'onomatopoeia', 'expressions', 'reader'];
+    const allowedMainTabs = ['grammar', 'particles', 'conjugation', 'onomatopoeia', 'expressions', 'reader', 'linguistics'];
     const initialMainTab = routeParams.mainTab && allowedMainTabs.includes(routeParams.mainTab)
       ? routeParams.mainTab
       : 'grammar';
@@ -93,6 +97,13 @@ export default {
       onRender: () => render()
     });
 
+    const lingCtrl = createLinguisticsLabController({
+      store,
+      realJapanese: realJpData,
+      initialSub: routeParams.lingSub || 'synonyms',
+      onRender: () => render()
+    });
+
     function getFilteredGrammar() {
       return allGrammar.filter((g) => {
         if (state.jlpt !== 'ALL' && g.jlpt !== state.jlpt) return false;
@@ -113,7 +124,55 @@ export default {
       const selected = filtered.find((g) => g.id === state.selectedId) || null;
       const activeBook = TEXTBOOKS.find((t) => t.id === state.textbook) || TEXTBOOKS[0];
 
+      const jlptTiers = ['N5', 'N4', 'N3', 'N2', 'N1'];
+      const tierStats = jlptTiers.map((tier) => {
+        const items = allGrammar.filter((g) => g.jlpt === tier);
+        const done = items.filter((g) => completedSet.has(g.id)).length;
+        const pct = items.length ? Math.round((done / items.length) * 100) : 0;
+        return { tier, total: items.length, done, pct };
+      });
+      const overallPct = allGrammar.length ? Math.round((completedSet.size / allGrammar.length) * 100) : 0;
+      const firstIncompleteIdx = tierStats.findIndex((t) => t.total > 0 && t.done < t.total);
+
       return `
+        <section class="curr-roadmap-strip" aria-label="Peta Progres Tata Bahasa JLPT">
+          <div class="flex items-center justify-between gap-2 flex-wrap">
+            <div class="flex items-center gap-2">
+              <span class="curr-tab-emblem" style="color: var(--color-primary);">${getTabEmblem('grammar', 18)}</span>
+              <strong style="font-size: 13.5px;">Peta Jalan Tata Bahasa JLPT</strong>
+              <span class="text-xs text-muted">Klik simpul level untuk menyaring materi</span>
+            </div>
+            <span class="badge badge-primary">${completedSet.size} / ${allGrammar.length} dikuasai (${overallPct}%)</span>
+          </div>
+          <div class="curr-roadmap-track">
+            <div class="curr-roadmap-line-bg" aria-hidden="true">
+              <div class="curr-roadmap-line-fill" style="width: ${overallPct}%;"></div>
+            </div>
+            ${tierStats
+              .map((t, idx) => {
+                const isSelected = state.jlpt === t.tier;
+                const isComplete = t.total > 0 && t.done >= t.total;
+                const isNextFocus = state.jlpt === 'ALL' && idx === firstIncompleteIdx;
+                const cls = [
+                  'curr-milestone-btn',
+                  isSelected || isNextFocus ? 'is-active' : '',
+                  isComplete ? 'is-complete' : '',
+                  t.done > 0 ? 'has-progress' : ''
+                ]
+                  .filter(Boolean)
+                  .join(' ');
+                return `
+                  <button type="button" class="${cls}" data-roadmap-tier="${t.tier}" title="Filter JLPT ${t.tier} (${t.done}/${t.total})">
+                    <span class="curr-milestone-node">${isComplete ? icon('check', 14) : t.tier}</span>
+                    <span class="curr-milestone-meta"><strong>${t.tier}</strong> · ${t.done}/${t.total}</span>
+                    <span class="curr-milestone-bar"><span style="width: ${t.pct}%;"></span></span>
+                  </button>
+                `;
+              })
+              .join('')}
+          </div>
+        </section>
+
         <div class="filter-toolbar">
           <div class="tabs" role="tablist">
             ${TEXTBOOKS.map(
@@ -129,7 +188,7 @@ export default {
         <div class="text-xs text-muted mb-3"><strong>${escapeHtml(activeBook.label)}:</strong> ${escapeHtml(activeBook.desc)} · Menampilkan <strong>${filtered.length}</strong> unit tata bahasa.</div>
 
         <div class="split-pane-balanced">
-          <div class="card card-compact curriculum-list-pane" style="max-height: calc(100dvh - 250px); overflow-y: auto;">
+          <div class="card card-compact curriculum-list-pane curr-grammar-list" style="max-height: calc(100dvh - 250px); overflow-y: auto;">
             ${
               filtered.length === 0
                 ? `<div class="empty-state">Tidak ada unit tata bahasa untuk kombinasi buku & level ini.</div>`
@@ -330,6 +389,7 @@ export default {
       else if (state.mainTab === 'conjugation') bodyHtml = conjCtrl.renderHtml();
       else if (state.mainTab === 'onomatopoeia') bodyHtml = onoCtrl.renderHtml();
       else if (state.mainTab === 'expressions') bodyHtml = expCtrl.renderHtml();
+      else if (state.mainTab === 'linguistics') bodyHtml = lingCtrl.renderHtml();
       else bodyHtml = readerCtrl.renderHtml();
 
       container.innerHTML = `
@@ -348,13 +408,28 @@ export default {
           </div>
         </div>
 
-        <div class="tabs mb-4" role="tablist" aria-label="Kategori Kurikulum">
-          <button class="tab-btn ${state.mainTab === 'grammar' ? 'active' : ''}" data-curr-main="grammar">Tata Bahasa (${allGrammar.length})</button>
-          <button class="tab-btn ${state.mainTab === 'particles' ? 'active' : ''}" data-curr-main="particles">Partikel</button>
-          <button class="tab-btn ${state.mainTab === 'conjugation' ? 'active' : ''}" data-curr-main="conjugation">Konjugasi & Pola</button>
-          <button class="tab-btn ${state.mainTab === 'onomatopoeia' ? 'active' : ''}" data-curr-main="onomatopoeia">Onomatope</button>
-          <button class="tab-btn ${state.mainTab === 'expressions' ? 'active' : ''}" data-curr-main="expressions">Kata Wajib</button>
-          <button class="tab-btn ${state.mainTab === 'reader' ? 'active' : ''}" data-curr-main="reader">Bacaan (Mining)</button>
+        <div class="tabs curr-main-tabs mb-4" role="tablist" aria-label="Kategori Kurikulum">
+          <button class="tab-btn curr-main-tab ${state.mainTab === 'grammar' ? 'active' : ''}" data-curr-main="grammar">
+            <span class="curr-tab-emblem">${getTabEmblem('grammar')}</span> Tata Bahasa (${allGrammar.length})
+          </button>
+          <button class="tab-btn curr-main-tab ${state.mainTab === 'particles' ? 'active' : ''}" data-curr-main="particles">
+            <span class="curr-tab-emblem">${getTabEmblem('particles')}</span> Partikel
+          </button>
+          <button class="tab-btn curr-main-tab ${state.mainTab === 'conjugation' ? 'active' : ''}" data-curr-main="conjugation">
+            <span class="curr-tab-emblem">${getTabEmblem('conjugation')}</span> Konjugasi & Pola
+          </button>
+          <button class="tab-btn curr-main-tab ${state.mainTab === 'onomatopoeia' ? 'active' : ''}" data-curr-main="onomatopoeia">
+            <span class="curr-tab-emblem">${getTabEmblem('onomatopoeia')}</span> Onomatope
+          </button>
+          <button class="tab-btn curr-main-tab ${state.mainTab === 'expressions' ? 'active' : ''}" data-curr-main="expressions">
+            <span class="curr-tab-emblem">${getTabEmblem('expressions')}</span> Kata Wajib
+          </button>
+          <button class="tab-btn curr-main-tab ${state.mainTab === 'reader' ? 'active' : ''}" data-curr-main="reader">
+            <span class="curr-tab-emblem">${getTabEmblem('reader')}</span> Bacaan (Mining)
+          </button>
+          <button class="tab-btn curr-main-tab ${state.mainTab === 'linguistics' ? 'active' : ''}" data-curr-main="linguistics">
+            <span class="curr-tab-emblem">${getTabEmblem('linguistics')}</span> Lab Linguistik
+          </button>
         </div>
 
         <div id="curriculum-tab-body">${bodyHtml}</div>
@@ -375,6 +450,13 @@ export default {
       if (state.mainTab === 'grammar') {
         const filtered = getFilteredGrammar();
         const selected = filtered.find((g) => g.id === state.selectedId) || null;
+        container.querySelectorAll('[data-roadmap-tier]').forEach((btn) =>
+          btn.addEventListener('click', () => {
+            const tier = btn.dataset.roadmapTier;
+            state.jlpt = state.jlpt === tier ? 'ALL' : tier;
+            render();
+          })
+        );
         container.querySelectorAll('[data-book-tab]').forEach((btn) => btn.addEventListener('click', () => { state.textbook = btn.dataset.bookTab; render(); }));
         container.querySelectorAll('[data-jlpt-pill]').forEach((btn) => btn.addEventListener('click', () => { state.jlpt = btn.dataset.jlptPill; render(); }));
         container.querySelectorAll('[data-grammar-id]').forEach((btn) => btn.addEventListener('click', () => { state.selectedId = btn.dataset.grammarId; render(); }));
@@ -424,6 +506,8 @@ export default {
         onoCtrl.bind(container);
       } else if (state.mainTab === 'expressions') {
         expCtrl.bind(container);
+      } else if (state.mainTab === 'linguistics') {
+        lingCtrl.bind(container);
       } else {
         readerCtrl.bind(container);
       }

@@ -9,15 +9,18 @@
   width: 100%;
   max-width: 100vw;
   overflow: hidden;
-  background: var(--color-bg);
+  background-color: var(--color-bg);
+  background-image: var(--color-bg-mesh);
 }
 
-/* Left Collapsible Sidebar */
+/* Left Collapsible Sidebar (Layered Glass) */
 .sidebar {
   width: var(--sidebar-width);
   min-width: var(--sidebar-width);
   height: 100dvh;
   background: var(--color-surface);
+  backdrop-filter: blur(var(--card-blur));
+  -webkit-backdrop-filter: blur(var(--card-blur));
   border-right: 1px solid var(--color-border);
   display: flex;
   flex-direction: column;
@@ -53,16 +56,16 @@
   width: 34px;
   height: 34px;
   border-radius: 10px;
-  background: linear-gradient(145deg, var(--color-primary), #115E59);
+  background: var(--grad-primary);
   color: #FFFFFF;
   display: flex;
   align-items: center;
   justify-content: center;
   font-family: var(--font-jp-serif);
   font-weight: 700;
-  font-size: 19px;
+  font-size: 18px;
   flex-shrink: 0;
-  box-shadow: 0 2px 6px rgba(15, 118, 110, 0.28), inset 0 1px 0 rgba(255, 255, 255, 0.18);
+  box-shadow: 0 4px 12px -2px rgba(13, 148, 136, 0.42);
 }
 
 .brand-text {
@@ -247,11 +250,13 @@
   overflow: hidden;
 }
 
-/* Slim Topbar (58px) with Subtle Glass Depth */
+/* Slim Topbar (58px) with Layered Translucent Glass */
 .topbar {
   height: var(--topbar-height);
   min-height: var(--topbar-height);
   background: var(--color-surface);
+  backdrop-filter: blur(var(--card-blur));
+  -webkit-backdrop-filter: blur(var(--card-blur));
   border-bottom: 1px solid var(--color-border);
   padding: 0 var(--space-6);
   display: flex;
@@ -373,9 +378,9 @@
 }
 
 .topbar-stat-pill.streak {
-  color: var(--color-amber-text);
-  background: var(--color-amber-soft);
-  border-color: rgba(217, 119, 6, 0.22);
+  color: var(--color-hanko-text);
+  background: var(--color-hanko-soft);
+  border-color: rgba(201, 70, 50, 0.24);
 }
 
 .topbar-xp-wrap {
@@ -389,18 +394,21 @@
 }
 
 .topbar-xp-bar {
-  width: 68px;
-  height: 6px;
+  width: 78px;
+  height: 7px;
   border-radius: var(--radius-full);
-  background: var(--color-border-strong);
+  background: var(--color-surface-inset);
   overflow: hidden;
+  border: 1px solid var(--color-border);
 }
 
 .topbar-xp-fill {
   height: 100%;
-  background: linear-gradient(90deg, var(--color-primary), var(--color-success));
+  background: var(--grad-xp);
+  background-size: 200% 100%;
   border-radius: var(--radius-full);
-  transition: width 350ms var(--transition-spring);
+  transition: width 420ms var(--transition-spring);
+  animation: xpFlow 4s linear infinite;
 }
 
 .topbar-xp-text {
@@ -473,8 +481,8 @@
 
 .grid-dashboard-main {
   display: grid;
-  grid-template-columns: minmax(0, 1.55fr) minmax(330px, 1fr);
-  gap: 18px;
+  grid-template-columns: minmax(0, 1.85fr) minmax(300px, 1fr);
+  gap: 20px;
   align-items: start;
 }
 
@@ -682,6 +690,289 @@
 
   .curriculum-list-pane {
     max-height: 260px !important;
+  }
+}
+
+/* Kanji Dojo Mobile Bottom-Sheet Inspector (<= 1080px) */
+.kanji-mobile-sheet-bar {
+  display: none;
+}
+
+@media (max-width: 1080px) {
+  .kanji-inspector-host {
+    display: none;
+  }
+
+  .kanji-inspector-host.mobile-open {
+    position: fixed;
+    inset: 0;
+    z-index: 58;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    background: rgba(15, 23, 42, 0.5);
+    backdrop-filter: blur(4px);
+    animation: fadeIn 150ms ease;
+  }
+
+  .kanji-inspector-host.mobile-open .kanji-inspector-panel {
+    position: relative;
+    width: 100%;
+    max-width: 640px;
+    max-height: 86dvh;
+    overflow-y: auto;
+    border-radius: 20px 20px 0 0;
+    border-bottom: none;
+    padding: 0 16px calc(22px + env(safe-area-inset-bottom));
+    box-shadow: var(--shadow-lg);
+    animation: slideUpSheet 220ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .kanji-mobile-sheet-bar {
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 12px 0 10px;
+    margin-bottom: 10px;
+    background: var(--color-surface);
+    border-bottom: 1px solid var(--color-border);
+  }
+}
+
+@keyframes slideUpSheet {
+  from {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Lab Percakapan (kaiwa-dojo) Active Recall & Mobile Ergonomics */
+.kaiwa-recall-hidden {
+  position: relative;
+  cursor: pointer;
+  user-select: none;
+}
+
+.kaiwa-recall-hidden .kaiwa-recall-content {
+  filter: blur(7px);
+  opacity: 0.35;
+  transition: filter 180ms ease, opacity 180ms ease;
+  pointer-events: none;
+}
+
+.kaiwa-recall-hidden:hover .kaiwa-recall-content {
+  opacity: 0.5;
+}
+
+.kaiwa-recall-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+}
+
+.kaiwa-recall-pill {
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: var(--color-surface);
+  border: 1px solid var(--color-border-strong);
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--color-primary);
+  box-shadow: var(--shadow-sm);
+}
+
+.kaiwa-spectrum-mobile-tabs {
+  display: none;
+}
+
+.kaiwa-mobile-scenario-trigger {
+  display: none;
+}
+
+/* Click-to-Inspect Master-Detail (Desktop Split-Pane + Mobile Slide-Up Bottom-Sheet) */
+.kaiwa-master-detail {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(380px, 1.08fr);
+  gap: 16px;
+  align-items: start;
+}
+
+.kaiwa-list-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.kaiwa-list-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  width: 100%;
+  text-align: left;
+  padding: 11px 14px;
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  cursor: pointer;
+  transition: border-color var(--transition-fast), background var(--transition-fast), transform var(--transition-fast);
+}
+
+.kaiwa-list-row:hover {
+  border-color: var(--color-primary-light);
+  background: var(--color-surface-subtle);
+}
+
+.kaiwa-list-row.active {
+  border-color: var(--color-primary);
+  background: var(--color-primary-tint);
+  box-shadow: var(--shadow-xs);
+}
+
+.kaiwa-detail-panel {
+  position: sticky;
+  top: 14px;
+  max-height: calc(100dvh - 108px);
+  overflow-y: auto;
+}
+
+@media (max-width: 1080px) {
+  .kaiwa-master-detail {
+    display: block;
+  }
+
+  .kaiwa-detail-host {
+    display: none;
+  }
+
+  .kaiwa-detail-host.mobile-open {
+    position: fixed;
+    inset: 0;
+    z-index: 58;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    background: rgba(15, 23, 42, 0.5);
+    backdrop-filter: blur(4px);
+    animation: fadeIn 150ms ease;
+  }
+
+  .kaiwa-detail-host.mobile-open .kaiwa-detail-panel {
+    position: relative;
+    top: auto;
+    width: 100%;
+    max-width: 640px;
+    max-height: 86dvh;
+    overflow-y: auto;
+    border-radius: 20px 20px 0 0;
+    border-bottom: none;
+    padding: 0 16px calc(22px + env(safe-area-inset-bottom));
+    box-shadow: var(--shadow-lg);
+    animation: slideUpSheet 220ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+}
+
+@media (max-width: 1080px) {
+  .kaiwa-sim-layout {
+    display: flex !important;
+    flex-direction: column;
+    gap: 14px;
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .kaiwa-sim-layout > * {
+    min-width: 0;
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .kaiwa-sim-stage {
+    order: 1;
+  }
+
+  .kaiwa-sim-sidebar {
+    order: 2;
+  }
+
+  .kaiwa-mobile-scenario-trigger {
+    display: inline-flex;
+  }
+
+  .kaiwa-scenario-drawer-host {
+    display: none;
+  }
+
+  .kaiwa-scenario-drawer-host.mobile-open {
+    position: fixed;
+    inset: 0;
+    z-index: 58;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    background: rgba(15, 23, 42, 0.5);
+    backdrop-filter: blur(4px);
+    animation: fadeIn 150ms ease;
+  }
+
+  .kaiwa-scenario-drawer-host.mobile-open .kaiwa-scenario-drawer-panel {
+    position: relative;
+    width: 100%;
+    max-width: 640px;
+    max-height: 82dvh;
+    overflow-y: auto;
+    border-radius: 20px 20px 0 0;
+    border-bottom: none;
+    padding: 0 16px calc(22px + env(safe-area-inset-bottom));
+    box-shadow: var(--shadow-lg);
+    animation: slideUpSheet 220ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+}
+
+@media (max-width: 768px) {
+  .kaiwa-spectrum-mobile-tabs {
+    display: flex;
+    gap: 6px;
+    margin-bottom: 10px;
+  }
+
+  .kaiwa-spectrum-mobile-tabs .btn {
+    flex: 1;
+    justify-content: center;
+    padding: 6px 8px;
+    font-size: 11.5px;
+    min-height: 36px;
+  }
+
+  .kaiwa-spectrum-grid .kaiwa-sp-col {
+    display: none !important;
+  }
+
+  .kaiwa-spectrum-grid .kaiwa-sp-col.mobile-active {
+    display: block !important;
+  }
+
+  .choice-btn {
+    max-width: 100%;
+    min-width: 0;
+    white-space: normal;
+    word-break: break-word;
+  }
+
+  .dialogue-bubble {
+    max-width: 100%;
+    overflow-wrap: anywhere;
   }
 }
 

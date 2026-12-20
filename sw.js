@@ -5,7 +5,7 @@
  *   (ensures GitHub Pages updates deploy immediately online while still working 100% offline!)
  * - Cache-First for static media/icons/fonts & KanjiVG SVGs
  */
-const CACHE_NAME = 'nihongo-dojo-cache-v2';
+const CACHE_NAME = 'nihongo-dojo-cache-v6';
 
 const APP_SHELL = [
   './',
@@ -61,7 +61,7 @@ self.addEventListener('fetch', (event) => {
 
   if (isNetworkFirst) {
     event.respondWith(
-      fetch(req)
+      fetch(req, { cache: 'no-cache' })
         .then((res) => {
           if (res && res.ok) {
             const copy = res.clone();

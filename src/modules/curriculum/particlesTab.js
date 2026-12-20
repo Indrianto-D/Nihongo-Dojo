@@ -3,6 +3,15 @@
  */
 import { escapeHtml, renderSafeRuby } from '../../core/furigana.js';
 import { icon } from '../../core/icons.js';
+import { renderParticleSpatialSvg } from './curriculumVisuals.js';
+
+const CONTRAST_SVG_PAIRS = {
+  'c-waga': ['p-wa', 'p-ga'],
+  'c-nide': ['p-ni', 'p-de'],
+  'c-nie': ['p-ni', 'p-e'],
+  'c-woga': ['p-wo', 'p-ga'],
+  'c-toya': ['p-to', 'p-yatoka']
+};
 
 export function createParticlesTabController({ data, store, showToast, onRender }) {
   const particles = data?.particles || [];
@@ -50,7 +59,8 @@ export function createParticlesTabController({ data, store, showToast, onRender 
 
                <aside class="card sticky-panel">
                  <div class="badge badge-primary mb-2">${escapeHtml(selected.role)}</div>
-                 <h2 class="jp-serif" style="margin: 0 0 8px; font-size: 28px; color: var(--color-primary);">${escapeHtml(selected.particle)}</h2>
+                 <h2 class="jp-serif" style="margin: 0 0 10px; font-size: 28px; color: var(--color-primary);">${escapeHtml(selected.particle)}</h2>
+                 ${renderParticleSpatialSvg(selected.id)}
                  <p class="text-sm mb-4" style="line-height: 1.65;">${escapeHtml(selected.explanation_id)}</p>
                  <div class="text-xs font-bold text-muted mb-2">CONTOH KALIMAT BERKONTEKS</div>
                  <div class="flex flex-col gap-2">
@@ -82,11 +92,13 @@ export function createParticlesTabController({ data, store, showToast, onRender 
                      <div class="grid-2" style="gap: 12px;">
                        <div class="card-inset">
                          <span class="badge badge-primary mb-2">${escapeHtml(c.pairA.label)}</span>
+                         ${CONTRAST_SVG_PAIRS[c.id]?.[0] ? renderParticleSpatialSvg(CONTRAST_SVG_PAIRS[c.id][0]) : ''}
                          <div class="jp" style="font-size: 16px; font-weight: 600;">${renderSafeRuby(c.pairA.jp)}</div>
                          <div class="text-xs text-muted mt-1">${escapeHtml(c.pairA.note)}</div>
                        </div>
                        <div class="card-inset">
                          <span class="badge badge-amber mb-2">${escapeHtml(c.pairB.label)}</span>
+                         ${CONTRAST_SVG_PAIRS[c.id]?.[1] ? renderParticleSpatialSvg(CONTRAST_SVG_PAIRS[c.id][1]) : ''}
                          <div class="jp" style="font-size: 16px; font-weight: 600;">${renderSafeRuby(c.pairB.jp)}</div>
                          <div class="text-xs text-muted mt-1">${escapeHtml(c.pairB.note)}</div>
                        </div>

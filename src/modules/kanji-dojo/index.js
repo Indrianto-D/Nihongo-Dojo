@@ -10,9 +10,45 @@ import { escapeHtml, renderSafeRuby, speakJapanese } from '../../core/furigana.j
 import { hankoSeal, icon } from '../../core/icons.js';
 import { applyKanjiFont, getFontMeta, getRandomFont, KANJI_FONTS, preloadAllRealFonts } from '../../core/fontManager.js';
 import { getKanjiStrokes } from '../../core/kanjiStrokeService.js';
+import {
+  injectKanjiDojoFxStyles,
+  renderJlptProgressRings,
+  renderLookalikesView,
+  renderMnemonicStoryCard,
+  renderRadicalBreakdownDiagram,
+  triggerHankoStamp
+} from './kanjiVisuals.js';
 
 const PAGE_SIZE = 96;
 let strokeAnimTimer = null;
+
+// High-yield Keisei-moji Phonetic Families (音符): 1 shared component -> same On'yomi across siblings
+const PHONETIC_SERIES = [
+  { key: '青', on: 'セイ', chars: ['青', '晴', '清', '静', '精', '請'] },
+  { key: '寺', on: 'ジ / シ', chars: ['寺', '時', '持', '待', '特', '詩', '侍'] },
+  { key: '工', on: 'コウ', chars: ['工', '空', '功', '紅', '江', '項', '攻'] },
+  { key: '交', on: 'コウ', chars: ['交', '校', '効', '較', '絞'] },
+  { key: '反', on: 'ハン', chars: ['反', '板', '飯', '販', '坂', '版'] },
+  { key: '方', on: 'ホウ', chars: ['方', '放', '防', '訪', '妨', '芳'] },
+  { key: '包', on: 'ホウ', chars: ['包', '抱', '泡', '砲', '飽'] },
+  { key: '生', on: 'セイ', chars: ['生', '性', '星', '姓'] },
+  { key: '可', on: 'カ', chars: ['可', '河', '何', '荷', '歌'] },
+  { key: '五', on: 'ゴ', chars: ['五', '語', '悟'] },
+  { key: '令', on: 'レイ', chars: ['令', '冷', '齢', '領', '零'] },
+  { key: '亡', on: 'ボウ', chars: ['亡', '忘', '忙', '望'] },
+  { key: '分', on: 'フン', chars: ['分', '粉', '紛', '雰'] },
+  { key: '官', on: 'カン', chars: ['官', '館', '管'] },
+  { key: '義', on: 'ギ', chars: ['義', '議', '儀'] },
+  { key: '票', on: 'ヒョウ', chars: ['票', '標', '漂'] },
+  { key: '毎', on: 'マイ / カイ', chars: ['毎', '海', '梅'] },
+  { key: '化', on: 'カ', chars: ['化', '花', '貨', '靴'] },
+  { key: '相', on: 'ソウ', chars: ['相', '想', '箱'] },
+  { key: '皮', on: 'ヒ', chars: ['皮', '波', '破', '被', '彼'] }
+];
+
+function findPhoneticFamily(char) {
+  return PHONETIC_SERIES.find((fam) => fam.chars.includes(char)) || null;
+}
 
 function stopStrokeAnim() {
   if (strokeAnimTimer !== null) {
@@ -65,22 +101,93 @@ export default {
 
   async mount(container, appContext) {
     stopStrokeAnim();
+    injectKanjiDojoFxStyles();
     const { store, dataLoader, shortcuts, showToast, navigate, routeParams = {} } = appContext;
 
-    const payload = await dataLoader.loadKanji();
+    const [payload, kanjiMnemonics, kanjiLookalikes] = await Promise.all([
+      dataLoader.loadKanji(),
+      dataLoader.loadKanjiMnemonics(),
+      dataLoader.loadKanjiLookalikes()
+    ]);
     const allKanji = payload.items || [];
     const kanjiByChar = new Map(allKanji.map((k) => [k.char, k]));
 
+    // Quick lookup from any kanji char -> its lookalike twins
+    const lookalikesByChar = new Map();
+    for (const pair of kanjiLookalikes || []) {
+      const chars = (pair.items || []).map((i) => i.char);
+      for (const c of chars) {
+        if (!lookalikesByChar.has(c)) lookalikesByChar.set(c, []);
+        for (const other of chars) {
+          if (other !== c && !lookalikesByChar.get(c).includes(other)) {
+            lookalikesByChar.get(c).push(other);
+          }
+        }
+      }
+    }
+
+    const MNEMONIC_TYPE_LABELS = {
+      piktograf: 'Piktograf · Bentuk Gambar',
+      ideograf: 'Ideograf · Simbol Konsep',
+      gabungan: 'Gabungan Bagian'
+    };
+
+    function getKanjiTrickInfo(kanji) {
+      if (!kanji) return null;
+      const curated = kanjiMnemonics && kanjiMnemonics[kanji.char];
+      if (curated && curated.trick) {
+        return {
+          curated: true,
+          rawType: curated.type || 'gabungan',
+          typeLabel: MNEMONIC_TYPE_LABELS[curated.type] || 'Pola Visual',
+          parts: Array.isArray(curated.parts) ? curated.parts : [],
+          trick: curated.trick
+        };
+      }
+      // Smart structural & contextual memory cue for remaining 2,000+ Joyo kanji
+      const ex = kanji.examples && kanji.examples[0];
+      const primaryMeaning = (kanji.meanings_id && kanji.meanings_id[0]) || (kanji.meanings_en && kanji.meanings_en[0]) || '';
+      const readingHook = (kanji.onyomi && kanji.onyomi[0]) || (kanji.kunyomi && kanji.kunyomi[0]) || '';
+      const strokeCue = kanji.strokes <= 5
+        ? 'Kanji ringkas (≤5 goresan): hafalkan bentuk utuhnya lewat 2–3 kali latihan tulis.'
+        : kanji.strokes <= 10
+          ? 'Pecah menjadi bagian kiri–kanan atau atas–bawah saat melihat animasi goresan.'
+          : 'Kanji kompleks (>10 goresan): kenali radikal utamanya lalu kaitkan dengan kata majemuknya.';
+      const compoundCue = ex
+        ? ` Kaitkan dengan kata "${ex.word}" (${ex.meaning_id || primaryMeaning}).`
+        : readingHook
+          ? ` Kaitkan bacaan "${readingHook}" dengan arti "${primaryMeaning}".`
+          : '';
+      const fam = findPhoneticFamily(kanji.char);
+      return {
+        curated: false,
+        rawType: fam ? 'gabungan' : 'ideograf',
+        typeLabel: `Strategi Pola · ${kanji.strokes} Goresan`,
+        parts: fam ? [fam.key] : [kanji.char],
+        trick: `${strokeCue}${compoundCue}`
+      };
+    }
+
     const initialTrack = store.getState().preferences.activeTrack || 'jlpt';
     const state = {
-      view: routeParams.mode === 'srs' ? 'srs' : 'explorer',
+      view: routeParams.mode === 'srs' ? 'srs' : routeParams.mode === 'lookalikes' ? 'lookalikes' : 'explorer',
       search: '',
       schoolTier: routeParams.school_tier || 'ALL',
       jlpt: routeParams.jlpt || 'ALL',
       businessOnly: Boolean(routeParams.businessOnly || (initialTrack === 'business' && !routeParams.char && !routeParams.school_tier && !routeParams.jlpt)),
       statusFilter: 'ALL',
       page: 1,
+      gridScale: 1, // 0 = compact, 1 = normal, 2 = large
       selectedChar: routeParams.char || (allKanji[0] ? allKanji[0].char : null),
+      mobileInspectorOpen: Boolean(routeParams.char),
+      heroFlipped: false,
+      activeRadIdx: 0,
+
+      // Lookalikes ("Spot the Difference") state
+      lkSearch: '',
+      lkLevel: 'ALL',
+      lkQuizMode: false,
+      lkRevealed: new Set(),
 
       // Stroke Order Viewer state
       strokeData: null,
@@ -144,10 +251,10 @@ export default {
 
     function renderStrokeSvgHtml() {
       if (state.strokeLoading) {
-        return `<div class="text-xs text-muted" style="padding: 28px 0; text-align: center;">Memuat urutan goresan KanjiVG...</div>`;
+        return `<div class="text-xs text-muted" style="padding: 20px 0; text-align: center;">Memuat urutan goresan...</div>`;
       }
       if (!state.strokeData || !state.strokeData.strokes.length) {
-        return `<div class="text-xs text-muted" style="padding: 18px 0; text-align: center;">Data goresan belum tersedia secara offline untuk karakter ini.</div>`;
+        return `<div class="text-xs text-muted" style="padding: 14px 0; text-align: center;">Data goresan belum tersedia secara offline untuk karakter ini.</div>`;
       }
 
       const strokes = state.strokeData.strokes;
@@ -199,9 +306,9 @@ export default {
         : '';
 
       return `
-        <div class="flex items-center gap-4 flex-wrap">
-          <div style="width: 136px; height: 136px; border-radius: 12px; background: var(--color-surface); border: 1px solid var(--color-border-strong); position: relative; flex-shrink: 0; overflow: hidden;">
-            <svg viewBox="0 0 109 109" width="136" height="136" aria-label="Urutan goresan Kanji ${escapeHtml(state.selectedChar)}">
+        <div class="flex items-center gap-3 flex-wrap">
+          <div style="width: 122px; height: 122px; border-radius: 8px; background: var(--color-surface); border: 1px solid var(--color-border-strong); position: relative; flex-shrink: 0; overflow: hidden;">
+            <svg viewBox="0 0 109 109" width="122" height="122" aria-label="Urutan goresan Kanji ${escapeHtml(state.selectedChar)}">
               <line x1="54.5" y1="6" x2="54.5" y2="103" stroke="var(--color-border-strong)" stroke-dasharray="3 3" stroke-width="0.8" opacity="0.5"/>
               <line x1="6" y1="54.5" x2="103" y2="54.5" stroke="var(--color-border-strong)" stroke-dasharray="3 3" stroke-width="0.8" opacity="0.5"/>
               ${ghostPaths}
@@ -210,20 +317,19 @@ export default {
               ${numbersHtml}
             </svg>
           </div>
-          <div style="flex: 1; min-width: 170px;">
+          <div style="flex: 1; min-width: 165px;">
             <div class="flex items-center justify-between mb-2">
               <span class="text-xs font-bold">Goresan ${shownCount} / ${strokes.length}</span>
-              <span class="badge" style="font-size: 10px;">KanjiVG</span>
+              <span class="text-xs text-muted">Merah = aktif</span>
             </div>
             <div class="flex items-center gap-1 flex-wrap mb-2">
               <button id="btn-stroke-play" class="btn btn-primary btn-sm">${state.strokePlaying ? 'Jeda' : 'Putar Animasi'}</button>
-              <button id="btn-stroke-prev" class="btn btn-sm" ${shownCount <= 1 ? 'disabled' : ''}>←</button>
-              <button id="btn-stroke-next" class="btn btn-sm" ${shownCount >= strokes.length ? 'disabled' : ''}>→</button>
+              <button id="btn-stroke-prev" class="btn btn-sm" title="Goresan sebelumnya" ${shownCount <= 1 ? 'disabled' : ''}>←</button>
+              <button id="btn-stroke-next" class="btn btn-sm" title="Goresan berikutnya" ${shownCount >= strokes.length ? 'disabled' : ''}>→</button>
             </div>
-            <div class="flex items-center gap-2 flex-wrap">
+            <div class="flex items-center gap-1 flex-wrap">
               <button id="btn-stroke-nums" class="btn btn-sm ${state.showStrokeNumbers ? 'btn-soft' : 'btn-ghost'}" style="padding: 3px 8px; font-size: 11px;">Nomor</button>
               <button id="btn-stroke-arrows" class="btn btn-sm ${state.showStrokeArrows ? 'btn-soft' : 'btn-ghost'}" style="padding: 3px 8px; font-size: 11px;">Arah</button>
-              <button id="btn-open-writing" class="btn btn-sm btn-soft" style="padding: 3px 8px; font-size: 11px;">Latih Tulis →</button>
             </div>
           </div>
         </div>
@@ -390,10 +496,18 @@ export default {
       if (!char) return;
 
       const existing = store.getState().srs[char] || createCard(char);
+      const prevStatus = getCardStatus(existing);
       const isFirstReview = !existing.lastReviewedAt;
       const updated = reviewCard(existing, rating);
+      const nextStatus = getCardStatus(updated);
       store.upsertSrsCard(char, updated);
       if (isFirstReview) store.recordNewCardStudied();
+
+      if (nextStatus === 'mastered' && prevStatus !== 'mastered') {
+        triggerHankoStamp('極', 'Dikuasai!');
+      } else if (rating === 4) {
+        triggerHankoStamp('良', 'Sangat Baik!');
+      }
 
       const xpGain = rating === 1 ? 5 : 10;
       store.awardXp(xpGain, `SRS Kanji ${char}`);
@@ -414,6 +528,7 @@ export default {
         state.activeCardFont = pickCardFont();
       } else {
         state.sessionFinished = true;
+        triggerHankoStamp('完了', 'Sesi Selesai!');
         if (state.sessionStats.reviewed >= 3) {
           store.awardXp(20, 'Bonus Sesi SRS Selesai');
           state.sessionStats.xpEarned += 20;
@@ -467,7 +582,7 @@ export default {
 
     function renderInspector(kanji) {
       if (!kanji) {
-        return `<div class="card sticky-panel empty-state">Pilih salah satu kanji di panel kiri untuk melihat detail bacaan, urutan goresan, dan kontrol SRS.</div>`;
+        return `<div class="kanji-inspector-host"><div class="card sticky-panel kanji-inspector-panel empty-state">Pilih salah satu kanji di panel kiri untuk melihat detail bacaan, urutan goresan, dan kontrol SRS.</div></div>`;
       }
 
       const prefs = store.getState().preferences;
@@ -477,71 +592,160 @@ export default {
       const status = getCardStatus(card);
       const isLeech = Boolean(card && (card.lapses || 0) >= 3);
       const savedMnemonic = (store.getState().mnemonics || {})[kanji.char] || '';
+      const trickInfo = getKanjiTrickInfo(kanji);
       const stageIdx = getSrsStageIndex(status);
       const stages = ['Baru', 'Antre', 'Belajar', 'Dikuasai'];
 
+      const filteredList = getFilteredKanji();
+      const selIdx = filteredList.findIndex((k) => k.char === kanji.char);
+      const hasPrev = selIdx > 0;
+      const hasNext = selIdx >= 0 && selIdx + 1 < filteredList.length;
+
       return `
-        <aside class="card sticky-panel" aria-label="Inspektor Detail Kanji">
-          <div class="flex items-start justify-between gap-3">
-            <div class="flex items-center gap-4">
-              <div class="kanji-hero-box" aria-label="Kanji ${escapeHtml(kanji.char)}">
-                ${escapeHtml(kanji.char)}
-              </div>
-              <div>
-                <div class="flex items-center gap-1 flex-wrap mb-2">
-                  <span class="badge badge-primary">${escapeHtml(kanji.school_tier)}</span>
-                  <span class="badge badge-jlpt-${escapeHtml(kanji.jlpt)}">JLPT ${escapeHtml(kanji.jlpt)}</span>
-                  <span class="badge">${kanji.strokes} goresan</span>
-                  ${(kanji.tags || []).includes('business') ? '<span class="badge badge-amber">Bisnis</span>' : ''}
-                  ${isLeech ? '<span class="badge badge-hanko" title="Salah >= 3 kali di SRS">Sering Salah (Leech)</span>' : ''}
-                  ${meaning.isEnFallback ? '<span class="badge badge-info" title="Arti Bahasa Indonesia belum tersedia, menampilkan Bahasa Inggris">EN Fallback</span>' : ''}
-                </div>
-                <div style="font-size: 16.5px; font-weight: 800; color: var(--color-text); line-height: 1.25;">${escapeHtml(meaning.primary)}</div>
-                ${meaning.secondary ? `<div class="text-xs text-muted mt-1">${escapeHtml(meaning.secondary)}</div>` : ''}
-              </div>
+        <div id="kanji-inspector-host" class="kanji-inspector-host ${state.mobileInspectorOpen ? 'mobile-open' : ''}">
+        <aside class="card sticky-panel kanji-inspector-panel" aria-label="Inspektor Detail Kanji">
+          <!-- Mobile Bottom-Sheet Header Bar (visible <= 1080px) -->
+          <div class="kanji-mobile-sheet-bar">
+            <div class="flex items-center gap-1">
+              <button id="btn-sheet-prev" class="btn btn-sm" ${!hasPrev ? 'disabled' : ''} title="Kanji sebelumnya">← Sblm</button>
+              <button id="btn-sheet-next" class="btn btn-sm" ${!hasNext ? 'disabled' : ''} title="Kanji berikutnya">Brkt →</button>
             </div>
-            <div class="flex flex-col items-center gap-2">
-              <button class="btn btn-ghost btn-icon" id="btn-speak-kanji" title="Dengarkan pelafalan (opsional)">
-                ${icon('volume', 17)}
-              </button>
-              ${status === 'mastered' ? hankoSeal('済', 'sm', 'circle') : ''}
+            <strong class="text-xs text-muted">Detail Kanji <span class="jp" style="color: var(--color-primary); font-size: 14px;">${escapeHtml(kanji.char)}</span></strong>
+            <button id="btn-sheet-close" class="btn btn-sm btn-ghost" aria-label="Tutup detail kanji">Tutup ✕</button>
+          </div>
+
+          <!-- Visual Genkōyōshi Kanji Inspection Card -->
+          <div class="kd-genko-card">
+            <div class="flex items-start justify-between gap-3">
+              <div class="flex items-center gap-3">
+                <div id="kd-genko-hero" class="kd-genko-hero-wrap ${state.heroFlipped ? 'flipped' : ''}" title="Arahkan atau klik untuk balik kartu" aria-label="Kanji ${escapeHtml(kanji.char)}">
+                  <div class="kd-genko-flipper">
+                    <div class="kd-genko-face kd-genko-front">
+                      <span class="kd-genko-char">${escapeHtml(kanji.char)}</span>
+                    </div>
+                    <div class="kd-genko-face kd-genko-back">
+                      <span class="badge badge-jlpt-${escapeHtml(kanji.jlpt)}" style="font-size: 10px;">${escapeHtml(kanji.jlpt)}</span>
+                      <div class="font-bold text-xs mt-1" style="color: var(--color-primary);">${kanji.strokes} goresan</div>
+                      <div class="jp text-xs text-muted mt-1" style="font-size: 10.5px;">${escapeHtml((kanji.onyomi?.[0] || kanji.kunyomi?.[0] || '—'))}</div>
+                    </div>
+                  </div>
+                </div>
+                <div style="min-width: 0;">
+                  <div class="text-xs text-muted mb-1">
+                    ${escapeHtml(kanji.school_tier)} · JLPT ${escapeHtml(kanji.jlpt)} · ${kanji.strokes} goresan${(kanji.tags || []).includes('business') ? ' · Bisnis' : ''}
+                    ${isLeech ? ' · <strong style="color: var(--color-hanko);">Sering Salah</strong>' : ''}
+                  </div>
+                  <div style="font-size: 17px; font-weight: 800; color: var(--color-text); line-height: 1.25;">${escapeHtml(meaning.primary)}</div>
+                  ${meaning.secondary ? `<div class="text-xs text-muted mt-1">${escapeHtml(meaning.secondary)}</div>` : ''}
+                  ${
+                    (lookalikesByChar.get(kanji.char) || []).length > 0
+                      ? `<div class="flex items-center gap-1 flex-wrap mt-2">
+                           <span class="text-xs text-muted">Mirip:</span>
+                           ${(lookalikesByChar.get(kanji.char) || [])
+                             .map(
+                               (twin) => `<button class="btn btn-ghost btn-sm jp-serif" data-kanji-char="${escapeHtml(twin)}" style="padding: 1px 7px; min-height: 24px; font-size: 14px; border: 1px dashed var(--color-hanko); color: var(--color-hanko);" title="Bandingkan dengan ${escapeHtml(twin)}">${escapeHtml(twin)}</button>`
+                             )
+                             .join('')}
+                         </div>`
+                      : ''
+                  }
+                </div>
+              </div>
+              <div class="flex items-center gap-1">
+                <button class="btn btn-ghost btn-icon" id="btn-speak-kanji" title="Dengarkan pelafalan">
+                  ${icon('volume', 16)}
+                </button>
+                ${status === 'mastered' ? hankoSeal('済', 'sm', 'circle') : ''}
+              </div>
             </div>
           </div>
 
-          <!-- Readings Pair -->
-          <div class="grid-2 mt-3" style="gap: 10px;">
-            <div class="card-inset" style="padding: 9px 12px;">
-              <div class="text-xs text-muted font-bold">ON'YOMI · 音読み</div>
-              <div class="flex flex-wrap gap-1 mt-1">
+          <!-- Direct Action Bar: Practice Writing + SRS + External Native Lookup -->
+          <div class="flex items-center gap-2 flex-wrap mt-3">
+            <button class="btn btn-primary btn-sm" id="btn-open-writing">
+              ${icon('pen', 13)} Latih Menulis Kanji Ini
+            </button>
+            ${
+              card
+                ? `<button class="btn btn-soft btn-sm" id="btn-practice-single">Ulang Kartu</button>
+                   <button class="btn btn-ghost btn-sm" id="btn-remove-srs" style="color: var(--color-hanko);">Hapus SRS</button>`
+                : `<button class="btn btn-soft btn-sm" id="btn-add-srs">+ Tambah ke SRS</button>
+                   <button class="btn btn-sm" id="btn-add-and-practice">Tambah & Ulang</button>`
+            }
+            <a class="btn btn-ghost btn-sm" style="padding: 4px 8px; font-size: 11.5px;" href="https://forvo.com/word/${encodeURIComponent(kanji.char)}/#ja" target="_blank" rel="noopener noreferrer" title="Dengar rekaman penutur asli di Forvo">Forvo ↗</a>
+            <a class="btn btn-ghost btn-sm" style="padding: 4px 8px; font-size: 11.5px;" href="https://jisho.org/search/${encodeURIComponent(kanji.char)}%20%23kanji" target="_blank" rel="noopener noreferrer" title="Lihat detail lengkap di Jisho.org">Jisho ↗</a>
+          </div>
+
+          <!-- Color-Coded Onyomi vs Kunyomi Visual Chips -->
+          <div class="grid-2 mt-3" style="gap: 8px;">
+            <div class="card-inset" style="padding: 9px 10px;">
+              <div class="text-xs font-bold" style="color: var(--color-primary);">ON'YOMI · 音読み</div>
+              <div class="kd-reading-chips">
                 ${
                   kanji.onyomi?.length
-                    ? kanji.onyomi.map((r) => `<span class="badge badge-primary jp" style="line-height: 1.4;">${escapeHtml(r)}</span>`).join('')
+                    ? kanji.onyomi.map((r) => `<span class="kd-reading-chip on jp">${escapeHtml(r)}</span>`).join('')
                     : '<span class="text-xs text-muted">—</span>'
                 }
               </div>
             </div>
-            <div class="card-inset" style="padding: 9px 12px;">
-              <div class="text-xs text-muted font-bold">KUN'YOMI · 訓読み</div>
-              <div class="flex flex-wrap gap-1 mt-1">
+            <div class="card-inset" style="padding: 9px 10px;">
+              <div class="text-xs font-bold" style="color: var(--color-amber-text, #B45309);">KUN'YOMI · 訓読み</div>
+              <div class="kd-reading-chips">
                 ${
                   kanji.kunyomi?.length
-                    ? kanji.kunyomi.map((r) => `<span class="badge jp" style="line-height: 1.4;">${escapeHtml(r)}</span>`).join('')
+                    ? kanji.kunyomi.map((r) => `<span class="kd-reading-chip kun jp">${escapeHtml(r)}</span>`).join('')
                     : '<span class="text-xs text-muted">—</span>'
                 }
               </div>
             </div>
           </div>
 
-          <!-- Interactive KanjiVG Stroke Order & Direction Viewer -->
-          <div class="card-inset mt-3" style="padding: 12px 14px;">
+          <!-- Interactive Radical Breakdown Diagram -->
+          ${renderRadicalBreakdownDiagram(kanji.char, trickInfo?.parts || [kanji.char], state.activeRadIdx)}
+
+          <!-- Stroke Order & Direction Viewer (Positioned high so always visible in viewport) -->
+          <div class="card-inset mt-3" style="padding: 10px 12px;">
             <div class="flex items-center justify-between mb-2">
-              <strong style="font-size: 12.5px;">Urutan & Arah Goresan (Stroke Order)</strong>
-              <span class="text-xs text-muted">Merah = goresan aktif</span>
+              <strong style="font-size: 12.5px;">Urutan & Arah Goresan</strong>
+              <span class="text-xs text-muted">${card ? `Interval: ${formatInterval(card.interval)}` : 'Belum di SRS'}</span>
             </div>
             <div id="stroke-viewer-slot">
               ${renderStrokeSvgHtml()}
             </div>
           </div>
+
+          <!-- Phonetic Family Series (音符 / Keisei-moji Siblings) -->
+          ${(() => {
+            const fam = findPhoneticFamily(kanji.char);
+            if (!fam) return '';
+            const siblings = fam.chars.filter((c) => kanjiByChar.has(c));
+            if (siblings.length < 2) return '';
+            return `
+              <div class="card-inset mt-3" style="padding: 10px 12px;">
+                <div class="flex items-center justify-between gap-2 mb-2 flex-wrap">
+                  <strong style="font-size: 12.5px;">Keluarga Bunyi Kanji (音符: <span class="jp-serif" style="color: var(--color-primary);">${escapeHtml(fam.key)}</span>)</strong>
+                  <span class="text-xs text-muted">On'yomi serumpun: <strong>${escapeHtml(fam.on)}</strong></span>
+                </div>
+                <div class="flex items-center gap-1 flex-wrap">
+                  ${siblings
+                    .map(
+                      (c) => `
+                      <button
+                        class="btn btn-sm jp-serif ${c === kanji.char ? 'btn-primary' : ''}"
+                        data-kanji-char="${escapeHtml(c)}"
+                        style="padding: 3px 9px; font-size: 16px;"
+                        title="${escapeHtml(getShortTileMeaning(kanjiByChar.get(c), langMode))}"
+                      >${escapeHtml(c)}</button>
+                    `
+                    )
+                    .join('')}
+                </div>
+              </div>
+            `;
+          })()}
+
+          <!-- Illustrated Mnemonic Story Card -->
+          ${renderMnemonicStoryCard(kanji.char, trickInfo)}
 
           <!-- Examples with Clean <ruby> Furigana -->
           ${
@@ -555,9 +759,9 @@ export default {
                      ${kanji.examples
                        .map(
                          (ex, idx) => `
-                         <div style="padding: 9px 12px; border-radius: 10px; border: 1px solid var(--color-border); background: var(--color-surface);">
+                         <div style="padding: 8px 10px; border-radius: 8px; border: 1px solid var(--color-border); background: var(--color-surface);">
                            <div class="flex items-center justify-between gap-2">
-                             <span class="jp" style="font-size: 16px; font-weight: 600;">${renderSafeRuby(ex.ruby || ex.word)}</span>
+                             <span class="jp" style="font-size: 15px; font-weight: 600;">${renderSafeRuby(ex.ruby || ex.word)}</span>
                              <div class="flex items-center gap-2">
                                <span class="text-xs font-bold" style="color: var(--color-primary);">${escapeHtml(ex.meaning_id || '')}</span>
                                <button class="btn btn-ghost btn-icon" style="width: 24px; height: 24px; padding: 2px;" data-speak-ex="${idx}" title="Ucapkan kalimat">
@@ -567,7 +771,7 @@ export default {
                            </div>
                            ${
                              ex.sentence_ruby
-                               ? `<div class="jp mt-1" style="font-size: 14px;">${renderSafeRuby(ex.sentence_ruby)}</div>
+                               ? `<div class="jp mt-1" style="font-size: 13.5px;">${renderSafeRuby(ex.sentence_ruby)}</div>
                                   <div class="text-xs text-muted">${escapeHtml(ex.sentence_id || '')}</div>`
                                : ''
                            }
@@ -580,46 +784,36 @@ export default {
               : ''
           }
 
-          <!-- Visual 4-Stage SRS Progression & Controls -->
-          <div class="card-inset mt-3">
+          <!-- Visual 4-Stage SRS Progression -->
+          <div class="card-inset mt-3" style="padding: 10px 12px;">
             <div class="flex items-center justify-between mb-2">
-              <strong style="font-size: 12.5px;">Tahap Penguasaan SRS (SM-2)</strong>
-              <span class="text-xs text-muted">${card ? `Interval: ${formatInterval(card.interval)}` : 'Belum masuk dek'}</span>
+              <strong style="font-size: 12.5px;">Tahap Penguasaan Kartu</strong>
+              <span class="text-xs text-muted">${stages[stageIdx]}</span>
             </div>
-            <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin-bottom: 10px;">
+            <div style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px;">
               ${stages
                 .map(
                   (label, i) => `
                   <div style="text-align: center;">
-                    <div style="height: 5px; border-radius: 99px; background: ${i <= stageIdx && card ? (stageIdx === 3 ? 'var(--color-success)' : 'var(--color-primary)') : 'var(--color-border-strong)'}; opacity: ${i <= stageIdx && card ? '1' : '0.35'};"></div>
+                    <div style="height: 4px; border-radius: 99px; background: ${i <= stageIdx && card ? 'var(--color-primary)' : 'var(--color-border-strong)'}; opacity: ${i <= stageIdx && card ? '1' : '0.3'};"></div>
                     <div class="text-xs mt-1" style="font-size: 10.5px; color: ${i === stageIdx && card ? 'var(--color-text)' : 'var(--color-text-muted)'}; font-weight: ${i === stageIdx && card ? '700' : '500'};">${label}</div>
                   </div>
                 `
                 )
                 .join('')}
             </div>
-
-            <div class="flex items-center gap-2 flex-wrap">
-              ${
-                card
-                  ? `<button class="btn btn-primary btn-sm" id="btn-practice-single">Latih Kartu Ini</button>
-                     <button class="btn btn-danger btn-sm" id="btn-remove-srs">Hapus dari SRS</button>`
-                  : `<button class="btn btn-primary btn-sm" id="btn-add-srs">+ Tambah ke SRS</button>
-                     <button class="btn btn-soft btn-sm" id="btn-add-and-practice">Tambah & Latih</button>`
-              }
-              <button class="btn btn-soft btn-sm" id="btn-leech-write">Latih Tulis Kanji Ini</button>
-            </div>
           </div>
 
           <!-- Personal Mnemonics Note -->
-          <div class="card-inset mt-3">
+          <div class="card-inset mt-3" style="padding: 10px 12px;">
             <div class="flex items-center justify-between mb-1">
-              <label for="kanji-mnemonic-input" style="font-size: 12.5px; font-weight: 700;">Catatan / Mnemonik Pribadi</label>
+              <label for="kanji-mnemonic-input" style="font-size: 12.5px; font-weight: 700;">Catatan Pribadi</label>
               <span id="mnemonic-save-badge" class="text-xs text-muted">${savedMnemonic ? 'Tersimpan ✓' : 'Auto-simpan'}</span>
             </div>
-            <textarea id="kanji-mnemonic-input" class="textarea" rows="2" style="min-height: 58px; font-size: 12.5px;" placeholder="Tulis trik ingatan atau cerita visual pribadi untuk kanji ${escapeHtml(kanji.char)}...">${escapeHtml(savedMnemonic)}</textarea>
+            <textarea id="kanji-mnemonic-input" class="textarea" rows="2" style="min-height: 52px; font-size: 12.5px;" placeholder="Tulis trik ingatan pribadi untuk kanji ${escapeHtml(kanji.char)}...">${escapeHtml(savedMnemonic)}</textarea>
           </div>
         </aside>
+        </div>
       `;
     }
 
@@ -638,13 +832,23 @@ export default {
       const selectedKanji = kanjiByChar.get(state.selectedChar) || null;
       const srsMap = store.getState().srs || {};
 
+      const gridPresets = [
+        { min: '62px', font: '24px', label: 'Padat' },
+        { min: '76px', font: '30px', label: 'Sedang' },
+        { min: '96px', font: '38px', label: 'Besar' }
+      ];
+      const activeGrid = gridPresets[state.gridScale] || gridPresets[1];
+
       return `
-        <!-- Unified Filter Toolbar -->
-        <div class="filter-toolbar">
-          <div style="flex: 1.4; min-width: 190px;">
-            <input id="kanji-search" class="input" type="text" placeholder="Cari kanji, bacaan, atau arti..." value="${escapeHtml(state.search)}" />
+        <!-- Animated JLPT N5-N1 SRS Progress Rings -->
+        ${renderJlptProgressRings(allKanji, srsMap, state.jlpt)}
+
+        <!-- Compact Single-Row Search & Filter Bar -->
+        <div class="filter-toolbar" style="gap: 6px; padding: 7px 10px;">
+          <div style="flex: 1.3; min-width: 170px;">
+            <input id="kanji-search" class="input" style="padding: 6px 10px; font-size: 12.5px;" type="text" placeholder="Cari kanji, bacaan, arti..." value="${escapeHtml(state.search)}" />
           </div>
-          <select id="filter-school" class="select" style="width: auto; min-width: 138px;" aria-label="Filter Tingkat Sekolah">
+          <select id="filter-school" class="select" style="width: auto; min-width: 126px;" aria-label="Filter Tingkat Sekolah">
             <option value="ALL" ${state.schoolTier === 'ALL' ? 'selected' : ''}>Semua SD–SMA</option>
             <option value="SD-1" ${state.schoolTier === 'SD-1' ? 'selected' : ''}>SD Kelas 1</option>
             <option value="SD-2" ${state.schoolTier === 'SD-2' ? 'selected' : ''}>SD Kelas 2</option>
@@ -654,7 +858,7 @@ export default {
             <option value="SD-6" ${state.schoolTier === 'SD-6' ? 'selected' : ''}>SD Kelas 6</option>
             <option value="SMP-SMA" ${state.schoolTier === 'SMP-SMA' ? 'selected' : ''}>SMP & SMA</option>
           </select>
-          <select id="filter-jlpt" class="select" style="width: auto; min-width: 112px;" aria-label="Filter JLPT">
+          <select id="filter-jlpt" class="select" style="width: auto; min-width: 108px;" aria-label="Filter JLPT">
             <option value="ALL" ${state.jlpt === 'ALL' ? 'selected' : ''}>Semua JLPT</option>
             <option value="N5" ${state.jlpt === 'N5' ? 'selected' : ''}>JLPT N5</option>
             <option value="N4" ${state.jlpt === 'N4' ? 'selected' : ''}>JLPT N4</option>
@@ -662,17 +866,15 @@ export default {
             <option value="N2" ${state.jlpt === 'N2' ? 'selected' : ''}>JLPT N2</option>
             <option value="N1" ${state.jlpt === 'N1' ? 'selected' : ''}>JLPT N1</option>
           </select>
-          <select id="filter-status" class="select" style="width: auto; min-width: 140px;" aria-label="Filter Status SRS">
+          <select id="filter-status" class="select" style="width: auto; min-width: 128px;" aria-label="Filter Status Kartu">
             <option value="ALL" ${state.statusFilter === 'ALL' ? 'selected' : ''}>Semua Status</option>
             <option value="untracked" ${state.statusFilter === 'untracked' ? 'selected' : ''}>Belum di SRS</option>
-            <option value="due" ${state.statusFilter === 'due' ? 'selected' : ''}>Jatuh Tempo</option>
+            <option value="due" ${state.statusFilter === 'due' ? 'selected' : ''}>Siap Diulang</option>
             <option value="learning" ${state.statusFilter === 'learning' ? 'selected' : ''}>Dipelajari</option>
             <option value="mastered" ${state.statusFilter === 'mastered' ? 'selected' : ''}>Dikuasai</option>
-            <option value="leech" ${state.statusFilter === 'leech' ? 'selected' : ''}>Sering Salah (Leech)</option>
+            <option value="leech" ${state.statusFilter === 'leech' ? 'selected' : ''}>Sering Salah</option>
           </select>
-          <button id="btn-toggle-biz" class="btn btn-sm ${state.businessOnly ? 'btn-primary' : ''}">
-            ${icon('briefcase', 14)} Bisnis
-          </button>
+          <button id="btn-toggle-biz" class="btn btn-sm ${state.businessOnly ? 'btn-primary' : ''}">Bisnis</button>
           <button id="btn-reset-filters" class="btn btn-sm btn-ghost">Reset</button>
         </div>
 
@@ -680,15 +882,22 @@ export default {
           <div class="card card-compact">
             <div class="flex items-center justify-between mb-3 flex-wrap gap-2">
               <span class="text-xs text-muted">
-                Menampilkan <strong>${filtered.length.toLocaleString('id-ID')}</strong> dari ${allKanji.length.toLocaleString('id-ID')} kanji · <kbd class="kbd">←</kbd> <kbd class="kbd">→</kbd>
+                <strong>${filtered.length.toLocaleString('id-ID')}</strong> dari ${allKanji.length.toLocaleString('id-ID')} kanji
               </span>
-              <button id="btn-add-batch-srs" class="btn btn-sm btn-soft">+ Tambah 10 Kanji ke SRS</button>
+              <div class="flex items-center gap-2 flex-wrap">
+                <div class="flex items-center gap-1" aria-label="Ukuran Grid Kanji">
+                  <span class="text-xs text-muted">Ukuran grid:</span>
+                  <button id="btn-grid-smaller" class="btn btn-sm" style="padding: 3px 8px;" title="Perkecil ukuran kotak kanji (${activeGrid.label})" aria-label="Perkecil ukuran grid" ${state.gridScale <= 0 ? 'disabled' : ''}>−</button>
+                  <button id="btn-grid-larger" class="btn btn-sm" style="padding: 3px 8px;" title="Perbesar ukuran kotak kanji (${activeGrid.label})" aria-label="Perbesar ukuran grid" ${state.gridScale >= 2 ? 'disabled' : ''}>+</button>
+                </div>
+                <button id="btn-add-batch-srs" class="btn btn-sm btn-soft">+ Tambah 10 ke SRS</button>
+              </div>
             </div>
 
             ${
               pageItems.length === 0
                 ? `<div class="empty-state">Tidak ada kanji yang cocok dengan filter saat ini.</div>`
-                : `<div class="kanji-grid">
+                : `<div class="kanji-grid" style="--kanji-tile-min: ${activeGrid.min}; --kanji-tile-font: ${activeGrid.font};">
                     ${pageItems
                       .map((k) => {
                         const st = getCardStatus(srsMap[k.char]);
@@ -730,8 +939,8 @@ export default {
         return `
           <div class="card" style="max-width: 620px; margin: 20px auto; text-align: center; padding: 36px;">
             <div class="flex justify-center mb-3">${hankoSeal('完了', 'lg')}</div>
-            <h2 class="page-title">Sesi SRS Selesai!</h2>
-            <p class="page-subtitle">Jadwal pengulangan berikutnya sudah dihitung otomatis dengan algoritma SM-2.</p>
+            <h2 class="page-title">Sesi Review Selesai</h2>
+            <p class="page-subtitle">Jadwal pengulangan berikutnya sudah diatur otomatis sesuai tingkat penguasaan Anda.</p>
             <div class="grid-3 mt-5 mb-5" style="gap: 12px;">
               <div class="card-inset">
                 <div class="text-xs text-muted">Kartu Direview</div>
@@ -765,8 +974,8 @@ export default {
             <p class="text-muted mt-2 mb-5" style="max-width: 440px; margin-left: auto; margin-right: auto;">
               ${
                 trackedTotal === 0
-                  ? 'Tambahkan 10 kanji pertama ke dek SRS Anda agar algoritma SM-2 menjadwalkan latihan memori jangka panjang secara otomatis.'
-                  : `Semua ${trackedTotal} kartu SRS Anda sudah direview hari ini dan belum jatuh tempo.`
+                  ? 'Tambahkan 10 kanji pertama ke dek Anda agar jadwal pengulangan otomatis aktif.'
+                  : `Semua ${trackedTotal} kartu Anda sudah diulang hari ini.`
               }
             </p>
             <div class="flex items-center justify-center gap-3 flex-wrap">
@@ -841,7 +1050,15 @@ export default {
                          <strong class="text-xs">Catatan Mnemonik Anda:</strong>
                          <div class="text-sm mt-1">${escapeHtml((store.getState().mnemonics || {})[kanji.char])}</div>
                        </div>`
-                    : ''
+                    : (() => {
+                        const t = getKanjiTrickInfo(kanji);
+                        return t && t.curated
+                          ? `<div class="callout amber mt-3" style="padding: 8px 12px;">
+                               <strong class="text-xs">Trik Menghafal (${escapeHtml(t.typeLabel)}):</strong>
+                               <div class="text-sm mt-1">${escapeHtml(t.trick)}</div>
+                             </div>`
+                          : '';
+                      })()
                 }
                 ${(card.lapses || 0) >= 3 ? `<div class="mt-2"><span class="badge badge-hanko">Sering Salah (Leech · ${card.lapses}× salah)</span></div>` : ''}
 
@@ -909,11 +1126,11 @@ export default {
       const trackedCount = Object.keys(store.getState().srs || {}).length;
 
       container.innerHTML = `
-        <div class="page-header">
+        <div class="page-header" style="margin-bottom: 12px;">
           <div>
-            <h1 class="page-title">Kanji Dojo & SRS Flashcards</h1>
+            <h1 class="page-title">Kanji Dojo & Flashcards</h1>
             <p class="page-subtitle">
-              ${payload.total.toLocaleString('id-ID')} Jōyō Kanji · ${payload.enrichedCount} arti Indonesia · ${trackedCount} kartu di SRS.
+              ${payload.total.toLocaleString('id-ID')} Jōyō Kanji · ${trackedCount} kartu aktif.
             </p>
           </div>
           <div class="page-actions">
@@ -935,6 +1152,9 @@ export default {
               <button class="tab-btn ${state.view === 'explorer' ? 'active' : ''}" data-tab="explorer">
                 ${icon('book-open', 14)} Penjelajah
               </button>
+              <button class="tab-btn ${state.view === 'lookalikes' ? 'active' : ''}" data-tab="lookalikes">
+                ${icon('eye', 14)} Kembaran (${(kanjiLookalikes || []).length})
+              </button>
               <button class="tab-btn ${state.view === 'srs' ? 'active' : ''}" data-tab="srs">
                 ${icon('sparkles', 14)} Flashcard SRS
                 <span class="badge ${dueCount > 0 ? 'badge-amber' : ''}">${dueCount}</span>
@@ -944,7 +1164,13 @@ export default {
         </div>
 
         <div id="kanji-view-body">
-          ${state.view === 'explorer' ? renderExplorer() : renderSrsView()}
+          ${
+            state.view === 'explorer'
+              ? renderExplorer()
+              : state.view === 'lookalikes'
+              ? renderLookalikesView(kanjiLookalikes, state, kanjiByChar)
+              : renderSrsView()
+          }
         </div>
       `;
 
@@ -969,6 +1195,10 @@ export default {
         btn.addEventListener('click', () => {
           if (btn.dataset.tab === 'srs') {
             startSrsSession();
+          } else if (btn.dataset.tab === 'lookalikes') {
+            stopStrokeAnim();
+            state.view = 'lookalikes';
+            render();
           } else {
             state.view = 'explorer';
             render();
@@ -983,9 +1213,67 @@ export default {
         } else {
           bindStrokeViewerControls();
         }
+      } else if (state.view === 'lookalikes') {
+        bindLookalikesEvents();
       } else {
         bindSrsEvents();
       }
+    }
+
+    function bindLookalikesEvents() {
+      const searchEl = container.querySelector('#kd-lk-search');
+      if (searchEl) {
+        searchEl.addEventListener('input', (e) => {
+          state.lkSearch = e.target.value;
+          const pos = e.target.selectionStart;
+          render();
+          const el = container.querySelector('#kd-lk-search');
+          if (el) { el.focus(); el.setSelectionRange(pos, pos); }
+        });
+      }
+
+      container.querySelectorAll('[data-lk-level]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          state.lkLevel = btn.dataset.lkLevel;
+          render();
+        });
+      });
+
+      container.querySelector('#btn-lk-quiz-toggle')?.addEventListener('click', () => {
+        state.lkQuizMode = !state.lkQuizMode;
+        state.lkRevealed.clear();
+        render();
+      });
+
+      container.querySelectorAll('[data-lk-reveal]').forEach((btn) => {
+        btn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          const id = btn.dataset.lkReveal;
+          if (state.lkRevealed.has(id)) state.lkRevealed.delete(id);
+          else state.lkRevealed.add(id);
+          render();
+        });
+      });
+
+      container.querySelectorAll('[data-lk-inspect]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const pairId = btn.dataset.lkPair;
+          if (state.lkQuizMode && pairId && !state.lkRevealed.has(pairId)) {
+            state.lkRevealed.add(pairId);
+            render();
+            return;
+          }
+          const ch = btn.dataset.lkInspect;
+          if (ch && kanjiByChar.has(ch)) {
+            state.selectedChar = ch;
+            state.activeRadIdx = 0;
+            state.heroFlipped = false;
+            state.view = 'explorer';
+            state.mobileInspectorOpen = true;
+            render();
+          }
+        });
+      });
     }
 
     function bindExplorerEvents() {
@@ -1038,15 +1326,88 @@ export default {
         render();
       });
 
+      container.querySelector('#btn-grid-smaller')?.addEventListener('click', () => {
+        if (state.gridScale > 0) {
+          state.gridScale -= 1;
+          render();
+        }
+      });
+
+      container.querySelector('#btn-grid-larger')?.addEventListener('click', () => {
+        if (state.gridScale < 2) {
+          state.gridScale += 1;
+          render();
+        }
+      });
+
       container.querySelector('#btn-add-batch-srs')?.addEventListener('click', () => {
         if (addBatchToSrs(10) > 0) render();
+      });
+
+      container.querySelectorAll('[data-jlpt-ring]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const lv = btn.dataset.jlptRing;
+          state.jlpt = state.jlpt === lv ? 'ALL' : lv;
+          state.page = 1;
+          render();
+        });
+      });
+
+      container.querySelector('#kd-genko-hero')?.addEventListener('click', () => {
+        state.heroFlipped = !state.heroFlipped;
+        render();
+      });
+
+      container.querySelectorAll('[data-rad-idx]').forEach((btn) => {
+        const activate = () => {
+          const nextIdx = Number(btn.dataset.radIdx);
+          if (state.activeRadIdx !== nextIdx) {
+            state.activeRadIdx = nextIdx;
+            render();
+          }
+        };
+        btn.addEventListener('click', activate);
+        btn.addEventListener('mouseenter', activate);
       });
 
       container.querySelectorAll('[data-kanji-char]').forEach((tile) => {
         tile.addEventListener('click', () => {
           state.selectedChar = tile.dataset.kanjiChar;
+          state.activeRadIdx = 0;
+          state.heroFlipped = false;
+          state.mobileInspectorOpen = true;
           render();
         });
+      });
+
+      // Mobile Bottom-Sheet Inspector controls (Prev / Next / Close / Backdrop tap)
+      container.querySelector('#btn-sheet-close')?.addEventListener('click', () => {
+        state.mobileInspectorOpen = false;
+        render();
+      });
+      container.querySelector('#kanji-inspector-host')?.addEventListener('click', (e) => {
+        if (e.target.id === 'kanji-inspector-host') {
+          state.mobileInspectorOpen = false;
+          render();
+        }
+      });
+      container.querySelector('#btn-sheet-prev')?.addEventListener('click', () => {
+        const list = getFilteredKanji();
+        const idx = list.findIndex((k) => k.char === state.selectedChar);
+        if (idx > 0) {
+          state.selectedChar = list[idx - 1].char;
+          state.mobileInspectorOpen = true;
+          render();
+        }
+      });
+      container.querySelector('#btn-sheet-next')?.addEventListener('click', () => {
+        const list = getFilteredKanji();
+        const idx = list.findIndex((k) => k.char === state.selectedChar);
+        if (idx >= 0 && idx + 1 < list.length) {
+          state.selectedChar = list[idx + 1].char;
+          state.mobileInspectorOpen = true;
+          render();
+        }
       });
 
       container.querySelector('#btn-prev-page')?.addEventListener('click', () => {
@@ -1096,7 +1457,7 @@ export default {
           render();
         });
 
-        container.querySelector('#btn-leech-write')?.addEventListener('click', () => {
+        container.querySelector('#btn-open-writing')?.addEventListener('click', () => {
           navigate('kanji-writing', { char: current.char });
         });
 

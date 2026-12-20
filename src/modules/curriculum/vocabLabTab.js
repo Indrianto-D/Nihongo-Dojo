@@ -3,6 +3,7 @@
  */
 import { escapeHtml, renderSafeRuby, speakJapanese } from '../../core/furigana.js';
 import { icon } from '../../core/icons.js';
+import { getOnomatopoeiaCue, getVocabCategoryIcon } from './curriculumVisuals.js';
 
 export function createVocabLabController({ mode = 'onomatopoeia', items = [], store, showToast, initialQuery = '', onRender }) {
   const categories = [...new Set(items.map((x) => x.category))];
@@ -113,7 +114,7 @@ export function createVocabLabController({ mode = 'onomatopoeia', items = [], st
         <div class="flex items-center gap-2 flex-wrap">
           <button class="btn btn-sm ${state.category === 'ALL' ? 'btn-primary' : ''}" data-vlab-cat="ALL">Semua (${items.length})</button>
           ${categories
-            .map((cat) => `<button class="btn btn-sm ${state.category === cat ? 'btn-primary' : ''}" data-vlab-cat="${escapeHtml(cat)}">${escapeHtml(cat.toUpperCase())}</button>`)
+            .map((cat) => `<button class="btn btn-sm ${state.category === cat ? 'btn-primary' : ''}" data-vlab-cat="${escapeHtml(cat)}">${getVocabCategoryIcon(cat, 13)} ${escapeHtml(cat.toUpperCase())}</button>`)
             .join('')}
         </div>
         <div class="flex items-center gap-2 flex-wrap">
@@ -124,15 +125,21 @@ export function createVocabLabController({ mode = 'onomatopoeia', items = [], st
 
       <div class="grid-2" style="gap: 12px;">
         ${filtered
-          .map(
-            (it) => `
-            <div class="card card-compact">
+          .map((it) => {
+            const cue = mode === 'onomatopoeia' ? getOnomatopoeiaCue(it.word, it.category) : null;
+            return `
+            <div class="card card-compact ono-card">
               <div class="flex items-start justify-between gap-2 mb-1">
-                <div>
-                  <span class="jp-serif" style="font-size: 21px; font-weight: 700; color: var(--color-primary);">${escapeHtml(it.word)}</span>
-                  ${it.reading && it.reading !== it.word ? `<span class="text-xs text-muted jp" style="margin-left: 6px;">(${escapeHtml(it.reading)})</span>` : ''}
+                <div class="ono-word-stage flex-wrap">
+                  <span class="jp-serif ${cue ? cue.fxClass : ''}" style="font-size: 21px; font-weight: 700; color: var(--color-primary);">${escapeHtml(it.word)}</span>
+                  ${it.reading && it.reading !== it.word ? `<span class="text-xs text-muted jp">(${escapeHtml(it.reading)})</span>` : ''}
+                  ${
+                    cue
+                      ? `<span class="ono-kinetic-badge" title="Efek rasa/suara: ${escapeHtml(cue.label)}"><span class="${cue.fxClass}" aria-hidden="true">${cue.glyph}</span>${escapeHtml(cue.label)}</span>`
+                      : ''
+                  }
                 </div>
-                <span class="badge">${escapeHtml(it.category)}</span>
+                <span class="badge" style="display: inline-flex; align-items: center; gap: 4px;">${getVocabCategoryIcon(it.category, 12)} ${escapeHtml(it.category)}</span>
               </div>
               <div class="font-bold text-sm mb-1">${escapeHtml(it.meaning_id)}</div>
               <p class="text-xs text-muted mb-2">${escapeHtml(it.nuance_id)}</p>
@@ -146,8 +153,8 @@ export function createVocabLabController({ mode = 'onomatopoeia', items = [], st
                 <div class="text-xs text-muted mt-1">${escapeHtml(it.example_id)}</div>
               </div>
             </div>
-          `
-          )
+          `;
+          })
           .join('')}
       </div>
     `;

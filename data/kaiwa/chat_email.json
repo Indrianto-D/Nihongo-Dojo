@@ -1,0 +1,450 @@
+[
+  {
+    "id": "ce-01",
+    "category": "chat_email",
+    "scene": "meja_chat",
+    "title_id": "Lawan bicara: 'Nanti saya kabari lagi ya' → Balas 'Kutunggu balasanmu'",
+    "incoming_ruby": "<ruby>確認<rt>かくにん</rt></ruby>したらまた<ruby>連絡<rt>れんらく</rt></ruby>するね！",
+    "incoming_id": "Kalau sudah dicek, nanti kukabari lagi ya!",
+    "responses": [
+      {
+        "intent_id": "Oke, kutunggu kabarmu ya! (Santai)",
+        "register": "casual",
+        "ruby": "了解！お<ruby>返事<rt>へんじ</rt></ruby><ruby>待<rt>ま</rt></ruby>ってるね〜！",
+        "note_id": "Akrab dan santai untuk chat teman."
+      },
+      {
+        "intent_id": "Terima kasih, saya tunggu balasannya (Rekan)",
+        "register": "teineigo",
+        "ruby": "ありがとうございます！ご<ruby>連絡<rt>れんらく</rt></ruby>お<ruby>待<rt>ま</rt></ruby>ちしていますね。",
+        "note_id": "Sopan tanpa memberi tekanan."
+      },
+      {
+        "intent_id": "Kutunggu balasan Anda (Atasan/Klien)",
+        "register": "keigo",
+        "ruby": "お<ruby>手数<rt>てすう</rt></ruby>をおかけしますが、お<ruby>返事<rt>へんじ</rt></ruby>をお<ruby>待<rt>ま</rt></ruby>ちしております。",
+        "note_id": "Frasa penutup email paling standar di Jepang."
+      }
+    ]
+  },
+  {
+    "id": "ce-02",
+    "category": "chat_email",
+    "scene": "meja_chat",
+    "title_id": "Lawan bicara: 'Maaf baru balas sekarang!'",
+    "incoming_ruby": "<ruby>返信<rt>へんしん</rt></ruby>が<ruby>遅<rt>おく</rt></ruby>くなってごめんね！",
+    "incoming_id": "Maaf banget baru balas sekarang!",
+    "responses": [
+      {
+        "intent_id": "Santai aja, nggak buru-buru kok! (Teman)",
+        "register": "casual",
+        "ruby": "<ruby>全然<rt>ぜんぜん</rt></ruby><ruby>気<rt>き</rt></ruby>にしないで！<ruby>急<rt>いそ</rt></ruby>ぎじゃなかったから<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>だよ。",
+        "note_id": "Bikin lawan bicara langsung tenang."
+      },
+      {
+        "intent_id": "Tidak apa-apa, terima kasih sudah membalas (Rekan)",
+        "register": "teineigo",
+        "ruby": "いえいえ、<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>ですよ！ご<ruby>返信<rt>へんしん</rt></ruby>ありがとうございます。",
+        "note_id": "Sopan dan ramah."
+      },
+      {
+        "intent_id": "Membalas klien/atasan yang meminta maaf telat",
+        "register": "keigo",
+        "ruby": "とんでもございません。お<ruby>忙<rt>いそが</rt></ruby>しいところご<ruby>丁寧<rt>ていねい</rt></ruby>にご<ruby>返信<rt>へんしん</rt></ruby>いただきありがとうございます。",
+        "note_id": "Sangat elegan untuk email bisnis."
+      }
+    ]
+  },
+  {
+    "id": "ce-03",
+    "category": "chat_email",
+    "scene": "meja_chat",
+    "title_id": "Lawan bicara kirim info/jadwal di chat",
+    "incoming_ruby": "<ruby>明日<rt>あした</rt></ruby>19<ruby>時<rt>じ</rt></ruby>に<ruby>渋谷駅<rt>しぶやえき</rt></ruby>でいい？",
+    "incoming_id": "Besok jam 7 malam di Stasiun Shibuya oke?",
+    "responses": [
+      {
+        "intent_id": "Siap! Sampai besok ya! (Santai)",
+        "register": "casual",
+        "ruby": "りょ！OKだよ〜！<ruby>明日<rt>あした</rt></ruby><ruby>楽<rt>たの</rt></ruby>しみにしてるね！",
+        "note_id": "りょ hanya untuk teman akrab!"
+      },
+      {
+        "intent_id": "Oke, saya catat ya! (Rekan)",
+        "register": "teineigo",
+        "ruby": "はい、<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>です！<ruby>明日<rt>あした</rt></ruby>よろしくお<ruby>願<rt>ねが</rt></ruby>いします。",
+        "note_id": "Aman dan rapi."
+      },
+      {
+        "intent_id": "Konfirmasi jadwal ke atasan/klien",
+        "register": "keigo",
+        "ruby": "<ruby>承知<rt>しょうち</rt></ruby>いたしました。<ruby>明日<rt>あした</rt></ruby>19<ruby>時<rt>じ</rt></ruby>に<ruby>伺<rt>うかが</rt></ruby>います。よろしくお<ruby>願<rt>ねが</rt></ruby>いいたします。",
+        "note_id": "Ulangi jamnya agar tidak ada salah paham."
+      }
+    ]
+  },
+  {
+    "id": "ce-04",
+    "category": "chat_email",
+    "scene": "meja_chat",
+    "title_id": "Lawan bicara minta geser jam pertemuan",
+    "incoming_ruby": "ごめん、30<ruby>分<rt>ぷん</rt></ruby>だけ<ruby>時間<rt>じかん</rt></ruby>ずらせる？",
+    "incoming_id": "Maaf, bisa geser waktunya 30 menit nggak?",
+    "responses": [
+      {
+        "intent_id": "Bisa kok, santai aja! (Teman)",
+        "register": "casual",
+        "ruby": "うん、<ruby>全然<rt>ぜんぜん</rt></ruby>いいよ！じゃあ19<ruby>時半<rt>じはん</rt></ruby>ね！",
+        "note_id": "Langsung sebut jam barunya."
+      },
+      {
+        "intent_id": "Bisa, saya sesuaikan jadwalnya (Rekan)",
+        "register": "teineigo",
+        "ruby": "はい、<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>ですよ！では19<ruby>時半<rt>じはん</rt></ruby>に変更しますね。",
+        "note_id": "Jelas dan kooperatif."
+      },
+      {
+        "intent_id": "Jika tidak bisa di jam baru (Tolak halus)",
+        "register": "keigo",
+        "ruby": "<ruby>申<rt>もう</rt></ruby>し<ruby>訳<rt>わけ</rt></ruby>ございません、そのお<ruby>時間<rt>じかん</rt></ruby>は<ruby>別<rt>べつ</rt></ruby>の<ruby>予定<rt>よてい</rt></ruby>がありまして、<ruby>翌日<rt>よくじつ</rt></ruby>はいかがでしょうか。",
+        "note_id": "Tawarkan waktu pengganti."
+      }
+    ]
+  },
+  {
+    "id": "ce-05",
+    "category": "chat_email",
+    "scene": "meja_chat",
+    "title_id": "Lawan bicara balas sangat cepat",
+    "incoming_ruby": "はい、<ruby>確認<rt>かくにん</rt></ruby>しました！OKです！",
+    "incoming_id": "Ya, sudah saya cek! Oke!",
+    "responses": [
+      {
+        "intent_id": "Cepat banget! Makasih ya (Santai)",
+        "register": "casual",
+        "ruby": "<ruby>早<rt>はや</rt></ruby>っ！ありがとう、<ruby>助<rt>たす</rt></ruby>かる〜！",
+        "note_id": "早っ (hayat!) = 'cepet banget!'"
+      },
+      {
+        "intent_id": "Terima kasih atas balasan cepatnya (Rekan)",
+        "register": "teineigo",
+        "ruby": "<ruby>早々<rt>そうそう</rt></ruby>にご<ruby>確認<rt>かくにん</rt></ruby>いただきありがとうございます！",
+        "note_id": "早々に (sōsō ni) = 'dengan cepat/segera'."
+      },
+      {
+        "intent_id": "Kepada klien/atasan (Keigo)",
+        "register": "keigo",
+        "ruby": "<ruby>早速<rt>さっそく</rt></ruby>のご<ruby>返信<rt>へんしん</rt></ruby>ありがとうございます。<ruby>大変<rt>たいへん</rt></ruby><ruby>助<rt>たす</rt></ruby>かります。",
+        "note_id": "Standar apresiasi email responsif."
+      }
+    ]
+  },
+  {
+    "id": "ce-06",
+    "category": "chat_email",
+    "scene": "meja_chat",
+    "title_id": "Lawan bicara: 'Maaf kirim chat malam-malam'",
+    "incoming_ruby": "<ruby>夜遅<rt>よるおそ</rt></ruby>くにすみません…",
+    "incoming_id": "Maaf mengirim pesan malam-malam...",
+    "responses": [
+      {
+        "intent_id": "Nggak papa, aku juga masih melek kok!",
+        "register": "casual",
+        "ruby": "<ruby>全然<rt>ぜんぜん</rt></ruby><ruby>大丈夫<rt>だいじょうぶ</rt></ruby>だよ！まだ<ruby>起<rt>お</rt></ruby>きてたから<ruby>気<rt>き</rt></ruby>にしないで〜。",
+        "note_id": "Akrab dan santai."
+      },
+      {
+        "intent_id": "Tidak masalah, terima kasih kabarnya (Rekan)",
+        "register": "teineigo",
+        "ruby": "いえいえ、<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>ですよ！ご<ruby>連絡<rt>れんらく</rt></ruby>ありがとうございます。",
+        "note_id": "Sopan untuk chat kerja."
+      },
+      {
+        "intent_id": "Balas besok paginya jika sudah tidur",
+        "register": "keigo",
+        "ruby": "<ruby>夜間<rt>やかん</rt></ruby>のご<ruby>連絡<rt>れんらく</rt></ruby>ありがとうございます。<ruby>確認<rt>かくにん</rt></ruby>いたしました。",
+        "note_id": "Tidak wajib membalas tengah malam; balas rapi esok pagi."
+      }
+    ]
+  },
+  {
+    "id": "ce-07",
+    "category": "chat_email",
+    "scene": "meja_chat",
+    "title_id": "Lawan bicara: 'Boleh telepon sebentar?'",
+    "incoming_ruby": "<ruby>今<rt>いま</rt></ruby>ちょっと<ruby>電話<rt>でんわ</rt></ruby>してもいい？",
+    "incoming_id": "Sekarang boleh telepon sebentar nggak?",
+    "responses": [
+      {
+        "intent_id": "Boleh, telepon aja! (Santai)",
+        "register": "casual",
+        "ruby": "いいよ！いつでもかけて〜！",
+        "note_id": "かける = menelepon."
+      },
+      {
+        "intent_id": "Sekarang boleh, silakan (Rekan)",
+        "register": "teineigo",
+        "ruby": "はい、<ruby>今<rt>いま</rt></ruby><ruby>大丈夫<rt>だいじょうぶ</rt></ruby>です！お<ruby>願<rt>ねが</rt></ruby>いします。",
+        "note_id": "Ringkas dan jelas."
+      },
+      {
+        "intent_id": "Sedang di kereta / tidak bisa angkat",
+        "register": "teineigo",
+        "ruby": "すみません、<ruby>今<rt>いま</rt></ruby><ruby>電車<rt>でんしゃ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>なので、15<ruby>分後<rt>ふんご</rt></ruby>にこちらからかけ<ruby>直<rt>なお</rt></ruby>してもいいですか？",
+        "note_id": "かけ直す = menelepon balik."
+      }
+    ]
+  },
+  {
+    "id": "ce-08",
+    "category": "chat_email",
+    "scene": "meja_chat",
+    "title_id": "Lawan bicara: 'Kalau ada perubahan kabari ya'",
+    "incoming_ruby": "<ruby>変更<rt>へんこう</rt></ruby>があったら<ruby>教<rt>おし</rt></ruby>えてね。",
+    "incoming_id": "Kalau ada perubahan tolong kabari ya.",
+    "responses": [
+      {
+        "intent_id": "Siap, pasti kukabari! (Santai)",
+        "register": "casual",
+        "ruby": "うん、わかった！すぐ<ruby>連絡<rt>れんらく</rt></ruby>するね。",
+        "note_id": "Singkat dan jelas."
+      },
+      {
+        "intent_id": "Baik, saya akan segera mengabari (Rekan)",
+        "register": "teineigo",
+        "ruby": "はい、<ruby>変更<rt>へんこう</rt></ruby>がありましたらすぐにご<ruby>連絡<rt>れんらく</rt></ruby>いたします。",
+        "note_id": "Sopan dan meyakinkan."
+      },
+      {
+        "intent_id": "Kepada klien (Keigo)",
+        "register": "keigo",
+        "ruby": "<ruby>承知<rt>しょうち</rt></ruby>いたしました。<ruby>状況<rt>じょうきょう</rt></ruby>が<ruby>変<rt>か</rt></ruby>わり<ruby>次第<rt>しだい</rt></ruby>、<ruby>速<rt>すみ</rt></ruby>やかにご<ruby>連絡<rt>れんらく</rt></ruby>申し上げます。",
+        "note_id": "速やかに = dengan segera."
+      }
+    ]
+  },
+  {
+    "id": "ce-09",
+    "category": "chat_email",
+    "scene": "meja_chat",
+    "title_id": "Lawan bicara salah kirim pesan di chat",
+    "incoming_ruby": "あ、ごめん！<ruby>間違<rt>まちが</rt></ruby>えて<ruby>送<rt>おく</rt></ruby>っちゃった！",
+    "incoming_id": "Eh maaf! Aku salah kirim pesan!",
+    "responses": [
+      {
+        "intent_id": "Haha gapapa kok! (Santai)",
+        "register": "casual",
+        "ruby": "はは、<ruby>全然<rt>ぜんぜん</rt></ruby><ruby>大丈夫<rt>だいじょうぶ</rt></ruby>だよ！<ruby>気<rt>き</rt></ruby>にしないで〜！",
+        "note_id": "Meredakan rasa malu lawan bicara."
+      },
+      {
+        "intent_id": "Tidak apa-apa, jangan dipikirkan (Rekan)",
+        "register": "teineigo",
+        "ruby": "いえいえ、<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>ですよ！お<ruby>気<rt>き</rt></ruby>になさらずに。",
+        "note_id": "Sopan dan profesional."
+      },
+      {
+        "intent_id": "Jika klien salah kirim email",
+        "register": "keigo",
+        "ruby": "ご<ruby>丁寧<rt>ていねい</rt></ruby>にご<ruby>連絡<rt>れんらく</rt></ruby>いただきありがとうございます。<ruby>先<rt>さき</rt></ruby>ほどのメールは<ruby>削除<rt>さくじょ</rt></ruby>いたしましたのでご<ruby>安心<rt>あんしん</rt></ruby>ください。",
+        "note_id": "Menyebutkan sudah menghapus file salah kirim = standar keamanan bisnis."
+      }
+    ]
+  },
+  {
+    "id": "ce-10",
+    "category": "chat_email",
+    "scene": "meja_chat",
+    "title_id": "Lawan bicara kirim link Zoom / Google Meet",
+    "incoming_ruby": "<ruby>本日<rt>ほんじつ</rt></ruby>のミーティングURLです：https://...",
+    "incoming_id": "Ini URL meeting hari ini: https://...",
+    "responses": [
+      {
+        "intent_id": "Makasih! Nanti kumasuk jam 2 ya (Santai)",
+        "register": "casual",
+        "ruby": "ありがとう！14<ruby>時<rt>じ</rt></ruby>に<ruby>入<rt>はい</rt></ruby>るね〜！",
+        "note_id": "Ringkas untuk tim internal."
+      },
+      {
+        "intent_id": "Terima kasih, saya akan bergabung tepat waktu",
+        "register": "teineigo",
+        "ruby": "ありがとうございます！<ruby>時間<rt>じかん</rt></ruby>になりましたら<ruby>参加<rt>参加</rt></ruby>いたします。",
+        "note_id": "Rapi untuk rapat online."
+      },
+      {
+        "intent_id": "Konfirmasi ke klien/eksternal",
+        "register": "keigo",
+        "ruby": "URLのご<ruby>共有<rt>きょうゆう</rt></ruby>ありがとうございます。<ruby>定刻<rt>ていこく</rt></ruby>に<ruby>入室<rt>にゅうしつ</rt></ruby>いたします。よろしくお<ruby>願<rt>ねが</rt></ruby>いいたします。",
+        "note_id": "定刻 (teikoku) = tepat waktu."
+      }
+    ]
+  },
+  {
+    "id": "ce-11",
+    "category": "chat_email",
+    "scene": "meja_chat",
+    "title_id": "Lawan bicara kirim foto-foto liburan/acara",
+    "incoming_ruby": "<ruby>今日<rt>きょう</rt></ruby>の<ruby>写真<rt>しゃしん</rt></ruby><ruby>送<rt>おく</rt></ruby>るね！",
+    "incoming_id": "Aku kirim foto-foto hari ini ya!",
+    "responses": [
+      {
+        "intent_id": "Wah keren banget! Makasih udah kirim!",
+        "register": "casual",
+        "ruby": "うわ、めっちゃいい<ruby>写真<rt>しゃしん</rt></ruby>！<ruby>送<rt>おく</rt></ruby>ってくれてありがとう！",
+        "note_id": "Antusias dan hangat."
+      },
+      {
+        "intent_id": "Terima kasih fotonya, bagus sekali! (Rekan)",
+        "register": "teineigo",
+        "ruby": "お<ruby>写真<rt>しゃしん</rt></ruby>ありがとうございます！とても<ruby>素敵<rt>すてき</rt></ruby>に<ruby>撮<rt>と</rt></ruby>れていますね！",
+        "note_id": "素敵 (suteki) = keren/indah."
+      },
+      {
+        "intent_id": "Menyimpan foto acara kantor",
+        "register": "keigo",
+        "ruby": "お<ruby>写真<rt>しゃしん</rt></ruby>をご<ruby>共有<rt>きょうゆう</rt></ruby>いただきありがとうございます。<ruby>大切<rt>たいせつ</rt></ruby>に<ruby>保存<rt>ほぞん</rt></ruby>いたします。",
+        "note_id": "Sopan untuk dokumentasi acara."
+      }
+    ]
+  },
+  {
+    "id": "ce-12",
+    "category": "chat_email",
+    "scene": "meja_chat",
+    "title_id": "Lawan bicara: 'Sudah baca pesanku tadi?'",
+    "incoming_ruby": "さっきのメッセージ<ruby>見<rt>み</rt></ruby>た？",
+    "incoming_id": "Udah baca pesanku tadi belum?",
+    "responses": [
+      {
+        "intent_id": "Udah! Maaf baru sempat balas (Santai)",
+        "register": "casual",
+        "ruby": "<ruby>見<rt>み</rt></ruby>たよ！ごめん、<ruby>今<rt>いま</rt></ruby><ruby>返事<rt>へんじ</rt></ruby>しようとしてたところ！",
+        "note_id": "Natural saat belum sempat balas."
+      },
+      {
+        "intent_id": "Baru saja saya baca, mohon maaf telat (Rekan)",
+        "register": "teineigo",
+        "ruby": "はい、ちょうど<ruby>今<rt>いま</rt></ruby><ruby>拝見<rt>はいけん</rt></ruby>しました！ご<ruby>連絡<rt>れんらく</rt></ruby>ありがとうございます。",
+        "note_id": "Sopan."
+      },
+      {
+        "intent_id": "Belum sempat baca, akan segera cek",
+        "register": "teineigo",
+        "ruby": "すみません、まだ<ruby>確認<rt>かくにん</rt></ruby>できていません！<ruby>今<rt>いま</rt></ruby>すぐ<ruby>見<rt>み</rt></ruby>てご<ruby>返信<rt>へんしん</rt></ruby>します。",
+        "note_id": "Jujur dan langsung bertindak."
+      }
+    ]
+  },
+  {
+    "id": "ce-13",
+    "category": "chat_email",
+    "scene": "meja_chat",
+    "title_id": "Lawan bicara kirim ucapan terima kasih via email",
+    "incoming_ruby": "<ruby>先<rt>さき</rt></ruby>ほどはありがとうございました。",
+    "incoming_id": "Terima kasih untuk pertemuan/bantuan tadi.",
+    "responses": [
+      {
+        "intent_id": "Sama-sama, kutunggu kabar selanjutnya!",
+        "register": "teineigo",
+        "ruby": "こちらこそありがとうございました！また<ruby>何<rt>なに</rt></ruby>かありましたらご<ruby>連絡<rt>れんらく</rt></ruby>ください。",
+        "note_id": "Penutup chat kerja yang ramah."
+      },
+      {
+        "intent_id": "Balasan formal B2B (Keigo)",
+        "register": "keigo",
+        "ruby": "こちらこそ、お<ruby>忙<rt>いそが</rt></ruby>しい<ruby>中<rt>なか</rt></ruby>ありがとうございました。<ruby>引<rt>ひ</rt></ruby>き<ruby>続<rt>つづ</rt></ruby>きよろしくお<ruby>願<rt>ねが</rt></ruby>いいたします。",
+        "note_id": "Standar email bisnis Jepang."
+      },
+      {
+        "intent_id": "Singkat ke teman tim",
+        "register": "casual",
+        "ruby": "こちらこそありがとう！またよろしくね〜！",
+        "note_id": "Ringkas dan akrab."
+      }
+    ]
+  },
+  {
+    "id": "ce-14",
+    "category": "chat_email",
+    "scene": "meja_chat",
+    "title_id": "Lawan bicara mengingatkan (Follow-up)",
+    "incoming_ruby": "あの<ruby>件<rt>けん</rt></ruby>、その後いかがでしょうか？",
+    "incoming_id": "Untuk urusan itu, bagaimana kelanjutannya ya?",
+    "responses": [
+      {
+        "intent_id": "Maaf lupa mengabari! Ini updatenya...",
+        "register": "keigo",
+        "ruby": "ご<ruby>連絡<rt>れんらく</rt></ruby>が遅くなり<ruby>大変<rt>たいへん</rt></ruby><ruby>申<rt>もう</rt></ruby>し<ruby>訳<rt>わけ</rt></ruby>ございません。<ruby>現在<rt>げんざい</rt></ruby>〜の<ruby>状況<rt>じょうきょう</rt></ruby>でございます。",
+        "note_id": "Minta maaf dulu lalu langsung beri status jelas."
+      },
+      {
+        "intent_id": "Terima kasih diingatkan! Segera diproses",
+        "register": "teineigo",
+        "ruby": "リマインドありがとうございます！<ruby>本日中<rt>ほんじつちゅう</rt></ruby>に<ruby>対応<rt>たいおう</rt></ruby>いたします。",
+        "note_id": "リマインド = pengingat."
+      },
+      {
+        "intent_id": "Ke teman akrab",
+        "register": "casual",
+        "ruby": "あ、ごめん！すっかり<ruby>忘<rt>わす</rt></ruby>れてた！<ruby>今<rt>いま</rt></ruby>すぐやるね！",
+        "note_id": "Jujur untuk teman dekat."
+      }
+    ]
+  },
+  {
+    "id": "ce-15",
+    "category": "chat_email",
+    "scene": "meja_chat",
+    "title_id": "Lawan bicara: 'File lampirannya lupa terlampir!'",
+    "incoming_ruby": "すみません、<ruby>添付<rt>てんぷ</rt></ruby>ファイルがついていないようです…",
+    "incoming_id": "Maaf, sepertinya file lampirannya belum terlampir...",
+    "responses": [
+      {
+        "intent_id": "Aduh maaf banget! Ini saya kirim ulang!",
+        "register": "keigo",
+        "ruby": "<ruby>大変<rt>たいへん</rt></ruby><ruby>失礼<rt>しつれい</rt></ruby>いたしました！<ruby>改<rt>あらた</rt></ruby>めて<ruby>添付<rt>てんぷ</rt></ruby>してお<ruby>送<rt>おく</rt></ruby>りいたします。",
+        "note_id": "改めて = sekali lagi / ulang."
+      },
+      {
+        "intent_id": "Versi rekan kerja (Teineigo)",
+        "register": "teineigo",
+        "ruby": "ご<ruby>指摘<rt>してき</rt></ruby>ありがとうございます！<ruby>失礼<rt>しつれい</rt></ruby>しました、こちらに<ruby>添付<rt>てんぷ</rt></ruby>します！",
+        "note_id": "ご指摘ありがとうございます = 'terima kasih sudah memberi tahu'."
+      },
+      {
+        "intent_id": "Ke teman dekat",
+        "register": "casual",
+        "ruby": "うわ、やらかした！ごめん、こっちだよ〜！",
+        "note_id": "やらかした = 'aduh aku bikin salah/lupa!'"
+      }
+    ]
+  },
+  {
+    "id": "ce-16",
+    "category": "chat_email",
+    "scene": "meja_chat",
+    "title_id": "Lawan bicara: 'Bisa minta nomor kontak/LINE?'",
+    "incoming_ruby": "よかったらLINE<ruby>交換<rt>こうかん</rt></ruby>しない？",
+    "incoming_id": "Kalau boleh, tukaran LINE yuk?",
+    "responses": [
+      {
+        "intent_id": "Boleh banget! Ini QR-ku (Santai)",
+        "register": "casual",
+        "ruby": "うん、ぜひぜひ！QRコード<ruby>出<rt>だ</rt></ruby>すね！",
+        "note_id": "ぜひぜひ = 'tentu banget!'"
+      },
+      {
+        "intent_id": "Tentu, dengan senang hati (Rekan)",
+        "register": "teineigo",
+        "ruby": "はい、ぜひよろしくお<ruby>願<rt>ねが</rt></ruby>いします！",
+        "note_id": "Sopan dan ramah."
+      },
+      {
+        "intent_id": "Jika ingin menolak halus",
+        "register": "teineigo",
+        "ruby": "すみません、普段あまりLINEを<ruby>見<rt>み</rt></ruby>ないので、メールでもいいですか？",
+        "note_id": "Cara halus mengalihkan ke email tanpa menyinggung."
+      }
+    ]
+  }
+]

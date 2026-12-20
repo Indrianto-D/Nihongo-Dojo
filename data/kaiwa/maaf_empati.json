@@ -1,0 +1,450 @@
+[
+  {
+    "id": "me-01",
+    "category": "maaf_empati",
+    "scene": "empati_sehat",
+    "title_id": "Lawan bicara: 'Maaf banget aku telat!'",
+    "incoming_ruby": "ごめん！<ruby>遅<rt>おく</rt></ruby>れちゃった！<ruby>待<rt>ま</rt></ruby>った？",
+    "incoming_id": "Maaf! Aku telat! Udah nunggu lama ya?",
+    "responses": [
+      {
+        "intent_id": "Santai aja, aku juga baru sampai kok! (Teman)",
+        "register": "casual",
+        "ruby": "<ruby>全然<rt>ぜんぜん</rt></ruby><ruby>大丈夫<rt>だいじょうぶ</rt></ruby>だよ！<ruby>私<rt>わたし</rt></ruby>もちょうど<ruby>今<rt>いま</rt></ruby><ruby>着<rt>つ</rt></ruby>いたところ！",
+        "note_id": "Frasa penyelamat yang langsung mencairkan suasana."
+      },
+      {
+        "intent_id": "Tidak apa-apa, yang penting selamat sampai",
+        "register": "teineigo",
+        "ruby": "いえいえ、<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>ですよ！<ruby>気<rt>き</rt></ruby>にしないでくださいね。",
+        "note_id": "Ramah dan sopan."
+      },
+      {
+        "intent_id": "Kepada klien yang telat datang",
+        "register": "keigo",
+        "ruby": "とんでもございません。<ruby>私<rt>わたくし</rt></ruby>もただいま<ruby>参<rt>まい</rt></ruby>ったところでございます。",
+        "note_id": "参った = Kenjōgo dari 来た (datang)."
+      }
+    ]
+  },
+  {
+    "id": "me-02",
+    "category": "maaf_empati",
+    "scene": "empati_sehat",
+    "title_id": "Lawan bicara: 'Badanku lagi kurang enak / sakit'",
+    "incoming_ruby": "ちょっと<ruby>風邪<rt>かぜ</rt></ruby>ひいちゃって、<ruby>調子<rt>ちょうし</rt></ruby><ruby>悪<rt>わる</rt></ruby>いんだよね…",
+    "incoming_id": "Aku agak masuk angin, badanku kurang enak nih...",
+    "responses": [
+      {
+        "intent_id": "Waduh! Istirahat ya, semoga cepat sembuh!",
+        "register": "casual",
+        "ruby": "えっ、<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>？<ruby>無理<rt>むり</rt></ruby>しないでゆっくり<ruby>休<rt>やす</rt></ruby>んでね！お<ruby>大事<rt>だいじ</rt></ruby>に！",
+        "note_id": "お大事に = 'semoga lekas sembuh'."
+      },
+      {
+        "intent_id": "Semoga lekas pulih ya (Rekan)",
+        "register": "teineigo",
+        "ruby": "それはいけませんね。どうかご<ruby>無理<rt>むり</rt></ruby>なさらず、お<ruby>大事<rt>だいじ</rt></ruby>になさってください。",
+        "note_id": "お大事になさってください = versi sopan dari お大事に."
+      },
+      {
+        "intent_id": "Menawarkan bantu tugas kantornya",
+        "register": "teineigo",
+        "ruby": "お<ruby>大事<rt>だいじ</rt></ruby>になさってください。<ruby>仕事<rt>しごと</rt></ruby>のことは<ruby>心配<rt>しんぱい</rt></ruby>せず、ゆっくり<ruby>休<rt>やす</rt></ruby>んでくださいね。",
+        "note_id": "Sangat menenangkan rekan yang sakit."
+      }
+    ]
+  },
+  {
+    "id": "me-03",
+    "category": "maaf_empati",
+    "scene": "pujian_selamat",
+    "title_id": "Lawan bicara memuji bahasa Jepang / kemampuanmu!",
+    "incoming_ruby": "<ruby>日本語<rt>にほんご</rt></ruby>すごく<ruby>上手<rt>じょうず</rt></ruby>ですね！",
+    "incoming_id": "Bahasa Jepang Anda jago banget ya!",
+    "responses": [
+      {
+        "intent_id": "Terima kasih! Masih terus belajar kok (Rekan)",
+        "register": "teineigo",
+        "ruby": "ありがとうございます！まだまだ<ruby>勉強中<rt>べんきょうちゅう</rt></ruby>ですが、そう<ruby>言<rt>い</rt></ruby>っていただけて<ruby>嬉<rt>うれ</rt></ruby>しいです！",
+        "note_id": "Seimbang: berterima kasih + tetap rendah hati (tidak menolak mentah-mentah)."
+      },
+      {
+        "intent_id": "Santai ke teman",
+        "register": "casual",
+        "ruby": "え〜ほんと？ありがとう！まだまだだけど<ruby>頑張<rt>がんば</rt></ruby>ってるよ！",
+        "note_id": "Akrab dan ceria."
+      },
+      {
+        "intent_id": "Versi formal ke atasan/klien",
+        "register": "keigo",
+        "ruby": "ありがとうございます。<ruby>恐縮<rt>きょうしゅく</rt></ruby>です。まだまだですが、<ruby>引<rt>ひ</rt></ruby>き<ruby>続<rt>つづ</rt></ruby>き<ruby>頑張<rt>がんば</rt></ruby>ります。",
+        "note_id": "恐縮です = 'merasa tersanjung / sungkan'."
+      }
+    ]
+  },
+  {
+    "id": "me-04",
+    "category": "maaf_empati",
+    "scene": "pujian_selamat",
+    "title_id": "Lawan bicara kabar gembira: 'Aku lulus JLPT / naik jabatan!'",
+    "incoming_ruby": "JLPTに<ruby>合格<rt>ごうかく</rt></ruby>したよ！ / <ruby>昇進<rt>しょうしん</rt></ruby>しました！",
+    "incoming_id": "Aku lulus JLPT! / Saya dapat promosi!",
+    "responses": [
+      {
+        "intent_id": "Wah keren banget! Selamat ya!! (Santai)",
+        "register": "casual",
+        "ruby": "すごーい！おめでとう！！ずっと<ruby>頑張<rt>がんば</rt></ruby>ってたもんね！<ruby>今度<rt>こんど</rt></ruby>お<ruby>祝<rt>いわ</rt></ruby>いしよう！",
+        "note_id": "お祝いしよう = 'ayo kita rayakan!'"
+      },
+      {
+        "intent_id": "Selamat ya! Luar biasa! (Rekan)",
+        "register": "teineigo",
+        "ruby": "おめでとうございます！<ruby>本当<rt>ほんとう</rt></ruby>にすごいですね！<ruby>私<rt>わたし</rt></ruby>も<ruby>嬉<rt>うれ</rt></ruby>しいです。",
+        "note_id": "Tulus dan suportif."
+      },
+      {
+        "intent_id": "Ucapan selamat formal ke atasan/klien",
+        "register": "keigo",
+        "ruby": "このたびは<ruby>誠<rt>まこと</rt></ruby>におめでとうございます。<ruby>心<rt>こころ</rt></ruby>よりお<ruby>祝<rt>いわ</rt></ruby>い<ruby>申<rt>もう</rt></ruby>し<ruby>上<rt>あ</rt></ruby>げます。",
+        "note_id": "Standar formal ucapan selamat."
+      }
+    ]
+  },
+  {
+    "id": "me-05",
+    "category": "maaf_empati",
+    "scene": "empati_sehat",
+    "title_id": "Lawan bicara curhat: 'Capek banget hari ini...'",
+    "incoming_ruby": "<ruby>今日<rt>きょう</rt></ruby>マジで<ruby>疲<rt>つか</rt></ruby>れたよ〜…",
+    "incoming_id": "Hari ini aku beneran capek banget...",
+    "responses": [
+      {
+        "intent_id": "Capek ya! Ayo istirahat / makan enak! (Santai)",
+        "register": "casual",
+        "ruby": "おつかれさま！ほんと<ruby>頑張<rt>がんば</rt></ruby>ったね。<ruby>今日<rt>きょう</rt></ruby>は<ruby>好<rt>す</rt></ruby>きなもの<ruby>食<rt>た</rt></ruby>べてゆっくり<ruby>休<rt>やす</rt></ruby>んでね！",
+        "note_id": "Validasi rasa capeknya dulu."
+      },
+      {
+        "intent_id": "Terima kasih kerja kerasnya hari ini (Rekan)",
+        "register": "teineigo",
+        "ruby": "お<ruby>疲<rt>つか</rt></ruby>れ<ruby>様<rt>さま</rt></ruby>でした！<ruby>今日<rt>きょう</rt></ruby>は<ruby>早<rt>はや</rt></ruby>めにゆっくりお<ruby>休<rt>やす</rt></ruby>みくださいね。",
+        "note_id": "Hangat dan suportif."
+      },
+      {
+        "intent_id": "Menunjukkan empati ringan",
+        "register": "casual",
+        "ruby": "<ruby>大変<rt>たいへん</rt></ruby>だったね…<ruby>無理<rt>むり</rt></ruby>しすぎないでね！",
+        "note_id": "大変だったね = 'berat banget ya tadi'."
+      }
+    ]
+  },
+  {
+    "id": "me-06",
+    "category": "maaf_empati",
+    "scene": "empati_sehat",
+    "title_id": "Lawan bicara merasa bersalah atas kesalahan kecil",
+    "incoming_ruby": "うわ、ごめんなさい！<ruby>私<rt>わたし</rt></ruby>のミスです…",
+    "incoming_id": "Aduh maaf banget! Ini kesalahan saya...",
+    "responses": [
+      {
+        "intent_id": "Gapapa, semua orang pernah salah kok! (Santai)",
+        "register": "casual",
+        "ruby": "<ruby>気<rt>き</rt></ruby>にしないで！<ruby>誰<rt>だれ</rt></ruby>でもミスはあるよ。<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>直<rt>なお</rt></ruby>そう！",
+        "note_id": "Langsung fokus solusi bersama."
+      },
+      {
+        "intent_id": "Tidak masalah, bisa kita perbaiki sekarang (Rekan)",
+        "register": "teineigo",
+        "ruby": "<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>ですよ！<ruby>早<rt>はや</rt></ruby>く<ruby>気<rt>き</rt></ruby>づけてよかったです。<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>対応<rt>たいおう</rt></ruby>しましょう。",
+        "note_id": "Mengapresiasi karena cepat ketahuan."
+      },
+      {
+        "intent_id": "Menenangkan bawahan/junior",
+        "register": "teineigo",
+        "ruby": "<ruby>報告<rt>ほうこく</rt></ruby>してくれてありがとう。<ruby>次<rt>つぎ</rt></ruby>から<ruby>気<rt>き</rt></ruby>をつければ<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>だよ。",
+        "note_id": "Mendorong budaya Hōrensō yang sehat."
+      }
+    ]
+  },
+  {
+    "id": "me-07",
+    "category": "maaf_empati",
+    "scene": "empati_sehat",
+    "title_id": "Lawan bicara: 'Besok aku ada ujian / presentasi penting!'",
+    "incoming_ruby": "<ruby>明日<rt>あした</rt></ruby>、テスト（プレゼン）なんだよね。<ruby>緊張<rt>きんちょう</rt></ruby>する…",
+    "incoming_id": "Besok aku ada ujian / presentasi nih. Deg-degan...",
+    "responses": [
+      {
+        "intent_id": "Semangat! Kamu pasti bisa! (Santai)",
+        "register": "casual",
+        "ruby": "<ruby>頑張<rt>がんば</rt></ruby>ってね！○○なら<ruby>絶対<rt>ぜったい</rt></ruby><ruby>大丈夫<rt>だいじょうぶ</rt></ruby>だよ！<ruby>応援<rt>おうえん</rt></ruby>してる！",
+        "note_id": "〇〇なら絶対大丈夫 = 'kalau kamu pasti bisa!'"
+      },
+      {
+        "intent_id": "Semoga lancar, saya dukung ya! (Rekan)",
+        "register": "teineigo",
+        "ruby": "<ruby>応援<rt>おうえん</rt></ruby>しています！うまくいくようにお<ruby>祈<rt>いの</rt></ruby>りしていますね。",
+        "note_id": "Hangat dan menyemangati."
+      },
+      {
+        "intent_id": "Catatan ke atasan (Jangan pakai 頑張って!)",
+        "register": "keigo",
+        "ruby": "<ruby>明日<rt>あした</rt></ruby>のご<ruby>成功<rt>せいこう</rt></ruby>をお<ruby>祈<rt>いの</rt></ruby>りしております。",
+        "note_id": "Penting: 頑張ってください kurang sopan ke atasan; gunakan 成功をお祈りしております."
+      }
+    ]
+  },
+  {
+    "id": "me-08",
+    "category": "maaf_empati",
+    "scene": "empati_sehat",
+    "title_id": "Lawan bicara: 'Maaf ya bikin kamu khawatir'",
+    "incoming_ruby": "<ruby>心配<rt>しんぱい</rt></ruby>かけてごめんね。",
+    "incoming_id": "Maaf ya sudah bikin kamu khawatir.",
+    "responses": [
+      {
+        "intent_id": "Gapapa, yang penting kamu baik-baik aja!",
+        "register": "casual",
+        "ruby": "ううん、<ruby>元気<rt>げんき</rt></ruby>になってほんとよかった！<ruby>気<rt>き</rt></ruby>にしないでね。",
+        "note_id": "Hangat dan melegakan."
+      },
+      {
+        "intent_id": "Syukurlah sekarang sudah aman (Rekan)",
+        "register": "teineigo",
+        "ruby": "いえいえ、ご<ruby>無事<rt>ぶじ</rt></ruby>で<ruby>安心<rt>あんしん</rt></ruby>しました！",
+        "note_id": "安心しました = 'saya lega'."
+      },
+      {
+        "intent_id": "Kepada atasan/klien",
+        "register": "keigo",
+        "ruby": "とんでもございません。ご<ruby>無傷<rt>ぶじ</rt></ruby>（ご<ruby>回復<rt>かいふく</rt></ruby>）で<ruby>何<rt>なに</rt></ruby>よりでございます。",
+        "note_id": "何よりでございます = 'itu hal yang paling melegakan'."
+      }
+    ]
+  },
+  {
+    "id": "me-09",
+    "category": "maaf_empati",
+    "scene": "empati_sehat",
+    "title_id": "Lawan bicara: 'Akhir-akhir ini sibuk banget'",
+    "incoming_ruby": "<ruby>最近<rt>さいきん</rt></ruby>めちゃくちゃ<ruby>忙<rt>いそが</rt></ruby>しくてさ…",
+    "incoming_id": "Akhir-akhir ini aku sibuk banget nih...",
+    "responses": [
+      {
+        "intent_id": "Jangan sampai kecapekan ya! (Santai)",
+        "register": "casual",
+        "ruby": "<ruby>大変<rt>たいへん</rt></ruby>だね…<ruby>体調<rt>たいちょう</rt></ruby><ruby>崩<rt>くず</rt></ruby>さないように<ruby>気<rt>き</rt></ruby>をつけてね！",
+        "note_id": "体調崩さないように = 'jangan sampai jatuh sakit'."
+      },
+      {
+        "intent_id": "Jaga kesehatan di tengah kesibukan ya (Rekan)",
+        "register": "teineigo",
+        "ruby": "お<ruby>忙<rt>いそが</rt></ruby>しそうですね。お<ruby>体<rt>からだ</rt></ruby>に<ruby>気<rt>き</rt></ruby>をつけてお<ruby>過<rt>す</rt></ruby>ごしください。",
+        "note_id": "Sangat sopan dan peduli."
+      },
+      {
+        "intent_id": "Menawarkan jeda ngopi nanti",
+        "register": "casual",
+        "ruby": "<ruby>落<rt>お</rt></ruby>ち<ruby>着<rt>つ</rt></ruby>いたらまたごはんでも<ruby>行<rt>い</rt></ruby>こうね！",
+        "note_id": "落ち着いたら = 'kalau kesibukannya sudah mereda'."
+      }
+    ]
+  },
+  {
+    "id": "me-10",
+    "category": "maaf_empati",
+    "scene": "pujian_selamat",
+    "title_id": "Lawan bicara: 'Selamat ulang tahun!'",
+    "incoming_ruby": "お<ruby>誕生日<rt>たんじょうび</rt></ruby>おめでとう！",
+    "incoming_id": "Selamat ulang tahun!",
+    "responses": [
+      {
+        "intent_id": "Makasih banyak udah ingat! (Santai)",
+        "register": "casual",
+        "ruby": "わあ、ありがとう！<ruby>覚<rt>おぼ</rt></ruby>えててくれてめっちゃ<ruby>嬉<rt>うれ</rt></ruby>しい！",
+        "note_id": "覚えててくれて = 'karena kamu masih ingat'."
+      },
+      {
+        "intent_id": "Terima kasih banyak ucapannya! (Rekan)",
+        "register": "teineigo",
+        "ruby": "ありがとうございます！おかげさまでいい<ruby>一年<rt>いちねん</rt></ruby>になりそうです。",
+        "note_id": "Positif dan ramah."
+      },
+      {
+        "intent_id": "Kepada atasan/senior",
+        "register": "keigo",
+        "ruby": "お<ruby>祝<rt>いわ</rt></ruby>いのお<ruby>言葉<rt>ことば</rt></ruby>をいただきありがとうございます。<ruby>大変<rt>たいへん</rt></ruby><ruby>嬉<rt>うれ</rt></ruby>しく<ruby>存<rt>ぞん</rt></ruby>じます。",
+        "note_id": "Formal dan hangat."
+      }
+    ]
+  },
+  {
+    "id": "me-11",
+    "category": "maaf_empati",
+    "scene": "empati_sehat",
+    "title_id": "Lawan bicara cerita hal menyedihkan / gagal",
+    "incoming_ruby": "せっかく<ruby>頑張<rt>がんば</rt></ruby>ったのに、うまくいかなくて…",
+    "incoming_id": "Padahal udah usaha keras, tapi nggak berhasil...",
+    "responses": [
+      {
+        "intent_id": "Ikut sedih dengarnya, tapi usahamu nggak sia-sia!",
+        "register": "casual",
+        "ruby": "それは<ruby>悔<rt>くや</rt></ruby>しいね…。でも<ruby>頑張<rt>がんば</rt></ruby>ったことは<ruby>絶対<rt>ぜったい</rt></ruby><ruby>無駄<rt>むだ</rt></ruby>にならないよ！",
+        "note_id": "悔しい (kuyashii) = ikut merasa geregetan/kecewa."
+      },
+      {
+        "intent_id": "Menjadi pendengar yang baik (Rekan)",
+        "register": "teineigo",
+        "ruby": "それはおつらいですね…。いつでも<ruby>話<rt>はなし</rt></ruby>を<ruby>聞<rt>き</rt></ruby>きますからね。",
+        "note_id": "Jangan langsung menggurui; dengarkan dulu."
+      },
+      {
+        "intent_id": "Memberi semangat untuk kesempatan berikutnya",
+        "register": "teineigo",
+        "ruby": "<ruby>今回<rt>こんかい</rt></ruby>は<ruby>残念<rt>ざんねん</rt></ruby>でしたが、<ruby>次<rt>つぎ</rt></ruby>はきっとうまくいきますよ！",
+        "note_id": "Hangat dan optimis."
+      }
+    ]
+  },
+  {
+    "id": "me-12",
+    "category": "maaf_empati",
+    "scene": "medsos_santai",
+    "title_id": "Lawan bicara kasih kabar mengejutkan!",
+    "incoming_ruby": "<ruby>実<rt>じつ</rt></ruby>は<ruby>来月<rt>らいげつ</rt></ruby>、<ruby>日本<rt>にほん</rt></ruby>に<ruby>引<rt>ひ</rt></ruby>っ<ruby>越<rt>こ</rt></ruby>すことになったんだ！",
+    "incoming_id": "Sebenarnya bulan depan aku jadi pindah ke Jepang nih!",
+    "responses": [
+      {
+        "intent_id": "Seriusan?! Keren banget!! (Santai)",
+        "register": "casual",
+        "ruby": "えっ、マジで！？すごいじゃん！おめでとう！！",
+        "note_id": "Reaksi alami yang antusias."
+      },
+      {
+        "intent_id": "Wah, berita bagus sekali! Selamat ya! (Rekan)",
+        "register": "teineigo",
+        "ruby": "わあ、<ruby>本当<rt>ほんとう</rt></ruby>ですか！？それは<ruby>素晴<rt>すば</rt></ruby>らしいですね！おめでとうございます！",
+        "note_id": "Ramah dan sopan."
+      },
+      {
+        "intent_id": "Bertanya kelanjutan dengan antusias",
+        "register": "casual",
+        "ruby": "びっくりした！<ruby>準備<rt>じゅんび</rt></ruby>とか<ruby>大変<rt>たいへん</rt></ruby>じゃない？",
+        "note_id": "Menjaga alur percakapan tetap mengalir."
+      }
+    ]
+  },
+  {
+    "id": "me-13",
+    "category": "maaf_empati",
+    "scene": "empati_sehat",
+    "title_id": "Lawan bicara: 'Aduh, dompet/payungku ketinggalan!'",
+    "incoming_ruby": "やばい、<ruby>傘<rt>かさ</rt></ruby>（<ruby>財布<rt>さいふ</rt></ruby>）<ruby>忘<rt>わす</rt></ruby>れちゃった！",
+    "incoming_id": "Gawat, payung / dompetku ketinggalan!",
+    "responses": [
+      {
+        "intent_id": "Pakai punyaku dulu aja! (Santai)",
+        "register": "casual",
+        "ruby": "<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>だよ！<ruby>私<rt>わたし</rt></ruby>の<ruby>使<rt>つか</rt></ruby>って（<ruby>貸<rt>か</rt></ruby>すよ）！",
+        "note_id": "Langsung menawarkan bantuan."
+      },
+      {
+        "intent_id": "Ayo bareng payungan / saya talangi dulu",
+        "register": "teineigo",
+        "ruby": "<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>ですか？よかったら<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>入<rt>はい</rt></ruby>りましょうか？",
+        "note_id": "Sopan dan sigap membantu."
+      },
+      {
+        "intent_id": "Mencari solusi cepat",
+        "register": "casual",
+        "ruby": "さっきの<ruby>店<rt>みせ</rt></ruby>に<ruby>電話<rt>でんわ</rt></ruby>してみようか？",
+        "note_id": "Membantu tetap tenang."
+      }
+    ]
+  },
+  {
+    "id": "me-14",
+    "category": "maaf_empati",
+    "scene": "pujian_selamat",
+    "title_id": "Lawan bicara: 'Baju / potongan rambutmu keren!'",
+    "incoming_ruby": "その<ruby>服<rt>ふく</rt></ruby>（<ruby>髪型<rt>かみがた</rt></ruby>）、すごく<ruby>似合<rt>にあ</rt></ruby>ってるね！",
+    "incoming_id": "Baju / gaya rambut itu cocok banget sama kamu!",
+    "responses": [
+      {
+        "intent_id": "Makasih! Baru beli / potong kemarin nih! (Santai)",
+        "register": "casual",
+        "ruby": "えっ、ありがとう！<ruby>昨日<rt>きのう</rt></ruby><ruby>買<rt>か</rt></ruby>ったばっかりなんだ〜<ruby>嬉<rt>うれ</rt></ruby>しい！",
+        "note_id": "Menerima pujian dengan ceria."
+      },
+      {
+        "intent_id": "Terima kasih banyak, senang mendengarnya (Rekan)",
+        "register": "teineigo",
+        "ruby": "ありがとうございます！<ruby>気<rt>き</rt></ruby>づいていただけて<ruby>嬉<rt>うれ</rt></ruby>しいです。",
+        "note_id": "気づいていただけて = 'senang Anda menyadarinya'."
+      },
+      {
+        "intent_id": "Membalas pujian ringan",
+        "register": "casual",
+        "ruby": "ありがとう！○○のそのバッグもめっちゃかわいいね！",
+        "note_id": "Membangun keakraban."
+      }
+    ]
+  },
+  {
+    "id": "me-15",
+    "category": "maaf_empati",
+    "scene": "empati_sehat",
+    "title_id": "Lawan bicara: 'Jangan sungkan / santai aja ya'",
+    "incoming_ruby": "<ruby>遠慮<rt>えんりょ</rt></ruby>しないでね！",
+    "incoming_id": "Jangan sungkan ya!",
+    "responses": [
+      {
+        "intent_id": "Oke, makasih banyak ya! (Santai)",
+        "register": "casual",
+        "ruby": "ありがとう！じゃあお<ruby>言葉<rt>ことば</rt></ruby>に<ruby>甘<rt>あま</rt></ruby>えるね！",
+        "note_id": "お言葉に甘える = 'kalau begitu saya terima tawarannya ya'."
+      },
+      {
+        "intent_id": "Terima kasih atas kebaikannya (Rekan)",
+        "register": "teineigo",
+        "ruby": "ありがとうございます！では<ruby>遠慮<rt>えんりょ</rt></ruby>なくいただきます。",
+        "note_id": "遠慮なく = tanpa sungkan."
+      },
+      {
+        "intent_id": "Kepada atasan/tuan rumah",
+        "register": "keigo",
+        "ruby": "ありがとうございます。お<ruby>言葉<rt>ことば</rt></ruby>に<ruby>甘<rt>あま</rt></ruby>えさせていただきます。",
+        "note_id": "Sangat sopan."
+      }
+    ]
+  },
+  {
+    "id": "me-16",
+    "category": "maaf_empati",
+    "scene": "empati_sehat",
+    "title_id": "Lawan bicara: 'Terima kasih atas perhatiannya'",
+    "incoming_ruby": "いつもお<ruby>気遣<rt>きづか</rt></ruby>いありがとうございます。",
+    "incoming_id": "Terima kasih atas perhatian Anda selama ini.",
+    "responses": [
+      {
+        "intent_id": "Sama-sama, itu sudah seharusnya! (Rekan)",
+        "register": "teineigo",
+        "ruby": "いえいえ、とんでもないです！こちらこそいつもありがとうございます。",
+        "note_id": "Saling menghargai."
+      },
+      {
+        "intent_id": "Kepada klien/atasan (Keigo)",
+        "register": "keigo",
+        "ruby": "とんでもございません。<ruby>今後<rt>こんご</rt></ruby>ともどうぞよろしくお<ruby>願<rt>ねが</rt></ruby>いいたします。",
+        "note_id": "Elegan dan hangat."
+      },
+      {
+        "intent_id": "Ke teman dekat",
+        "register": "casual",
+        "ruby": "なんのなんの！また<ruby>何<rt>なに</rt></ruby>かあったら<ruby>言<rt>い</rt></ruby>ってね！",
+        "note_id": "なんのなんの = 'ah bukan apa-apa kok!'"
+      }
+    ]
+  }
+]

@@ -9,6 +9,7 @@ import { escapeHtml } from '../../core/furigana.js';
 import { getRandomFont, preloadAllRealFonts } from '../../core/fontManager.js';
 import { hankoSeal, icon } from '../../core/icons.js';
 import { playSfx } from '../../core/sfx.js';
+import { getComboAuraClass, spawnFloatPopup, spawnParticleBurst, triggerMicroShake } from './arenaVfx.js';
 
 function pickRandom(arr) {
   return arr[Math.floor(Math.random() * arr.length)];
@@ -131,6 +132,14 @@ export function createKanjiImpostorController({ lookalikes, store, onRender }) {
 
     state.status = 'compare';
     onRender();
+    const gridEl = document.getElementById('impostor-grid');
+    if (state.lastPickOk) {
+      spawnFloatPopup(gridEl, state.combo >= 3 ? `EXPOSED! COMBO x${state.combo}` : 'EXPOSED!', state.combo >= 3 ? 'crit' : 'score');
+      spawnParticleBurst(gridEl, '#2AB3A6', 14);
+    } else {
+      triggerMicroShake(document.getElementById('impostor-stage-card'));
+      spawnFloatPopup(gridEl, 'SALAH TERSANGKA!', 'miss');
+    }
   }
 
   function advanceRound() {
@@ -215,7 +224,7 @@ export function createKanjiImpostorController({ lookalikes, store, onRender }) {
     }
 
     return `
-      <div class="card" style="max-width: 720px; margin: 0 auto;">
+      <div id="impostor-stage-card" class="card ${getComboAuraClass(state.combo)}" style="max-width: 720px; margin: 0 auto;">
         <div class="flex items-center justify-between flex-wrap gap-2 mb-4">
           <div class="flex items-center gap-2 flex-wrap">
             <span class="badge badge-primary">Ronde ${state.round} (${state.gridSize}×${state.gridSize})</span>
@@ -235,8 +244,9 @@ export function createKanjiImpostorController({ lookalikes, store, onRender }) {
           state.status === 'compare'
             ? `<div class="callout ${state.lastPickOk ? 'success' : 'danger'} mb-4">
                  <div class="flex items-center justify-between flex-wrap gap-3">
-                   <div>
-                     <strong>${state.lastPickOk ? 'Tepat! Impostor Tertangkap.' : 'Keliru! Ini perbedaannya:'}</strong>
+                   <div class="flex items-center gap-2">
+                     ${state.lastPickOk ? '<span class="qa-stamp-slam">EXPOSED!</span>' : ''}
+                     <strong>${state.lastPickOk ? 'Impostor Tertangkap.' : 'Keliru! Ini perbedaannya:'}</strong>
                    </div>
                    <button id="btn-imp-next" class="btn btn-sm btn-primary">Ronde Berikutnya →</button>
                  </div>
@@ -268,10 +278,11 @@ export function createKanjiImpostorController({ lookalikes, store, onRender }) {
                </div>`
         }
 
-        <div
-          id="impostor-grid"
-          style="display: grid; grid-template-columns: repeat(${state.gridSize}, minmax(0, 1fr)); gap: ${state.gridSize >= 5 ? '8px' : '12px'}; max-width: 460px; margin: 0 auto;"
-        >
+        <div class="qa-spotlight-stage">
+          <div
+            id="impostor-grid"
+            style="display: grid; grid-template-columns: repeat(${state.gridSize}, minmax(0, 1fr)); gap: ${state.gridSize >= 5 ? '8px' : '12px'}; max-width: 460px; margin: 0 auto;"
+          >
           ${state.tiles
             .map((t, idx) => {
               let border = 'var(--color-border)';
@@ -292,6 +303,7 @@ export function createKanjiImpostorController({ lookalikes, store, onRender }) {
               `;
             })
             .join('')}
+          </div>
         </div>
       </div>
     `;

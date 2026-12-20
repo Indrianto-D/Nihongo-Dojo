@@ -316,8 +316,22 @@ export function createShodoRushEngine({
     ctx.restore();
 
     if (combo >= 3) {
+      // Dynamic Anime Speed-Lines Background during Combo Streak
       ctx.save();
-      ctx.strokeStyle = combo >= 5 ? 'rgba(217, 119, 6, 0.55)' : 'rgba(15, 118, 110, 0.45)';
+      const lineCount = combo >= 5 ? 24 : 14;
+      const tShift = performance.now() * 0.002;
+      ctx.strokeStyle = combo >= 5 ? 'rgba(200, 75, 49, 0.16)' : 'rgba(15, 118, 110, 0.14)';
+      ctx.lineWidth = combo >= 5 ? 1.8 : 1.2;
+      for (let i = 0; i < lineCount; i++) {
+        const ang = (Math.PI * 2 * i) / lineCount + Math.sin(tShift + i) * 0.02;
+        const rInner = Math.min(width, height) * 0.36;
+        const rOuter = Math.max(width, height) * 0.72;
+        ctx.beginPath();
+        ctx.moveTo(width / 2 + Math.cos(ang) * rInner, height / 2 + Math.sin(ang) * rInner);
+        ctx.lineTo(width / 2 + Math.cos(ang) * rOuter, height / 2 + Math.sin(ang) * rOuter);
+        ctx.stroke();
+      }
+      ctx.strokeStyle = combo >= 5 ? 'rgba(200, 75, 49, 0.55)' : 'rgba(15, 118, 110, 0.45)';
       ctx.lineWidth = 4;
       ctx.strokeRect(12, ROLLER_H + 2, width - 24, height - ROLLER_H * 2 - 4);
       ctx.restore();
@@ -405,6 +419,10 @@ export function createShodoRushEngine({
     ctx.save();
     ctx.lineCap = 'round';
     ctx.lineJoin = 'round';
+    if (combo >= 2) {
+      ctx.shadowColor = combo >= 5 ? 'rgba(200, 75, 49, 0.55)' : 'rgba(15, 118, 110, 0.45)';
+      ctx.shadowBlur = combo >= 5 ? 14 : 9;
+    }
     ctx.strokeStyle = '#111827';
     for (let i = 1; i < currentPts.length; i++) {
       const p0 = currentPts[i - 1];

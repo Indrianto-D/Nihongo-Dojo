@@ -16,8 +16,10 @@ import {
   nextFuriganaMode,
   renderSafeRuby
 } from './core/furigana.js';
-import { icon } from './core/icons.js';
+import { icon, svgFlameAnimated } from './core/icons.js';
 import { applyKanjiFont } from './core/fontManager.js';
+import { observeCustomSelects } from './core/customSelect.js';
+import { getLinguisticsSearchIndex } from './modules/curriculum/linguisticsLabTab.js';
 
 const TRACK_LABELS = {
   school: 'Sekolah Jepang (SD 1–6 & SMP/SMA)',
@@ -91,7 +93,6 @@ async function bootstrap() {
   const moduleRoot = document.getElementById('module-root');
   const btnToggleSidebar = document.getElementById('btn-toggle-sidebar');
   const trackSwitcher = document.getElementById('track-switcher');
-  const sidebarTrackValue = document.getElementById('sidebar-track-value');
   const btnFurigana = document.getElementById('btn-furigana-toggle');
   const furiganaLabel = document.getElementById('furigana-mode-label');
   const topbarLevelBadge = document.getElementById('topbar-level-badge');
@@ -103,11 +104,12 @@ async function bootstrap() {
   btnToggleSidebar.innerHTML = icon('sidebar', 18);
   document.getElementById('search-icon-slot').innerHTML = icon('search', 15);
   document.getElementById('furigana-icon-slot').innerHTML = icon('eye', 15);
-  document.getElementById('streak-icon-slot').innerHTML = icon('flame', 15);
+  document.getElementById('streak-icon-slot').innerHTML = svgFlameAnimated(16);
   document.getElementById('modal-search-icon').innerHTML = icon('search', 18);
 
-  // Enable click-to-reveal on <ruby> tags in hover mode
+  // Enable click-to-reveal on <ruby> tags in hover mode & auto-upgrade <select> to custom dropdowns
   bindRubyTapReveal();
+  observeCustomSelects(moduleRoot);
 
   // Router reference (assigned right after creation)
   let router;
@@ -233,18 +235,17 @@ async function bootstrap() {
     const enabled = router.getEnabledConfigs();
     const activeId = router.getCurrentModuleId();
     sidebarNav.innerHTML = enabled
-      .map((mod, idx) => `
+      .map((mod) => `
         <button
           class="nav-item ${mod.id === activeId ? 'active' : ''}"
           data-module-id="${mod.id}"
-          title="${escapeHtml(mod.title)} — ${escapeHtml(mod.subtitle || '')} (Alt+${idx + 1})"
+          title="${escapeHtml(mod.title)} — ${escapeHtml(mod.subtitle || '')}"
         >
           <span class="nav-item-icon">${icon(mod.icon, 18)}</span>
           <span class="nav-item-text">
             <span class="nav-item-title">${escapeHtml(mod.title)}</span>
             <span class="nav-item-sub">${escapeHtml(mod.subtitle || '')}</span>
           </span>
-          <span class="nav-item-shortcut"><kbd class="kbd">${idx + 1}</kbd></span>
         </button>
       `)
       .join('');
@@ -285,7 +286,6 @@ async function bootstrap() {
     document.querySelectorAll('[data-mobile-track]').forEach((btn) => {
       btn.classList.toggle('btn-primary', btn.dataset.mobileTrack === track);
     });
-    sidebarTrackValue.textContent = TRACK_LABELS[track] || TRACK_LABELS.jlpt;
 
     // Level, Daily XP & Streak
     const levelInfo = calculateLevelInfo(profile.xp);
@@ -492,6 +492,22 @@ async function bootstrap() {
             });
           }
         }
+        const lingIdx = getLinguisticsSearchIndex();
+        for (const entry of [...lingIdx.synonyms, ...lingIdx.pitch, ...lingIdx.counters]) {
+          if (items.length >= 14) break;
+          if (entry.hay.includes(q)) {
+            items.push({
+              type: 'Lab Linguistik',
+              badgeClass: 'badge-primary',
+              badgeText: 'Linguistik',
+              lead: `<span class="badge badge-primary" style="min-width: 34px; justify-content: center;">研</span>`,
+              title: entry.title,
+              meta: entry.meta,
+              moduleId: 'curriculum',
+              params: { mainTab: 'linguistics', lingSub: entry.sub }
+            });
+          }
+        }
       }
       if (items.length) groups.push({ label: 'Kurikulum & Lab Bahasa', items });
     }
@@ -530,6 +546,22 @@ async function bootstrap() {
             meta: `Slang / Kasual · ${s.safety_label}`,
             moduleId: 'kaiwa-dojo',
             params: { tab: 'slang', query: s.term }
+          });
+        }
+      }
+      for (const p of store.getState().savedPhrases || []) {
+        if (items.length >= 10) break;
+        const hay = `${p.ruby} ${p.meaningId || ''} ${p.source || ''}`.toLowerCase();
+        if (q && hay.includes(q)) {
+          items.push({
+            type: 'Frasa Tersimpan',
+            badgeClass: 'badge-primary',
+            badgeText: 'Frasa',
+            lead: `<span style="width: 32px; height: 28px; border-radius: 7px; background: var(--color-primary-tint); color: var(--color-primary); display: inline-flex; align-items: center; justify-content: center;">${icon('bookmark', 14)}</span>`,
+            title: p.ruby,
+            meta: `${p.meaningId || 'Frasa tersimpan'} · ${p.source || 'Lab Percakapan'}`,
+            moduleId: 'kaiwa-dojo',
+            params: { openSavedPhrases: true }
           });
         }
       }

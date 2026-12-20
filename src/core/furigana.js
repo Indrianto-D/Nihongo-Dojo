@@ -65,24 +65,44 @@ export function hasJapaneseVoice() {
 }
 
 /**
- * Subtle optional Web Speech API (ja-JP) pronunciation button helper.
+ * Subtle optional Web Speech API (ja-JP) pronunciation helper with speed & shadowing callback.
  * Never required; degrades gracefully if browser doesn't support SpeechSynthesis.
  */
-export function speakJapanese(text) {
-  if (typeof window === 'undefined' || !('speechSynthesis' in window)) return false;
+export function speakJapanese(text, opts = {}) {
+  const { rate = 0.92, onEnd = null, onError = null } = typeof opts === 'object' && opts !== null ? opts : {};
+  if (typeof window === 'undefined' || !('speechSynthesis' in window)) {
+    if (typeof onEnd === 'function') setTimeout(onEnd, 400);
+    return false;
+  }
   try {
     const clean = String(text || '').replace(/<rt>.*?<\/rt>/gi, '').replace(/<[^>]+>/g, '').trim();
-    if (!clean) return false;
+    if (!clean) {
+      if (typeof onEnd === 'function') setTimeout(onEnd, 200);
+      return false;
+    }
     window.speechSynthesis.cancel();
     const utter = new SpeechSynthesisUtterance(clean);
     utter.lang = 'ja-JP';
-    utter.rate = 0.92;
+    utter.rate = Math.max(0.5, Math.min(1.5, Number(rate) || 0.92));
     const voices = window.speechSynthesis.getVoices() || [];
     const jaVoice = voices.find((v) => String(v.lang || '').toLowerCase().startsWith('ja'));
     if (jaVoice) utter.voice = jaVoice;
+    let settled = false;
+    const finish = (cb) => {
+      if (settled) return;
+      settled = true;
+      if (typeof cb === 'function') cb();
+    };
+    if (typeof onEnd === 'function') {
+      utter.onend = () => finish(onEnd);
+      utter.onerror = () => finish(onError || onEnd);
+      // Fallback safeguard in case browser speech engine stalls without firing onend
+      setTimeout(() => finish(onEnd), Math.max(1800, clean.length * 260));
+    }
     window.speechSynthesis.speak(utter);
     return true;
   } catch {
+    if (typeof onEnd === 'function') setTimeout(onEnd, 300);
     return false;
   }
 }

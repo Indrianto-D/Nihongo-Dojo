@@ -464,6 +464,7 @@ export default {
       container.querySelector('#btn-copy-sync-code')?.addEventListener('click', async () => {
         try {
           const code = await store.encodeSyncCode();
+          store.markBackupDone();
           localState.syncCodeOutput = code;
           if (navigator.clipboard?.writeText) {
             await navigator.clipboard.writeText(code).catch(() => {});
@@ -490,6 +491,7 @@ export default {
 
       container.querySelector('#btn-export-json')?.addEventListener('click', () => {
         const jsonStr = store.exportJSON();
+        store.markBackupDone();
         const blob = new Blob([jsonStr], { type: 'application/json' });
         const url = URL.createObjectURL(blob);
         const a = document.createElement('a');

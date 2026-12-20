@@ -19,11 +19,22 @@ import {
 import { createShodoRushEngine } from './shodoRushCanvas.js';
 import { createKanjiDefenseEngine, DEFENSE_DIFFICULTIES } from './kanjiDefenseCanvas.js';
 import { createKanjiImpostorController } from './kanjiImpostor.js';
+import { createKanjiForgeController } from './kanjiForgeGame.js';
+import { createKonbiniShiftController } from './konbiniShiftGame.js';
+import { createShiritoriDuelController } from './shiritoriDuelGame.js';
+import { createParticleDetectiveController } from './particleDetectiveGame.js';
+import { getGameEmblemSvg } from './arenaArt.js';
+import { cleanupAllVfx, getComboAuraClass, injectArenaStyles, removeArenaStyles, spawnFloatPopup, spawnParticleBurst, triggerMicroShake } from './arenaVfx.js';
+import { playSfx } from '../../core/sfx.js';
 
 let activeTimerId = null;
 let shodoEngine = null;
 let defenseEngine = null;
 let impostorCtrl = null;
+let forgeCtrl = null;
+let konbiniCtrl = null;
+let shiritoriCtrl = null;
+let detectiveCtrl = null;
 let defenseKeyListener = null;
 let activeShortcutsRef = null;
 
@@ -53,15 +64,18 @@ function stopGames() {
     defenseEngine.destroy();
     defenseEngine = null;
   }
-  if (impostorCtrl) {
-    impostorCtrl.stop();
-  }
+  if (impostorCtrl) impostorCtrl.stop();
+  if (forgeCtrl) forgeCtrl.stop();
+  if (konbiniCtrl) konbiniCtrl.stop();
+  if (shiritoriCtrl) shiritoriCtrl.stop();
+  if (detectiveCtrl) detectiveCtrl.stop();
   stopDefenseKeyRedirect();
 }
 
 function stopAllLoops() {
   stopTimer();
   stopGames();
+  cleanupAllVfx();
 }
 
 function shuffle(arr) {
@@ -296,6 +310,7 @@ export default {
 
   async mount(container, appContext) {
     stopAllLoops();
+    injectArenaStyles();
     const { store, dataLoader, shortcuts, showToast, routeParams } = appContext;
     activeShortcutsRef = shortcuts;
     shortcuts.setPaused(false);
@@ -310,12 +325,20 @@ export default {
     const allKanji = kanjiPayload.items || [];
 
     const initialTrack = store.getState().preferences.activeTrack || 'jlpt';
-    const allowedTabs = ['arcade', 'mock', 'shodo', 'defense', 'impostor'];
-    const initialTab = routeParams?.tab && allowedTabs.includes(routeParams.tab) ? routeParams.tab : 'arcade';
+    const allowedTabs = ['hub', 'arcade', 'clinic', 'mock', 'shodo', 'defense', 'impostor', 'forge', 'konbini', 'shiritori', 'detective'];
+    const initialTab = routeParams?.tab && allowedTabs.includes(routeParams.tab) ? routeParams.tab : 'hub';
 
     const state = {
       tab: initialTab,
+      configModalGame: null, // null | 'arcade' | 'mock' | 'shodo' | 'defense' | 'forge' | 'shiritori'
       sfxEnabled: store.getState().preferences.sfxEnabled !== false,
+      forgeLevel: 'ALL',
+      shiritoriLevel: 'ALL',
+      clinicQuestions: [],
+      clinicIdx: 0,
+      clinicAnswered: null,
+      clinicCleared: 0,
+      clinicFinished: false,
 
       // Tab 1: Arcade
       arcadeType: 'mixed',
@@ -360,11 +383,21 @@ export default {
       defenseResult: null
     };
 
+    const returnToHub = () => {
+      stopAllLoops();
+      state.tab = 'hub';
+      render();
+    };
+
     impostorCtrl = createKanjiImpostorController({
       lookalikes: lookalikesList || [],
       store,
       onRender: () => render()
     });
+    forgeCtrl = createKanjiForgeController({ store, onRender: () => render(), onExit: returnToHub });
+    konbiniCtrl = createKonbiniShiftController({ store, onRender: () => render(), onExit: returnToHub });
+    shiritoriCtrl = createShiritoriDuelController({ store, shortcuts, onRender: () => render(), onExit: returnToHub });
+    detectiveCtrl = createParticleDetectiveController({ store, onRender: () => render(), onExit: returnToHub });
 
     function filterKanjiPool(filterKey) {
       if (filterKey === 'ALL') return allKanji;
@@ -462,16 +495,34 @@ export default {
         state.arcadeXp += xpGain;
         store.awardXp(xpGain, mult > 1 ? `Combo x${mult}!` : 'Quiz Benar');
         store.progressQuest('quiz_correct', 1);
+        playSfx(mult > 1 ? 'hanko' : 'chime', state.sfxEnabled);
       } else {
         state.arcadeCombo = 0;
         state.arcadeHearts = Math.max(0, state.arcadeHearts - 1);
+        playSfx('hit', state.sfxEnabled);
         state.arcadeMistakes.push({
           question: q,
           chosen: q.options[optIdx],
           correct: q.options[q.answerIndex]
         });
+        store.recordMistake({
+          sectionLabel: q.sectionLabel || 'Kuis Cepat',
+          promptHtml: q.promptHtml,
+          options: q.options,
+          answerIndex: q.answerIndex,
+          explanation: q.explanation
+        });
       }
       render();
+      const stageEl = container.querySelector('#arcade-stage-card');
+      if (isCorrect) {
+        const mult = getComboMultiplier(state.arcadeCombo);
+        spawnFloatPopup(stageEl, mult > 1 ? `COMBO x${mult}! +${8 * mult} XP` : '+8 XP', mult > 1 ? 'crit' : 'score');
+        spawnParticleBurst(stageEl, '#2AB3A6', 12);
+      } else {
+        triggerMicroShake(stageEl);
+        spawnFloatPopup(stageEl, 'MISS!', 'miss');
+      }
     }
 
     function nextArcadeQuestion() {
@@ -571,6 +622,14 @@ export default {
         if (state.mockAnswers[idx] === q.answerIndex) {
           correct += 1;
           if (secStats[q.section]) secStats[q.section].c += 1;
+        } else {
+          store.recordMistake({
+            sectionLabel: q.sectionLabel || `JLPT ${state.mockLevel}`,
+            promptHtml: q.promptHtml,
+            options: q.options,
+            answerIndex: q.answerIndex,
+            explanation: q.explanation
+          });
         }
       });
 
@@ -887,15 +946,19 @@ export default {
 
             <div class="flex flex-col gap-4">
               <div class="card card-compact">
-                <h2 class="card-title mb-3">Mekanik Kombo & Pintasan</h2>
+                <h2 class="card-title mb-3">Aturan Skor, Nyawa & Pintasan</h2>
                 <div class="flex flex-col gap-2 text-sm">
                   <div class="card-inset flex items-start gap-3">
                     <span style="color: var(--color-danger); margin-top: 2px;">${icon('heart', 17)}</span>
-                    <div><strong>3 Nyawa (HP):</strong> Jawaban salah mengurangi 1 hati.</div>
+                    <div><strong>3 Nyawa:</strong> Jawaban salah mengurangi 1 hati.</div>
                   </div>
                   <div class="card-inset flex items-start gap-3">
                     <span style="color: var(--color-amber); margin-top: 2px;">${icon('flame', 17)}</span>
-                    <div><strong>Combo Multiplier:</strong> 3x = <strong>x2</strong>, 5x = <strong>x3</strong>, 8x+ = <strong>x5 XP</strong>.</div>
+                    <div><strong>Pengali Kombo:</strong> 3x = <strong>x2</strong>, 5x = <strong>x3</strong>, 8x+ = <strong>x5 XP</strong>.</div>
+                  </div>
+                  <div class="card-inset flex items-center justify-between gap-2 text-xs text-muted">
+                    <span>Pintasan Keyboard</span>
+                    <span><kbd class="kbd">1–4</kbd> Jawab · <kbd class="kbd">Enter</kbd> / <kbd class="kbd">Space</kbd> Lanjut</span>
                   </div>
                 </div>
               </div>
@@ -976,7 +1039,7 @@ export default {
             </div>
           </div>
           <div class="progress-track mb-5"><div class="progress-fill" style="width: ${pct}%;"></div></div>
-          <div class="card">
+          <div id="arcade-stage-card" class="card ${getComboAuraClass(state.arcadeCombo)}">
             <div style="text-align: center; padding: 14px 10px 24px;">${q.promptHtml}</div>
             <div class="choice-grid">
               ${q.options
@@ -1275,7 +1338,7 @@ export default {
                 <span class="badge badge-amber">Skor Terbaik: ${high}</span>
               </div>
               <p class="text-sm text-muted mb-4">
-                Tulis Kanji langsung di atas gulungan kertas <em>Washi</em> (touchscreen, stylus, atau mouse) sesuai urutan & arah goresan KanjiVG. Akurasi ≥ 85% memberi bonus <strong>+3 detik</strong> dan stempel Hanko <strong>極</strong>!
+                Tulis Kanji langsung di atas gulungan kertas <em>Washi</em> sesuai urutan & arah goresan standar Jepang. Akurasi ≥ 85% memberi bonus <strong>+3 detik</strong> dan stempel Hanko <strong>極</strong>!
               </p>
 
               <div class="grid-2 mb-3" style="gap: 12px;">
@@ -1378,7 +1441,7 @@ export default {
 
           <aside class="card sticky-panel">
             <div class="text-xs font-bold text-muted mb-2">TARGET KANJI AKTIF</div>
-            <div id="shodo-kanji-info" class="card-inset mb-4">Memuat guratan KanjiVG…</div>
+            <div id="shodo-kanji-info" class="card-inset mb-4">Memuat urutan goresan…</div>
             <div class="callout info text-xs">
               <strong>Tips Touchscreen & Mouse:</strong> Ikuti titik merah berdenyut sebagai titik awal goresan. Goresan mulus dengan akurasi ≥ 85% menambah <strong>+3 detik</strong>!
             </div>
@@ -1516,47 +1579,485 @@ export default {
       `;
     }
 
+    function startMistakeClinic() {
+      const bank = store.getState().mistakeBank || [];
+      if (bank.length === 0) {
+        showToast('Bank kesalahan kosong! Semua soal sudah tuntas.');
+        state.tab = 'hub';
+        render();
+        return;
+      }
+      state.clinicQuestions = [...bank].slice(0, 12);
+      state.clinicIdx = 0;
+      state.clinicAnswered = null;
+      state.clinicCleared = 0;
+      state.clinicFinished = false;
+      state.tab = 'clinic';
+      render();
+    }
+
+    function renderClinic() {
+      if (state.clinicFinished || state.clinicQuestions.length === 0) {
+        return `
+          <div class="card" style="max-width: 640px; margin: 0 auto; text-align: center;">
+            <div class="flex justify-center mb-3">${hankoSeal('克服', 'lg')}</div>
+            <h2 class="page-title">Sesi Klinik Kesalahan Selesai</h2>
+            <p class="page-subtitle mb-4">${state.clinicCleared} dari ${state.clinicQuestions.length} soal berhasil diatasi dan dihapus dari daftar kelemahan.</p>
+            <div class="flex justify-center gap-2">
+              ${(store.getState().mistakeBank || []).length > 0 ? `<button id="btn-clinic-replay" class="btn btn-primary">Latih Sisa (${(store.getState().mistakeBank || []).length})</button>` : ''}
+              <button id="btn-clinic-exit" class="btn">Kembali ke Hub</button>
+            </div>
+          </div>
+        `;
+      }
+
+      const q = state.clinicQuestions[state.clinicIdx];
+      const pct = Math.round(((state.clinicIdx + (state.clinicAnswered !== null ? 1 : 0)) / state.clinicQuestions.length) * 100);
+      return `
+        <div style="max-width: 760px; margin: 0 auto;">
+          <div class="card card-compact mb-3 flex items-center justify-between flex-wrap gap-2">
+            <div class="flex items-center gap-2 text-xs">
+              <strong>Klinik Kesalahan (${state.clinicIdx + 1}/${state.clinicQuestions.length})</strong>
+              <span class="text-muted">${escapeHtml(q.sectionLabel)}</span>
+            </div>
+            <button id="btn-clinic-exit" class="btn btn-sm btn-ghost">Keluar</button>
+          </div>
+          <div class="progress-track mb-4"><div class="progress-fill" style="width: ${pct}%;"></div></div>
+          <div class="card">
+            <div style="text-align: center; padding: 12px 8px 20px;">${q.promptHtml}</div>
+            <div class="choice-grid">
+              ${q.options
+                .map((opt, idx) => {
+                  let cls = 'choice-btn';
+                  if (state.clinicAnswered !== null) {
+                    if (idx === q.answerIndex) cls += ' correct';
+                    else if (idx === state.clinicAnswered) cls += ' wrong';
+                  }
+                  return `
+                    <button class="${cls}" data-clinic-opt="${idx}" ${state.clinicAnswered !== null ? 'disabled' : ''}>
+                      <kbd class="kbd">${idx + 1}</kbd>
+                      <span class="jp" style="font-size: 16px; font-weight: 600;">${escapeHtml(opt)}</span>
+                    </button>
+                  `;
+                })
+                .join('')}
+            </div>
+            ${
+              state.clinicAnswered !== null
+                ? `<div class="mt-4">
+                     <div class="callout ${state.clinicAnswered === q.answerIndex ? 'success' : 'danger'}">
+                       <strong>${state.clinicAnswered === q.answerIndex ? 'Berhasil diatasi! Dihapus dari Bank Kesalahan.' : 'Masih keliru — tetap disimpan untuk diulang.'}</strong>
+                       ${escapeHtml(q.explanation)}
+                     </div>
+                     <div class="flex justify-end mt-3">
+                       <button id="btn-clinic-next" class="btn btn-primary">${state.clinicIdx + 1 >= state.clinicQuestions.length ? 'Lihat Ringkasan' : 'Soal Berikutnya →'}</button>
+                     </div>
+                   </div>`
+                : ''
+            }
+          </div>
+        </div>
+      `;
+    }
+
+    function renderGameHub() {
+      const hs = store.getState().highScores || {};
+      const mistakeCount = (store.getState().mistakeBank || []).length;
+      const games = [
+        {
+          id: 'forge',
+          title: 'Kanji Forge',
+          subtitle: 'Rakit 2–3 radikal di tungku tempa menjadi Kanji sesuai arti yang diminta.',
+          rank: hs.kanjiForge ? `TOP ${hs.kanjiForge}` : 'RADIKAL',
+          hasConfig: true
+        },
+        {
+          id: 'konbini',
+          title: 'Shift Konbini & Izakaya',
+          subtitle: 'Layani pelanggan sebelum kesabaran habis dengan register tepat (Keigo / Kasual / Slang).',
+          rank: hs.konbiniShift ? `TOP ${hs.konbiniShift}` : 'SIMULASI',
+          hasConfig: false
+        },
+        {
+          id: 'defense',
+          title: 'Typing Defense',
+          subtitle: 'Tembak jatuh meteor Kanji dengan mengetik bacaan Romaji → Kana sebelum menyentuh gerbang.',
+          rank: hs.kanjiDefense ? `TOP ${hs.kanjiDefense}` : `LV ${state.defenseFilter}`,
+          hasConfig: true
+        },
+        {
+          id: 'shiritori',
+          title: 'Shiritori Duel',
+          subtitle: 'Duel sambung kata bergaya VS melawan bot. Hati-hati akhiran 「ん」!',
+          rank: hs.shiritoriDuel ? `TOP ${hs.shiritoriDuel}` : 'VS BOT',
+          hasConfig: true
+        },
+        {
+          id: 'detective',
+          title: 'Detektif Partikel',
+          subtitle: 'Bedah papan bukti chat & email kerja untuk memperbaiki kesalahan partikel.',
+          rank: hs.particleDetective ? `TOP ${hs.particleDetective}` : 'ANALISIS',
+          hasConfig: false
+        },
+        {
+          id: 'shodo',
+          title: 'Shodō Rush',
+          subtitle: 'Duel kaligrafi cepat di gulungan washi dengan validasi urutan goresan & stempel Hanko.',
+          rank: hs.shodoRush ? `TOP ${hs.shodoRush}` : `${state.shodoDuration}D`,
+          hasConfig: true
+        },
+        {
+          id: 'impostor',
+          title: 'Kanji Impostor',
+          subtitle: 'Sorot barisan tersangka & tangkap 1 kanji penyusup di tengah kembarannya (3×3 → 5×5).',
+          rank: hs.kanjiImpostor ? `TOP ${hs.kanjiImpostor}` : 'OBSERVASI',
+          hasConfig: false
+        },
+        {
+          id: 'arcade',
+          title: 'Kuis Cepat',
+          subtitle: 'Campuran bacaan, arti, tata bahasa & register dengan 3 nyawa dan pengali kombo.',
+          rank: `${state.arcadeCount} SOAL`,
+          hasConfig: true
+        },
+        {
+          id: 'mock',
+          title: 'Simulasi Ujian JLPT',
+          subtitle: 'Moji-Goi, Bunpō ★, dan Dokkai dengan timer resmi serta evaluasi kelulusan.',
+          rank: `JLPT ${state.mockLevel}`,
+          hasConfig: true
+        }
+      ];
+
+      return `
+        ${
+          mistakeCount > 0
+            ? `<div class="card card-compact mb-4 flex items-center justify-between flex-wrap gap-3" style="border-left: 3px solid var(--color-hanko);">
+                 <div>
+                   <strong style="font-size: 14px;">Klinik Kesalahan · ${mistakeCount} soal menunggu diulang</strong>
+                   <div class="text-xs text-muted">Jawab benar sekali untuk menghapus soal dari daftar kelemahan Anda.</div>
+                 </div>
+                 <button class="btn btn-primary btn-sm" data-quick-play="clinic">Latih Ulang Kesalahan →</button>
+               </div>`
+            : ''
+        }
+        <div class="qa-hub-grid mb-4">
+          ${games
+            .map(
+              (g) => `
+              <div class="qa-game-card">
+                <div>
+                  <div class="qa-card-stage">
+                    ${getGameEmblemSvg(g.id)}
+                    <span class="qa-rank-pill">${escapeHtml(g.rank)}</span>
+                  </div>
+                  <h2 style="margin: 0; font-size: 15.5px; font-weight: 700; color: var(--color-text);">${escapeHtml(g.title)}</h2>
+                  <p class="text-xs text-muted mt-1 mb-3" style="line-height: 1.5;">${escapeHtml(g.subtitle)}</p>
+                </div>
+                <div class="flex items-center gap-2">
+                  <button class="btn btn-primary btn-sm" style="flex: 1;" data-quick-play="${g.id}">Main Cepat</button>
+                  ${g.hasConfig ? `<button class="btn btn-sm" data-open-config="${g.id}">Atur</button>` : ''}
+                </div>
+              </div>
+            `
+            )
+            .join('')}
+        </div>
+
+        <div class="grid-2" style="gap: 14px;">
+          <section class="card card-compact">
+            <h3 class="card-title mb-2">Pintasan Keyboard Arena</h3>
+            <div class="flex flex-wrap gap-3 text-xs text-muted">
+              <span><kbd class="kbd">1–4</kbd> Pilih opsi</span>
+              <span><kbd class="kbd">Enter</kbd> / <kbd class="kbd">Space</kbd> Soal berikutnya</span>
+              <span><kbd class="kbd">Esc</kbd> Jeda game</span>
+              <span><kbd class="kbd">←</kbd> <kbd class="kbd">→</kbd> Navigasi soal ujian</span>
+            </div>
+          </section>
+          <section class="card card-compact">
+            <h3 class="card-title mb-2">Riwayat Sesi Terakhir</h3>
+            ${renderRecentHistory()}
+          </section>
+        </div>
+
+        ${renderConfigModal()}
+      `;
+    }
+
+    function renderConfigModal() {
+      const g = state.configModalGame;
+      if (!g) return '';
+      let title = 'Pengaturan Permainan';
+      let fieldsHtml = '';
+
+      if (g === 'forge') {
+        title = 'Pengaturan Kanji Forge';
+        fieldsHtml = `
+          <div>
+            <label class="text-xs font-bold text-muted" for="cfg-forge-level">LEVEL JLPT</label>
+            <select id="cfg-forge-level" class="select mt-1">
+              <option value="ALL" ${state.forgeLevel === 'ALL' ? 'selected' : ''}>Semua Level (N5–N2)</option>
+              <option value="N5" ${state.forgeLevel === 'N5' ? 'selected' : ''}>JLPT N5</option>
+              <option value="N4" ${state.forgeLevel === 'N4' ? 'selected' : ''}>JLPT N4</option>
+              <option value="N3" ${state.forgeLevel === 'N3' ? 'selected' : ''}>JLPT N3</option>
+              <option value="N2" ${state.forgeLevel === 'N2' ? 'selected' : ''}>JLPT N2</option>
+            </select>
+          </div>
+        `;
+      } else if (g === 'shiritori') {
+        title = 'Pengaturan Shiritori Duel';
+        fieldsHtml = `
+          <div>
+            <label class="text-xs font-bold text-muted" for="cfg-shiri-level">LEVEL KOSAKATA BOT</label>
+            <select id="cfg-shiri-level" class="select mt-1">
+              <option value="ALL" ${state.shiritoriLevel === 'ALL' ? 'selected' : ''}>Semua Level (N5–N3)</option>
+              <option value="N5" ${state.shiritoriLevel === 'N5' ? 'selected' : ''}>JLPT N5 (Dasar)</option>
+              <option value="N4-N3" ${state.shiritoriLevel === 'N4-N3' ? 'selected' : ''}>JLPT N4–N3 (Menengah)</option>
+            </select>
+          </div>
+        `;
+      } else if (g === 'defense') {
+        title = 'Pengaturan Typing Defense';
+        fieldsHtml = `
+          <div class="grid-2" style="gap: 10px;">
+            <div>
+              <label class="text-xs font-bold text-muted" for="defense-filter">LEVEL KANJI</label>
+              <select id="defense-filter" class="select mt-1">${renderFilterOptions(state.defenseFilter)}</select>
+            </div>
+            <div>
+              <label class="text-xs font-bold text-muted" for="defense-difficulty">KESULITAN</label>
+              <select id="defense-difficulty" class="select mt-1">
+                ${Object.values(DEFENSE_DIFFICULTIES).map((d) => `<option value="${d.id}" ${state.defenseDifficulty === d.id ? 'selected' : ''}>${escapeHtml(d.label)} (${d.scoreMult}×)</option>`).join('')}
+              </select>
+            </div>
+          </div>
+          <label class="flex items-center gap-2 text-xs mt-2" style="cursor: pointer;">
+            <input id="defense-hint-mode" type="checkbox" ${state.defenseHintMode ? 'checked' : ''} />
+            <span>Tampilkan petunjuk bacaan saat lentera turun 50%</span>
+          </label>
+          <label class="flex items-center gap-2 text-xs mt-1" style="cursor: pointer;">
+            <input id="defense-random-font" type="checkbox" ${state.defenseRandomFont ? 'checked' : ''} />
+            <span>Mode Font Acak</span>
+          </label>
+        `;
+      } else if (g === 'shodo') {
+        title = 'Pengaturan Shodō Rush';
+        fieldsHtml = `
+          <div class="grid-2" style="gap: 10px;">
+            <div>
+              <label class="text-xs font-bold text-muted" for="shodo-filter">PAKET KANJI</label>
+              <select id="shodo-filter" class="select mt-1">${renderFilterOptions(state.shodoFilter)}</select>
+            </div>
+            <div>
+              <label class="text-xs font-bold text-muted" for="shodo-duration">DURASI</label>
+              <select id="shodo-duration" class="select mt-1">
+                <option value="45" ${state.shodoDuration === 45 ? 'selected' : ''}>45 Detik</option>
+                <option value="60" ${state.shodoDuration === 60 ? 'selected' : ''}>60 Detik</option>
+                <option value="90" ${state.shodoDuration === 90 ? 'selected' : ''}>90 Detik</option>
+              </select>
+            </div>
+          </div>
+          <label class="flex items-center gap-2 text-xs mt-2" style="cursor: pointer;">
+            <input id="cfg-shodo-blind" type="checkbox" ${state.shodoBlindMode ? 'checked' : ''} />
+            <span>Mode Tanpa Panduan (1.5× XP)</span>
+          </label>
+        `;
+      } else if (g === 'arcade') {
+        title = 'Pengaturan Kuis Cepat';
+        fieldsHtml = `
+          <div>
+            <label class="text-xs font-bold text-muted" for="arcade-type">JENIS SOAL</label>
+            <select id="arcade-type" class="select mt-1">
+              <option value="mixed" ${state.arcadeType === 'mixed' ? 'selected' : ''}>Campuran</option>
+              <option value="reading" ${state.arcadeType === 'reading' ? 'selected' : ''}>Bacaan Kanji</option>
+              <option value="meaning" ${state.arcadeType === 'meaning' ? 'selected' : ''}>Arti Kanji</option>
+              <option value="grammar" ${state.arcadeType === 'grammar' ? 'selected' : ''}>Tata Bahasa</option>
+              <option value="register" ${state.arcadeType === 'register' ? 'selected' : ''}>Register Kesopanan</option>
+            </select>
+          </div>
+          <div class="grid-2 mt-2" style="gap: 10px;">
+            <div>
+              <label class="text-xs font-bold text-muted" for="arcade-filter">LEVEL</label>
+              <select id="arcade-filter" class="select mt-1">${renderFilterOptions(state.arcadeFilter)}</select>
+            </div>
+            <div>
+              <label class="text-xs font-bold text-muted" for="arcade-count">JUMLAH SOAL</label>
+              <select id="arcade-count" class="select mt-1">
+                <option value="8" ${state.arcadeCount === 8 ? 'selected' : ''}>8 Soal</option>
+                <option value="10" ${state.arcadeCount === 10 ? 'selected' : ''}>10 Soal</option>
+                <option value="15" ${state.arcadeCount === 15 ? 'selected' : ''}>15 Soal</option>
+              </select>
+            </div>
+          </div>
+          <label class="flex items-center gap-2 text-xs mt-2" style="cursor: pointer;">
+            <input id="arcade-random-font" type="checkbox" ${state.arcadeRandomFont ? 'checked' : ''} />
+            <span>Mode Font Acak</span>
+          </label>
+        `;
+      } else if (g === 'mock') {
+        title = 'Pengaturan Simulasi JLPT';
+        fieldsHtml = `
+          <div class="grid-2" style="gap: 10px;">
+            <div>
+              <label class="text-xs font-bold text-muted" for="cfg-mock-level">LEVEL JLPT</label>
+              <select id="cfg-mock-level" class="select mt-1">
+                ${['N5', 'N4', 'N3', 'N2', 'N1'].map((l) => `<option value="${l}" ${state.mockLevel === l ? 'selected' : ''}>JLPT ${l}</option>`).join('')}
+              </select>
+            </div>
+            <div>
+              <label class="text-xs font-bold text-muted" for="cfg-mock-preset">JUMLAH SOAL</label>
+              <select id="cfg-mock-preset" class="select mt-1">
+                ${EXAM_PRESETS.map((p) => `<option value="${p.id}" ${state.mockPresetId === p.id ? 'selected' : ''}>${escapeHtml(p.label)} (${p.total} soal)</option>`).join('')}
+              </select>
+            </div>
+          </div>
+        `;
+      }
+
+      return `
+        <div id="arena-cfg-backdrop" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="${escapeHtml(title)}">
+          <div class="modal-dialog" style="max-width: 480px; padding: 20px 22px;">
+            <div class="flex items-center justify-between mb-3">
+              <h3 class="card-title" style="font-size: 16px;">${escapeHtml(title)}</h3>
+              <button id="btn-close-cfg" class="btn btn-ghost btn-icon">${icon('x', 16)}</button>
+            </div>
+            <div class="flex flex-col gap-2 mb-4">${fieldsHtml}</div>
+            <div class="flex justify-end gap-2">
+              <button id="btn-cancel-cfg" class="btn btn-sm">Tutup</button>
+              <button id="btn-launch-cfg" class="btn btn-primary btn-sm" data-quick-play="${escapeHtml(g)}">Mulai Permainan →</button>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function launchGame(gameId) {
+      state.configModalGame = null;
+      stopAllLoops();
+      state.tab = gameId;
+      if (gameId === 'clinic') {
+        startMistakeClinic();
+        return;
+      }
+      if (gameId === 'forge') {
+        forgeCtrl.start(state.forgeLevel);
+        return;
+      }
+      if (gameId === 'konbini') {
+        konbiniCtrl.start();
+        return;
+      }
+      if (gameId === 'shiritori') {
+        shiritoriCtrl.start(state.shiritoriLevel);
+        return;
+      }
+      if (gameId === 'detective') {
+        detectiveCtrl.start();
+        return;
+      }
+      if (gameId === 'defense') {
+        startKanjiDefense();
+        return;
+      }
+      if (gameId === 'shodo') {
+        startShodoRush();
+        return;
+      }
+      if (gameId === 'arcade') {
+        startArcade();
+        return;
+      }
+      if (gameId === 'mock') {
+        startMockExam();
+        return;
+      }
+      render();
+    }
+
     function render() {
       let bodyHtml = '';
-      if (state.tab === 'arcade') bodyHtml = renderArcade();
+      if (state.tab === 'hub') bodyHtml = renderGameHub();
+      else if (state.tab === 'clinic') bodyHtml = renderClinic();
+      else if (state.tab === 'arcade') bodyHtml = renderArcade();
       else if (state.tab === 'mock') bodyHtml = renderMockExam();
       else if (state.tab === 'shodo') bodyHtml = renderShodoRush();
       else if (state.tab === 'defense') bodyHtml = renderKanjiDefense();
+      else if (state.tab === 'forge') bodyHtml = forgeCtrl.renderHtml();
+      else if (state.tab === 'konbini') bodyHtml = konbiniCtrl.renderHtml();
+      else if (state.tab === 'shiritori') bodyHtml = shiritoriCtrl.renderHtml();
+      else if (state.tab === 'detective') bodyHtml = detectiveCtrl.renderHtml();
       else bodyHtml = impostorCtrl.renderHtml();
 
       container.innerHTML = `
-        <div class="page-header">
+        <div class="page-header" style="margin-bottom: 14px;">
           <div>
-            <h1 class="page-title">Arena & Games</h1>
-            <p class="page-subtitle">Kuis Arcade, Ujian JLPT (15/35/60 soal), Shodō Rush, Kanji Defense, dan Kanji Impostor.</p>
+            <h1 class="page-title">Arena & Games <span class="jp-serif" style="font-size: 16px; color: var(--color-primary); font-weight: 600; margin-left: 6px;">道場試合</span></h1>
           </div>
           <div class="page-actions">
-            <div class="tabs">
-              <button class="tab-btn ${state.tab === 'arcade' ? 'active' : ''}" data-quiz-tab="arcade">${icon('zap', 15)} Kuis Arcade</button>
-              <button class="tab-btn ${state.tab === 'mock' ? 'active' : ''}" data-quiz-tab="mock">${icon('clock', 15)} Ujian JLPT</button>
-              <button class="tab-btn ${state.tab === 'shodo' ? 'active' : ''}" data-quiz-tab="shodo">${icon('pen', 15)} Shodō Rush</button>
-              <button class="tab-btn ${state.tab === 'defense' ? 'active' : ''}" data-quiz-tab="defense">${icon('shield', 15)} Kanji Defense</button>
-              <button class="tab-btn ${state.tab === 'impostor' ? 'active' : ''}" data-quiz-tab="impostor">${icon('search', 15)} Kanji Impostor</button>
-            </div>
+            ${
+              state.tab !== 'hub'
+                ? `<button id="btn-back-hub" class="btn btn-sm">← Kembali ke Hub Permainan</button>`
+                : ''
+            }
           </div>
         </div>
         <div id="quiz-body">${bodyHtml}</div>
       `;
 
-      // Tab switcher (always stops active timers & RAF game loops cleanly!)
-      container.querySelectorAll('[data-quiz-tab]').forEach((btn) => {
+      container.querySelector('#btn-back-hub')?.addEventListener('click', returnToHub);
+
+      // Hub Quick Play & Config Modal bindings
+      container.querySelectorAll('[data-quick-play]').forEach((btn) => {
+        btn.addEventListener('click', () => launchGame(btn.dataset.quickPlay));
+      });
+      container.querySelectorAll('[data-open-config]').forEach((btn) => {
         btn.addEventListener('click', () => {
-          const nextTab = btn.dataset.quizTab;
-          if (nextTab !== state.tab) {
-            stopAllLoops();
-            if (state.mockStatus === 'exam') state.mockStatus = 'setup';
-            if (state.shodoStatus === 'playing') state.shodoStatus = 'setup';
-            if (state.defenseStatus === 'playing') state.defenseStatus = 'setup';
-            state.tab = nextTab;
-            render();
-          }
+          state.configModalGame = btn.dataset.openConfig;
+          render();
         });
       });
+      container.querySelector('#btn-close-cfg')?.addEventListener('click', () => { state.configModalGame = null; render(); });
+      container.querySelector('#btn-cancel-cfg')?.addEventListener('click', () => { state.configModalGame = null; render(); });
+      container.querySelector('#arena-cfg-backdrop')?.addEventListener('click', (e) => {
+        if (e.target.id === 'arena-cfg-backdrop') { state.configModalGame = null; render(); }
+      });
+      container.querySelector('#cfg-forge-level')?.addEventListener('change', (e) => (state.forgeLevel = e.target.value));
+      container.querySelector('#cfg-shiri-level')?.addEventListener('change', (e) => (state.shiritoriLevel = e.target.value));
+      container.querySelector('#cfg-shodo-blind')?.addEventListener('change', (e) => (state.shodoBlindMode = e.target.checked));
+      container.querySelector('#cfg-mock-level')?.addEventListener('change', (e) => (state.mockLevel = e.target.value));
+      container.querySelector('#cfg-mock-preset')?.addEventListener('change', (e) => (state.mockPresetId = e.target.value));
+
+      // Clinic bindings
+      container.querySelector('#btn-clinic-exit')?.addEventListener('click', returnToHub);
+      container.querySelector('#btn-clinic-replay')?.addEventListener('click', startMistakeClinic);
+      container.querySelectorAll('[data-clinic-opt]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          if (state.clinicAnswered !== null) return;
+          const idx = Number(btn.dataset.clinicOpt);
+          const q = state.clinicQuestions[state.clinicIdx];
+          state.clinicAnswered = idx;
+          if (q && idx === q.answerIndex) {
+            state.clinicCleared += 1;
+            store.resolveMistake(q.id);
+            store.awardXp(10, 'Klinik Kesalahan');
+          }
+          render();
+        });
+      });
+      container.querySelector('#btn-clinic-next')?.addEventListener('click', () => {
+        if (state.clinicIdx + 1 >= state.clinicQuestions.length) state.clinicFinished = true;
+        else {
+          state.clinicIdx += 1;
+          state.clinicAnswered = null;
+        }
+        render();
+      });
+
+      // Active game controller bindings
+      if (state.tab === 'forge') forgeCtrl.bind(container);
+      if (state.tab === 'konbini') konbiniCtrl.bind(container);
+      if (state.tab === 'shiritori') shiritoriCtrl.bind(container);
+      if (state.tab === 'detective') detectiveCtrl.bind(container);
 
       // Shared SFX button
       container.querySelector('#btn-toggle-sfx')?.addEventListener('click', toggleSfx);
@@ -1645,11 +2146,16 @@ export default {
       }
     }
 
-    render();
+    if (routeParams?.quickStart && state.tab !== 'hub') {
+      launchGame(state.tab);
+    } else {
+      render();
+    }
   },
 
   unmount() {
     stopAllLoops();
+    removeArenaStyles();
   },
 
   getSummaryStats(store) {

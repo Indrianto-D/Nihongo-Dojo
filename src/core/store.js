@@ -83,11 +83,16 @@ export function getDefaultState() {
       dailyNewCardCap: 15,
       vacationMode: false,
       onboardingDismissed: false,
+      lastBackupAt: null,
+      backupReminderDismissedAt: null,
       enabledModules: ['dashboard', 'curriculum', 'kanji-dojo', 'kanji-writing', 'kaiwa-dojo', 'quiz-arena', 'settings'],
       geminiApiKey: ''
     },
     srs: {},
     mnemonics: {},
+    savedPhrases: [],
+    mistakeBank: [],
+    customKaiwaCards: [],
     dailyNewTracker: { date: null, count: 0 },
     completedGrammar: [],
     completedScenarios: [],
@@ -121,6 +126,9 @@ function normalizeState(raw) {
     },
     srs: raw.srs && typeof raw.srs === 'object' ? { ...raw.srs } : {},
     mnemonics: raw.mnemonics && typeof raw.mnemonics === 'object' ? { ...raw.mnemonics } : {},
+    savedPhrases: Array.isArray(raw.savedPhrases) ? raw.savedPhrases.slice(-100) : [],
+    mistakeBank: Array.isArray(raw.mistakeBank) ? raw.mistakeBank.slice(0, 30) : [],
+    customKaiwaCards: Array.isArray(raw.customKaiwaCards) ? raw.customKaiwaCards.slice(-60) : [],
     dailyNewTracker: raw.dailyNewTracker && typeof raw.dailyNewTracker === 'object' ? { ...raw.dailyNewTracker } : { date: null, count: 0 },
     completedGrammar: Array.isArray(raw.completedGrammar) ? [...new Set(raw.completedGrammar)] : [],
     completedScenarios: Array.isArray(raw.completedScenarios) ? [...new Set(raw.completedScenarios)] : [],
@@ -223,12 +231,24 @@ function smartMergeStates(localState, incomingRaw) {
   merged.completedGrammar = [...new Set([...(merged.completedGrammar || []), ...(incoming.completedGrammar || [])])];
   merged.completedScenarios = [...new Set([...(merged.completedScenarios || []), ...(incoming.completedScenarios || [])])];
 
-  // 3. Merge mnemonics (non-empty wins)
+  // 3. Merge mnemonics (non-empty wins) & savedPhrases (dedupe by ruby)
   const nextMnemonics = { ...(merged.mnemonics || {}) };
   for (const [ch, note] of Object.entries(incoming.mnemonics || {})) {
     if (String(note || '').trim()) nextMnemonics[ch] = String(note);
   }
   merged.mnemonics = nextMnemonics;
+
+  const phraseMap = new Map();
+  for (const p of [...(merged.savedPhrases || []), ...(incoming.savedPhrases || [])]) {
+    if (p && p.ruby) phraseMap.set(p.ruby, p);
+  }
+  merged.savedPhrases = [...phraseMap.values()].slice(-100);
+
+  const customMap = new Map();
+  for (const c of [...(merged.customKaiwaCards || []), ...(incoming.customKaiwaCards || [])]) {
+    if (c && c.id) customMap.set(c.id, c);
+  }
+  merged.customKaiwaCards = [...customMap.values()].slice(-60);
 
   // 4. Merge SRS cards keeping latest lastReviewedAt (or higher repetitions)
   const nextSrs = { ...(merged.srs || {}) };
@@ -518,6 +538,86 @@ export function createStore(eventBus) {
     notify();
   }
 
+  function savePhrase({ ruby, meaningId = '', source = 'Lab Percakapan' }) {
+    const cleanRuby = String(ruby || '').trim();
+    if (!cleanRuby) return false;
+    if (!Array.isArray(state.savedPhrases)) state.savedPhrases = [];
+    if (state.savedPhrases.some((p) => p.ruby === cleanRuby)) return false;
+    state.savedPhrases.unshift({
+      id: `phr-${Date.now()}-${Math.random().toString(36).slice(2, 6)}`,
+      ruby: cleanRuby,
+      meaningId: String(meaningId || '').trim(),
+      source: String(source || 'Lab Percakapan'),
+      savedAt: Date.now()
+    });
+    state.savedPhrases = state.savedPhrases.slice(0, 100);
+    notify();
+    eventBus?.emit('toast', { type: 'success', message: 'Frasa disimpan ke Catatan Percakapan!' });
+    return true;
+  }
+
+  function removeSavedPhrase(id) {
+    if (!Array.isArray(state.savedPhrases)) return;
+    state.savedPhrases = state.savedPhrases.filter((p) => p.id !== id);
+    notify();
+  }
+
+  function recordMistake({ promptHtml, options, answerIndex, explanation, sectionLabel = 'Kuis' }) {
+    if (!promptHtml || !Array.isArray(options) || options.length < 2) return;
+    if (!Array.isArray(state.mistakeBank)) state.mistakeBank = [];
+    const sig = `${sectionLabel}|${options[answerIndex] || ''}|${String(explanation || '').slice(0, 48)}`;
+    const existingIdx = state.mistakeBank.findIndex((m) => m.sig === sig);
+    const entry = {
+      id: `mst-${Date.now()}-${Math.random().toString(36).slice(2, 6)}`,
+      sig,
+      sectionLabel,
+      promptHtml,
+      options,
+      answerIndex,
+      explanation: explanation || '',
+      count: existingIdx >= 0 ? (state.mistakeBank[existingIdx].count || 1) + 1 : 1,
+      updatedAt: Date.now()
+    };
+    if (existingIdx >= 0) state.mistakeBank.splice(existingIdx, 1);
+    state.mistakeBank.unshift(entry);
+    state.mistakeBank = state.mistakeBank.slice(0, 30);
+    notify();
+  }
+
+  function resolveMistake(id) {
+    if (!Array.isArray(state.mistakeBank)) return;
+    state.mistakeBank = state.mistakeBank.filter((m) => m.id !== id);
+    notify();
+  }
+
+  function markBackupDone() {
+    state.preferences.lastBackupAt = Date.now();
+    notify();
+  }
+
+  function addCustomKaiwaCard(card) {
+    if (!card || !card.title_id) return false;
+    if (!Array.isArray(state.customKaiwaCards)) state.customKaiwaCards = [];
+    const entry = {
+      ...card,
+      id: card.id || `custom-${Date.now()}-${Math.random().toString(36).slice(2, 6)}`,
+      category: 'custom',
+      scene: card.scene || 'meja_chat',
+      savedAt: Date.now()
+    };
+    state.customKaiwaCards.unshift(entry);
+    state.customKaiwaCards = state.customKaiwaCards.slice(0, 60);
+    notify();
+    eventBus?.emit('toast', { type: 'success', message: 'Kartu percakapan AI disimpan ke Katalog Pribadi!' });
+    return entry;
+  }
+
+  function removeCustomKaiwaCard(id) {
+    if (!Array.isArray(state.customKaiwaCards)) return;
+    state.customKaiwaCards = state.customKaiwaCards.filter((c) => c.id !== id);
+    notify();
+  }
+
   function exportJSON() {
     const safeCopy = JSON.parse(JSON.stringify(state));
     if (safeCopy.preferences) safeCopy.preferences.geminiApiKey = '';
@@ -607,6 +707,13 @@ export function createStore(eventBus) {
     recordTypingProgress,
     recordAssessment,
     setMonthlyPlan,
+    savePhrase,
+    removeSavedPhrase,
+    recordMistake,
+    resolveMistake,
+    markBackupDone,
+    addCustomKaiwaCard,
+    removeCustomKaiwaCard,
     exportJSON,
     importJSON,
     encodeSyncCode,

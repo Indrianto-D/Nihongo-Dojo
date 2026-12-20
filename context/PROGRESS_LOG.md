@@ -119,3 +119,37 @@
 - **Centered Crosshair (`src/modules/kanji-writing/index.js`):** Updated `cssSize` dynamically inside `ResizeObserver` alongside `ctx.setTransform` so the dashed crosshair stays centered at `50%` across desktop & mobile (`276×276` verified).
 - **Full 2,136 Jōyō Kanji Picker (`src/modules/kanji-writing/index.js`):** Added `#write-kanji-filter` (25 Offline Core, All 2,136 Jōyō, JLPT N5–N1, SD 1–6, SMP–SMA, Business), `#write-kanji-search`, and 25-tile pagination (`86` pages total), dynamically loading KanjiVG stroke SVGs (tested `桜` → `0685c.svg` 10 strokes, HTTP 200).
 - **Kanji Defense Progressive Difficulty (`src/modules/quiz-arena/kanjiDefenseCanvas.js` & `index.js`):** Added 5 selectable levels (`Easy (Pemula) 1×` through `Extremely Hard (Oni) 4×`), tiered Boss Scrolls (`日本/先生/会社` on Easy, `確認/会議` on Normal, 3–4 kanji compounds on Hard+), and progressive speed & live score escalation multiplier over survival time/Wave. Verified at `1440×900` & `390×844` with `0` console errors.
+
+### Post-Wave 5 UX Upgrade — Mobile Bottom-Sheet Kanji Inspector & Trik Menghafal
+- **Mobile Bottom-Sheet Inspector (`src/styles/layout.css`, `src/modules/kanji-dojo/index.js`):** On viewports `<= 1080px`, the Kanji Inspector no longer sits at the bottom of the 96-tile grid; tapping any kanji tile opens a slide-up bottom sheet with sticky `← Sblm`, `Brkt →`, and `Tutup ✕` controls (plus backdrop-tap close). Desktop `> 1080px` retains the 2-column split-pane.
+- **Trik Menghafal & Pola Kanji (`data/kanji_mnemonics.json`, `src/core/dataLoader.js`, `src/modules/kanji-dojo/index.js`):** Added 104 curated Indonesian visual memory tricks with formation badges (`Piktograf`, `Ideograf`, `Gabungan Bagian`) and component breakdowns (`亻 + 木 = 休`), plus automatic structural/contextual cues for the remaining 2,000+ Jōyō Kanji, shown in both the Inspector and SRS Flashcard back.
+- **Verification:** Passed at `390×844` and `1440×900` (`0` console errors, `0` failed HTTP requests, `0` horizontal overflow).
+
+
+## Phases 23–24 Checkpoint — Lab Percakapan (Paket A + Paket B)
+- **Completed:** `T23.1`–`T23.4` (Paket A Quick Wins) & `T24.1`–`T24.3` (Paket B High-Impact Upgrades).
+- **Files Touched:**
+  - `src/modules/kaiwa-dojo/index.js`: Rendered `betterRuby` in AI Roleplay feedback; added `ja-JP` audio buttons across Slang/Contractions/Fillers/AI; added Textbook vs Real-Life side-by-side Contraction view; wired Hide-Translation toggle + 1-click Peek & Blind Register (Tanpa Spoiler) mode; added Active Recall blur/reveal + category filters + mobile 3-tab column switcher in `Spektrum 3-Level`; moved Mobile Scenario Picker into slide-up Bottom-Sheet drawer with Dialogue Stage placed on top (`<= 1080px`); added Visual *Uchi–Soto* relationship card + Multi-Turn 2-Giliran engine; upgraded AI Roleplay with 3 contextual Reply Hint Chips, live Romaji→Kana helper (`romajiIme.js`), 1-click `+ Simpan Frasa` + Saved Phrases drawer, and Post-Session Debrief.
+  - `data/biz_scenarios.json`: Added `uchi_soto` relationship metadata to all 20 business scenarios + `follow_up` Turn 2 multi-turn branches to 6 flagship scenarios (`python -m json.tool` valid).
+  - `src/core/store.js`: Added `savedPhrases` persistence (`savePhrase`, `removeSavedPhrase`) with Smart Merge deduplication & Export/Import support.
+  - `src/core/icons.js`: Added `bookmark`, `award`, and `menu` SVG icons.
+  - `src/styles/layout.css` & `sw.js`: Added Active Recall blur, mobile 3-tab Spectrum & Mobile Scenario Drawer rules; bumped Service Worker cache to `nihongo-dojo-cache-v4` with `cache: 'no-cache'` on Network-First requests.
+- **Verification:** Dual-viewport Browser Agent gates (`1440×900` & `390×844`) passed 100% — `0` console errors, `0` failed network requests, zero horizontal overflow (`390px`), multi-turn 2-giliran, saved phrases, Reply Chips, live Romaji→Kana preview, and AI Debrief all verified.
+
+
+## Phase 25 Checkpoint — Lab Percakapan Hybrid 3-Layer, Click-to-Inspect & SVG Illustrations
+- **Completed:** `T25.1`–`T25.5` (ALL `[x]`).
+- **Files Touched:**
+  - `data/kaiwa/manifest.json` + 5 lazy-loaded packs (`pamit_salam.json`, `kantor_horenso.json`, `chat_email.json`, `makan_nongkrong.json`, `maaf_empati.json` — 80 curated Call-and-Response situations, ~22 KB/pack, all validated via `python -m json.tool`).
+  - `src/core/kaiwaIllustrations.js`: 10 bespoke Neo-Washi inline SVG scene illustrations (~10 KB total, 100% offline).
+  - `src/core/dataLoader.js` & `src/core/store.js`: Added lazy pack loader (`loadKaiwaManifest`, `loadKaiwaPack`) and `customKaiwaCards` persistence (`addCustomKaiwaCard`, `removeCustomKaiwaCard` + Smart Merge).
+  - `src/modules/kaiwa-dojo/index.js` & `src/styles/layout.css`: Redesigned *Cara Membalas*, *Spektrum*, and *Slang & Kontraksi* into Click-to-Inspect Master–Detail (Desktop sticky pane / Mobile slide-up Bottom-Sheet); added Layer 2 Tatoeba Live Search and Layer 3 BYOK Gemini Custom Card Generator (`0 KB` repo bloat); bumped `sw.js` to `nihongo-dojo-cache-v5`.
+- **Verification (`T25.5`):** Desktop (`1440×900`) & Mobile (`390×844`) passed 100% — `0` console errors, `0` failed network requests, `0` mobile overflow (`390px`), lazy pack load (`chat_email.json` HTTP 200), SVG banners, and mobile bottom-sheet open/close verified.
+
+## Phase 26 — Retention Loop, Weakness Clinic, Numbers/Date Drill & Linguistics Active Recall (2026-12-20)
+- **T26.1 (Flashcard Frasa Tersimpan):** Added active-recall flashcard review inside `kaiwa-dojo` `Frasa` drawer (+6 XP per remembered phrase, audio playback, re-queue on "Ulangi Lagi").
+- **T26.2 (Bank Kesalahan / Klinik Kesalahan):** Added `mistakeBank` (max 30, deduplicated, auto-resolve on correct replay) in `src/core/store.js`, integrated mistake capture & Klinik Kesalahan replay in `src/modules/quiz-arena/index.js`, and added quick-launch Klinik Kelemahan banner on `dashboard`.
+- **T26.3 (Studio Tulis ↔ SRS & Leech):** Added `Kanji SRS Saya` and `Sering Salah / Leech` filters in `src/modules/kanji-writing/index.js`.
+- **T26.4 (Angka Besar/Tanggal/Harga & Uji Kilat Lab Linguistik):** Added 4th sub-tab `Angka, ¥ & Tanggal` (4-digit 万/億 Yen converter + irregular dates 1–24) and `Uji Kilat 5 Soal` active-recall quiz in `src/modules/curriculum/linguisticsLabTab.js`.
+- **T26.5 (Ctrl+K & Backup Reminder):** Indexed Lab Linguistik & Saved Phrases in `src/main.js` Quick Search; added `lastBackupAt` tracking in `store.js`/`settings` + gentle 7-day backup reminder on `dashboard`.
+- **T26.6 [GATE]:** Bumped `sw.js` to `nihongo-dojo-cache-v6`. Verified all 6 checks on `http://127.0.0.1:8088/` at `1280×800` — **0 console errors, 0 local 404s across 50 requests**.

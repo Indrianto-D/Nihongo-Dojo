@@ -1,0 +1,450 @@
+[
+  {
+    "id": "kh-01",
+    "category": "kantor_horenso",
+    "scene": "rapat_kantor",
+    "title_id": "Lawan bicara: 'Ada waktu sebentar?'",
+    "incoming_ruby": "<ruby>今<rt>いま</rt></ruby>、ちょっといい？ / お<ruby>時間<rt>じかん</rt></ruby>よろしいでしょうか？",
+    "incoming_id": "Sekarang ada waktu sebentar?",
+    "responses": [
+      {
+        "intent_id": "Boleh, ada apa? (Santai)",
+        "register": "casual",
+        "ruby": "うん、いいよ！どうしたの？",
+        "note_id": "Santai untuk rekan sebaya."
+      },
+      {
+        "intent_id": "Ya, silakan! Ada yang bisa dibantu? (Rekan)",
+        "register": "teineigo",
+        "ruby": "はい、<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>ですよ！どうされましたか？",
+        "note_id": "Ramah dan terbuka."
+      },
+      {
+        "intent_id": "Menjawab atasan/klien (Keigo)",
+        "register": "keigo",
+        "ruby": "はい、ただいま<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>でございます。いかがなさいましたか？",
+        "note_id": "Jika sedang sibuk, katakan: 申し訳ございません、10分後でもよろしいでしょうか。"
+      }
+    ]
+  },
+  {
+    "id": "kh-02",
+    "category": "kantor_horenso",
+    "scene": "rapat_kantor",
+    "title_id": "Atasan tanya: 'Progres tugasnya gimana?'",
+    "incoming_ruby": "あの<ruby>件<rt>けん</rt></ruby>、<ruby>進捗<rt>しんちょく</rt></ruby>はどうなってる？",
+    "incoming_id": "Bagaimana progres untuk urusan itu?",
+    "responses": [
+      {
+        "intent_id": "Lancar, bentar lagi beres (Rekan sebaya)",
+        "register": "casual",
+        "ruby": "<ruby>順調<rt>じゅんちょう</rt></ruby>だよ！あと<ruby>少<rt>すこ</rt></ruby>しで<ruby>終<rt>お</rt></ruby>わるよ。",
+        "note_id": "Untuk update cepat ke sesama teman tim."
+      },
+      {
+        "intent_id": "Lancar, selesai sore ini (Teineigo)",
+        "register": "teineigo",
+        "ruby": "<ruby>順調<rt>じゅんちょう</rt></ruby>に<ruby>進<rt>すす</rt></ruby>んでいます。<ruby>今日<rt>きょう</rt></ruby>の<ruby>夕方<rt>ゆうがた</rt></ruby>までに<ruby>共有<rt>きょうゆう</rt></ruby>します。",
+        "note_id": "Menyebutkan estimasi selesai selalu nilai plus."
+      },
+      {
+        "intent_id": "Laporan Hōrensō formal ke atasan",
+        "register": "keigo",
+        "ruby": "<ruby>現在<rt>げんざい</rt></ruby>8<ruby>割<rt>わり</rt></ruby>ほど<ruby>完了<rt>かんりょう</rt></ruby>しておりまして、<ruby>本日<rt>ほんじつ</rt></ruby>17<ruby>時<rt>じ</rt></ruby>までに<ruby>提出<rt>ていしゅつ</rt></ruby>いたします。",
+        "note_id": "Sertakan persentase (%) + jam pasti."
+      }
+    ]
+  },
+  {
+    "id": "kh-03",
+    "category": "kantor_horenso",
+    "scene": "meja_chat",
+    "title_id": "Lawan bicara: 'Tolong cek dokumen ini ya'",
+    "incoming_ruby": "この<ruby>資料<rt>しりょう</rt></ruby>、<ruby>確認<rt>かくにん</rt></ruby>してもらえる？",
+    "incoming_id": "Bisa tolong cek dokumen ini?",
+    "responses": [
+      {
+        "intent_id": "Oke, nanti kucek! (Santai)",
+        "register": "casual",
+        "ruby": "りょーかい！あとで<ruby>見<rt>み</rt></ruby>とくね。",
+        "note_id": "見とく = 見ておく."
+      },
+      {
+        "intent_id": "Baik, saya cek lalu kabari (Rekan)",
+        "register": "teineigo",
+        "ruby": "わかりました！<ruby>確認<rt>かくにん</rt></ruby>したらまたご<ruby>連絡<rt>れんらく</rt></ruby>しますね。",
+        "note_id": "Jelas dan sopan."
+      },
+      {
+        "intent_id": "Menerima tugas dari atasan/klien",
+        "register": "keigo",
+        "ruby": "<ruby>承知<rt>しょうち</rt></ruby>いたしました。<ruby>拝見<rt>はいけん</rt></ruby>しまして、<ruby>本日中<rt>ほんじつちゅう</rt></ruby>にご<ruby>連絡<rt>れんらく</rt></ruby>いたします。",
+        "note_id": "拝見する = Kenjōgo dari 見る (melihat/mengecek)."
+      }
+    ]
+  },
+  {
+    "id": "kh-04",
+    "category": "kantor_horenso",
+    "scene": "meja_chat",
+    "title_id": "Lawan bicara: 'Terima kasih banyak bantuannya!'",
+    "incoming_ruby": "<ruby>手伝<rt>てつだ</rt></ruby>ってくれて<ruby>本当<rt>ほんとう</rt></ruby>にありがとう！<ruby>助<rt>たす</rt></ruby>かった！",
+    "incoming_id": "Makasih banget udah bantuin! Sangat terbantu!",
+    "responses": [
+      {
+        "intent_id": "Santai aja! Kapan aja bilang ya (Teman)",
+        "register": "casual",
+        "ruby": "いえいえ、<ruby>気<rt>き</rt></ruby>にしないで！また<ruby>何<rt>なに</rt></ruby>かあったら<ruby>言<rt>い</rt></ruby>ってね。",
+        "note_id": "Hangat dan rendah hati."
+      },
+      {
+        "intent_id": "Sama-sama, senang bisa membantu (Rekan)",
+        "register": "teineigo",
+        "ruby": "いえいえ、お<ruby>役<rt>やく</rt></ruby>に<ruby>立<rt>た</rt></ruby>ててよかったです！",
+        "note_id": "お役に立ててよかった = 'senang bisa bermanfaat'."
+      },
+      {
+        "intent_id": "Balas ucapan terima kasih atasan/klien",
+        "register": "keigo",
+        "ruby": "とんでもございません。また<ruby>何<rt>なに</rt></ruby>かございましたら、いつでもお<ruby>申<rt>もう</rt></ruby>し<ruby>付<rt>つ</rt></ruby>けください。",
+        "note_id": "とんでもございません jauh lebih sopan daripada どういたしまして."
+      }
+    ]
+  },
+  {
+    "id": "kh-05",
+    "category": "kantor_horenso",
+    "scene": "rapat_kantor",
+    "title_id": "Lawan bicara: 'Maaf merepotkan ya...'",
+    "incoming_ruby": "お<ruby>忙<rt>いそが</rt></ruby>しいところ<ruby>申<rt>もう</rt></ruby>し<ruby>訳<rt>わけ</rt></ruby>ないのですが…",
+    "incoming_id": "Maaf merepotkan di saat Anda sedang sibuk...",
+    "responses": [
+      {
+        "intent_id": "Nggak papa kok, santai! (Teman)",
+        "register": "casual",
+        "ruby": "<ruby>全然<rt>ぜんぜん</rt></ruby><ruby>大丈夫<rt>だいじょうぶ</rt></ruby>だよ！<ruby>気<rt>き</rt></ruby>にしないで！",
+        "note_id": "Langsung membuat lawan bicara lega."
+      },
+      {
+        "intent_id": "Tidak merepotkan kok, silakan (Rekan)",
+        "register": "teineigo",
+        "ruby": "いえいえ、<ruby>全然<rt>ぜんぜん</rt></ruby><ruby>大丈夫<rt>だいじょうぶ</rt></ruby>ですよ。どのようなご<ruby>用件<rt>ようけん</rt></ruby>でしょうか？",
+        "note_id": "Sopan dan menenangkan."
+      },
+      {
+        "intent_id": "Kepada klien/atasan (Keigo)",
+        "register": "keigo",
+        "ruby": "いえ、とんでもございません。どうぞお<ruby>気<rt>き</rt></ruby>になさらずおっしゃってください。",
+        "note_id": "Menunjukkan kerendahan hati profesional."
+      }
+    ]
+  },
+  {
+    "id": "kh-06",
+    "category": "kantor_horenso",
+    "scene": "rapat_kantor",
+    "title_id": "Di rapat ditanya: 'Bagaimana pendapatmu?'",
+    "incoming_ruby": "この<ruby>案<rt>あん</rt></ruby>について、どう<ruby>思<rt>おも</rt></ruby>う？",
+    "incoming_id": "Menurutmu gimana soal rencana ini?",
+    "responses": [
+      {
+        "intent_id": "Bagus sih, tapi satu hal ini... (Santai)",
+        "register": "casual",
+        "ruby": "いいと<ruby>思<rt>おも</rt></ruby>うよ！ただ、ここだけちょっと<ruby>気<rt>き</rt></ruby>になるかな。",
+        "note_id": "Sampaikan hal positif dulu sebelum kritik."
+      },
+      {
+        "intent_id": "Setuju, saya ada 1 saran tambahan (Rekan)",
+        "register": "teineigo",
+        "ruby": "とてもいい<ruby>案<rt>あん</rt></ruby>だと<ruby>思<rt>おも</rt></ruby>います。1<ruby>点<rt>てん</rt></ruby>だけ<ruby>提案<rt>ていあん</rt></ruby>してもいいですか？",
+        "note_id": "Struktur aman untuk rapat tim."
+      },
+      {
+        "intent_id": "Menyampaikan pendapat formal (Keigo)",
+        "register": "keigo",
+        "ruby": "<ruby>私<rt>わたくし</rt></ruby>といたしましては、Aの<ruby>方向<rt>ほうこう</rt></ruby>が<ruby>望<rt>のぞ</rt></ruby>ましいと<ruby>考<rt>かんが</rt></ruby>えております。",
+        "note_id": "私といたしましては = 'dari sudut pandang saya pribadi'."
+      }
+    ]
+  },
+  {
+    "id": "kh-07",
+    "category": "kantor_horenso",
+    "scene": "klien_soto",
+    "title_id": "Klien mencari atasan Anda (Aturan Uchi–Soto!)",
+    "incoming_ruby": "<ruby>田中部長<rt>たなかぶちょう</rt></ruby>はいらっしゃいますか？",
+    "incoming_id": "Apakah Manajer Tanaka ada di tempat?",
+    "responses": [
+      {
+        "intent_id": "Jika atasan sedang keluar (WAJIB tanpa gelar!)",
+        "register": "keigo",
+        "ruby": "<ruby>申<rt>もう</rt></ruby>し<ruby>訳<rt>わけ</rt></ruby>ございません。<ruby>田中<rt>たなか</rt></ruby>はただいま<ruby>外出<rt>がいしゅつ</rt></ruby>しておりまして、16<ruby>時<rt>じ</rt></ruby>に<ruby>戻<rt>もど</rt></ruby>る<ruby>予定<rt>よてい</rt></ruby>でございます。",
+        "note_id": "Ingat Uchi–Soto: sebut 田中 saja (tanpa 部長/さん) ke klien!"
+      },
+      {
+        "intent_id": "Jika atasan ada & akan disambungkan",
+        "register": "keigo",
+        "ruby": "はい、ただいま<ruby>代<rt>か</rt></ruby>わりますので、<ruby>少々<rt>しょうしょう</rt></ruby>お<ruby>待<rt>ま</rt></ruby>ちくださいませ。",
+        "note_id": "Sangat sering dipakai saat mengangkat telepon kantor."
+      },
+      {
+        "intent_id": "Menawarkan titip pesan",
+        "register": "keigo",
+        "ruby": "よろしければご<ruby>伝言<rt>でんごん</rt></ruby>を<ruby>承<rt>うけたまわ</rt></ruby>りましょうか。",
+        "note_id": "承る (uketamawaru) = Kenjōgo dari 'menerima pesan/pesanan'."
+      }
+    ]
+  },
+  {
+    "id": "kh-08",
+    "category": "kantor_horenso",
+    "scene": "rapat_kantor",
+    "title_id": "Rekan baru / kenalan: 'Mohon bimbingannya!'",
+    "incoming_ruby": "よろしくお<ruby>願<rt>ねが</rt></ruby>いします！",
+    "incoming_id": "Mohon kerja sama / bimbingannya!",
+    "responses": [
+      {
+        "intent_id": "Sama-sama, santai aja ya! (Sebaya)",
+        "register": "casual",
+        "ruby": "こちらこそよろしくね！わからないことあったらいつでも<ruby>聞<rt>き</rt></ruby>いてね！",
+        "note_id": "Membuat rekan baru langsung nyaman."
+      },
+      {
+        "intent_id": "Sama-sama, mohon kerja samanya (Rekan)",
+        "register": "teineigo",
+        "ruby": "こちらこそよろしくお<ruby>願<rt>ねが</rt></ruby>いします！<ruby>一緒<rt>いっしょ</rt></ruby>に<ruby>頑張<rt>がんば</rt></ruby>りましょう。",
+        "note_id": "Ramah dan kolaboratif."
+      },
+      {
+        "intent_id": "Kepada klien / mitra bisnis baru",
+        "register": "keigo",
+        "ruby": "こちらこそ、これからどうぞよろしくお<ruby>願<rt>ねが</rt></ruby>いいたします。",
+        "note_id": "Standar B2B saat tukar kartu nama (Meishi Kōkan)."
+      }
+    ]
+  },
+  {
+    "id": "kh-09",
+    "category": "kantor_horenso",
+    "scene": "rapat_kantor",
+    "title_id": "Atasan memuji: 'Kerja bagus hari ini!'",
+    "incoming_ruby": "よく<ruby>頑張<rt>がんば</rt></ruby>ったね！いい<ruby>仕事<rt>しごと</rt></ruby>だったよ。",
+    "incoming_id": "Kerja bagus! Hasil kerjamu mantap.",
+    "responses": [
+      {
+        "intent_id": "Makasih! Berkat bantuan tim juga (Rekan)",
+        "register": "teineigo",
+        "ruby": "ありがとうございます！みなさんのサポートのおかげです。",
+        "note_id": "Rendah hati tanpa menolak pujian."
+      },
+      {
+        "intent_id": "Terima kasih banyak, saya makin semangat (Keigo)",
+        "register": "keigo",
+        "ruby": "ありがとうございます！そうおっしゃっていただけて<ruby>光栄<rt>こうえい</rt></ruby>です。<ruby>引<rt>ひ</rt></ruby>き<ruby>続<rt>つづ</rt></ruby>き<ruby>精進<rt>しょうじん</rt></ruby>いたします。",
+        "note_id": "光栄です = 'merasa terhormat'."
+      },
+      {
+        "intent_id": "Balas akrab ke senior dekat",
+        "register": "casual",
+        "ruby": "ありがとうございます！めっちゃ<ruby>嬉<rt>うれ</rt></ruby>しいです！",
+        "note_id": "Tetap pakai です ke senior walau akrab."
+      }
+    ]
+  },
+  {
+    "id": "kh-10",
+    "category": "kantor_horenso",
+    "scene": "meja_chat",
+    "title_id": "Lawan bicara: 'Ada yang bisa saya bantu?'",
+    "incoming_ruby": "<ruby>何<rt>なに</rt></ruby>か<ruby>手伝<rt>てつだ</rt></ruby>おうか？",
+    "incoming_id": "Ada yang bisa kubantu nggak?",
+    "responses": [
+      {
+        "intent_id": "Makasih! Tolong bantu ini ya (Santai)",
+        "register": "casual",
+        "ruby": "ありがとう！じゃあこれだけお<ruby>願<rt>ねが</rt></ruby>いしてもいい？",
+        "note_id": "Langsung spesifik agar tidak membingungkan."
+      },
+      {
+        "intent_id": "Terima kasih, saat ini sudah aman kok (Rekan)",
+        "register": "teineigo",
+        "ruby": "お<ruby>気遣<rt>きづか</rt></ruby>いありがとうございます！<ruby>今<rt>いま</rt></ruby>のところ<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>です。",
+        "note_id": "Menolak bantuan dengan halus dan penuh terima kasih."
+      },
+      {
+        "intent_id": "Meminta bantuan dengan sopan (Keigo)",
+        "register": "keigo",
+        "ruby": "ありがとうございます。お<ruby>言葉<rt>ことば</rt></ruby>に<ruby>甘<rt>あま</rt></ruby>えて、こちらをお<ruby>願<rt>ねが</rt></ruby>いしてもよろしいでしょうか。",
+        "note_id": "お言葉に甘えて = 'izinkan saya menerima kebaikan Anda'."
+      }
+    ]
+  },
+  {
+    "id": "kh-11",
+    "category": "kantor_horenso",
+    "scene": "meja_chat",
+    "title_id": "Lawan bicara: 'Filenya sudah saya kirim ya'",
+    "incoming_ruby": "さっきメールで<ruby>送<rt>おく</rt></ruby>りました！",
+    "incoming_id": "Tadi sudah saya kirim lewat email ya!",
+    "responses": [
+      {
+        "intent_id": "Oke, makasih! Kucek sekarang (Santai)",
+        "register": "casual",
+        "ruby": "ありがとう！<ruby>今<rt>いま</rt></ruby><ruby>確認<rt>かくにん</rt></ruby>するね！",
+        "note_id": "Cepat dan jelas."
+      },
+      {
+        "intent_id": "Sudah diterima, terima kasih cepatnya! (Rekan)",
+        "register": "teineigo",
+        "ruby": "<ruby>早<rt>はや</rt></ruby>くお<ruby>送<rt>おく</rt></ruby>りいただきありがとうございます！<ruby>確<rt>たし</rt></ruby>かに<ruby>受<rt>う</rt></ruby>け<ruby>取<rt>と</rt></ruby>りました。",
+        "note_id": "確かに受け取りました = 'sudah saya terima dengan baik'."
+      },
+      {
+        "intent_id": "Konfirmasi terima dokumen dari klien",
+        "register": "keigo",
+        "ruby": "ご<ruby>送付<rt>そうふ</rt></ruby>いただき<ruby>誠<rt>まこと</rt></ruby>にありがとうございます。<ruby>確<rt>たし</rt></ruby>かに<ruby>拝受<rt>はいじゅ</rt></ruby>いたしました。",
+        "note_id": "拝受いたしました = Kenjōgo sangat sopan untuk menerima file/barang."
+      }
+    ]
+  },
+  {
+    "id": "kh-12",
+    "category": "kantor_horenso",
+    "scene": "rapat_kantor",
+    "title_id": "Menanggapi: 'Bisa selesaikan sebelum jam 3?'",
+    "incoming_ruby": "15<ruby>時<rt>じ</rt></ruby>までに<ruby>間<rt>ま</rt></ruby>に<ruby>合<rt>あ</rt></ruby>うかな？",
+    "incoming_id": "Kira-kira sempat selesai sebelum jam 3 nggak?",
+    "responses": [
+      {
+        "intent_id": "Bisa! Saya usahakan selesai tepat waktu",
+        "register": "keigo",
+        "ruby": "<ruby>承知<rt>しょうち</rt></ruby>いたしました。15<ruby>時<rt>じ</rt></ruby>までに<ruby>必<rt>かなら</rt></ruby>ず<ruby>仕上<rt>しあ</rt></ruby>げます。",
+        "note_id": "Tegas dan profesional."
+      },
+      {
+        "intent_id": "Agak mepet, boleh sampai jam 4?",
+        "register": "keigo",
+        "ruby": "<ruby>恐<rt>おそ</rt></ruby>れ<ruby>入<rt>い</rt></ruby>りますが、16<ruby>時<rt>じ</rt></ruby>までお<ruby>時間<rt>じかん</rt></ruby>をいただくことは<ruby>可能<rt>かのう</rt></ruby>でしょうか。",
+        "note_id": "Selalu tawarkan jam alternatif saat menegosiasikan deadline."
+      },
+      {
+        "intent_id": "Balas cepat ke rekan",
+        "register": "teineigo",
+        "ruby": "はい、<ruby>間<rt>ま</rt></ruby>に<ruby>合<rt>あ</rt></ruby>わせます！もし<ruby>遅<rt>おく</rt></ruby>れそうなら14<ruby>時<rt>じ</rt></ruby>に<ruby>連絡<rt>れんらく</rt></ruby>します。",
+        "note_id": "Memberi jaminan komunikasi awal."
+      }
+    ]
+  },
+  {
+    "id": "kh-13",
+    "category": "kantor_horenso",
+    "scene": "rapat_kantor",
+    "title_id": "Rekan izin pulang cepat / cuti besok",
+    "incoming_ruby": "<ruby>明日<rt>あした</rt></ruby>、お<ruby>休<rt>やす</rt></ruby>みをいただきます。",
+    "incoming_id": "Besok saya izin mengambil cuti.",
+    "responses": [
+      {
+        "intent_id": "Oke, istirahat yang cukup ya! (Santai)",
+        "register": "casual",
+        "ruby": "りょーかい！ゆっくり<ruby>休<rt>やす</rt></ruby>んでね！こっちは<ruby>任<rt>まか</rt></ruby>せて！",
+        "note_id": "こっちは任せて = 'serahkan bagian sini ke aku!'"
+      },
+      {
+        "intent_id": "Baik, selamat beristirahat! (Rekan)",
+        "register": "teineigo",
+        "ruby": "<ruby>承知<rt>しょうち</rt></ruby>しました！ゆっくりお<ruby>休<rt>やす</rt></ruby>みくださいね。",
+        "note_id": "Mendukung dan tidak membebani."
+      },
+      {
+        "intent_id": "Jika atasan mengambil cuti",
+        "register": "keigo",
+        "ruby": "<ruby>承知<rt>しょうち</rt></ruby>いたしました。どうぞごゆっくりお<ruby>休<rt>やす</rt></ruby>みくださいませ。",
+        "note_id": "Sopan tanpa menanyakan alasan pribadi."
+      }
+    ]
+  },
+  {
+    "id": "kh-14",
+    "category": "kantor_horenso",
+    "scene": "klien_soto",
+    "title_id": "Klien: 'Terima kasih sudah jauh-jauh datang'",
+    "incoming_ruby": "<ruby>遠方<rt>えんぽう</rt></ruby>よりお<ruby>越<rt>こ</rt></ruby>しいただきありがとうございます。",
+    "incoming_id": "Terima kasih sudah datang dari jauh.",
+    "responses": [
+      {
+        "intent_id": "Terima kasih sudah meluangkan waktu (Keigo)",
+        "register": "keigo",
+        "ruby": "こちらこそ、お<ruby>忙<rt>いそが</rt></ruby>しい<ruby>中<rt>なか</rt></ruby>お<ruby>時間<rt>じかん</rt></ruby>をいただき<ruby>誠<rt>まこと</rt></ruby>にありがとうございます。",
+        "note_id": "Wajib dikuasai saat kunjungan ke kantor klien."
+      },
+      {
+        "intent_id": "Versi lebih ringkas (Teineigo)",
+        "register": "teineigo",
+        "ruby": "いえいえ、<ruby>今日<rt>きょう</rt></ruby>はお<ruby>招<rt>まね</rt></ruby>きいただきありがとうございます。",
+        "note_id": "Cocok untuk kunjungan semi-formal."
+      },
+      {
+        "intent_id": "Saat disuguhi teh oleh klien",
+        "register": "keigo",
+        "ruby": "お<ruby>気遣<rt>きづか</rt></ruby>いありがとうございます。いただきます。",
+        "note_id": "Jangan langsung diminum sebelum tuan rumah mempersilakan (どうぞ)."
+      }
+    ]
+  },
+  {
+    "id": "kh-15",
+    "category": "kantor_horenso",
+    "scene": "rapat_kantor",
+    "title_id": "Moderator: 'Ada pertanyaan lagi sebelum ditutup?'",
+    "incoming_ruby": "<ruby>他<rt>ほか</rt></ruby>にご<ruby>質問<rt>しつもん</rt></ruby>はありますか？",
+    "incoming_id": "Apakah ada pertanyaan lain?",
+    "responses": [
+      {
+        "intent_id": "Sudah sangat jelas, tidak ada pertanyaan",
+        "register": "teineigo",
+        "ruby": "いいえ、とてもわかりやすかったです。ありがとうございます。",
+        "note_id": "Memberi apresiasi singkat kepada pembicara."
+      },
+      {
+        "intent_id": "Izin bertanya 1 hal (Keigo)",
+        "register": "keigo",
+        "ruby": "1<ruby>点<rt>てん</rt></ruby>だけ<ruby>確認<rt>かくにん</rt></ruby>させていただけますでしょうか。",
+        "note_id": "Cara paling elegan menyela/bertanya di rapat Jepang."
+      },
+      {
+        "intent_id": "Jika butuh waktu diskusi lagi",
+        "register": "keigo",
+        "ruby": "<ruby>詳細<rt>しょうさい</rt></ruby>につきましては、<ruby>後<rt>のち</rt></ruby>ほどメールにてご<ruby>確認<rt>かくにん</rt></ruby>させてください。",
+        "note_id": "Menghindari rapat molor."
+      }
+    ]
+  },
+  {
+    "id": "kh-16",
+    "category": "kantor_horenso",
+    "scene": "rapat_kantor",
+    "title_id": "Menutup rapat: 'Sekian rapat hari ini'",
+    "incoming_ruby": "それでは、<ruby>本日<rt>ほんじつ</rt></ruby>の<ruby>会議<rt>かいぎ</rt></ruby>は<ruby>以上<rt>いじょう</rt></ruby>です。",
+    "incoming_id": "Kalau begitu, rapat hari ini cukup sekian.",
+    "responses": [
+      {
+        "intent_id": "Terima kasih, otsukaresama! (Rekan)",
+        "register": "teineigo",
+        "ruby": "ありがとうございました！お<ruby>疲<rt>つか</rt></ruby>れ<ruby>様<rt>さま</rt></ruby>でした！",
+        "note_id": "Langsung diucapkan serentak saat rapat selesai."
+      },
+      {
+        "intent_id": "Menutup rapat dengan klien (Keigo)",
+        "register": "keigo",
+        "ruby": "<ruby>本日<rt>ほんじつ</rt></ruby>はありがとうございました。<ruby>引<rt>ひ</rt></ruby>き<ruby>続<rt>つづ</rt></ruby>きよろしくお<ruby>願<rt>ねが</rt></ruby>いいたします。",
+        "note_id": "Jangan ucapkan お疲れ様でした ke klien eksternal!"
+      },
+      {
+        "intent_id": "Menawarkan membuat notulen",
+        "register": "teineigo",
+        "ruby": "ありがとうございました。<ruby>議事録<rt>ぎじろく</rt></ruby>は<ruby>私<rt>わたし</rt></ruby>がまとめて<ruby>共有<rt>きょうゆう</rt></ruby>しますね。",
+        "note_id": "議事録 (gijiroku) = notulen rapat."
+      }
+    ]
+  }
+]

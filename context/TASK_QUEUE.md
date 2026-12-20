@@ -118,3 +118,31 @@
 - [x] **T22.1** Generate minimalist brand icons (`assets/favicon.svg`, `assets/icon-192.png`, `assets/icon-512.png`), finalize relative `manifest.json`, create `./sw.js` (Network-First for HTML/data, Cache-First for static assets), and register safely in `main.js` with update toast.
 - [x] **T22.2** Visual Light/Dark consistency sweep + dismissible **30-second Onboarding Welcome Banner** on Dashboard.
 - [x] **T22.3 [FINAL PRODUCTION GATE]** Simulated GitHub Pages subpath test (`http://127.0.0.1:8086/nihongo-dojo-workspace/`) at `1440×900`, `1280×720`, and `390×844`: 0 console errors, 0 404s, SW/manifest/icons HTTP 200, zero mobile overflow, write `context/RELEASE_CHECKLIST.md`, and update `README.md`.
+
+
+## Phase 23: Lab Percakapan — Paket A (Quick Wins & Mobile Ergonomics)
+- [x] **T23.1 (Fix `betterRuby`, Audio Coverage & Contraction Side-by-Side):** Render `better_phrasing_ruby` in AI Roleplay feedback, add `ja-JP` audio buttons to Slang/Contractions/Fillers/AI replies, and display Textbook vs Real-Life sentences side-by-side in Contractions.
+- [x] **T23.2 (Hide-Translation Toggle & Blind Register Mode):** Wire `showTranslation` toggle (default hidden with 1-click peek) and Blind Register mode (hides `Target Register` spoiler until answered) in `Simulasi Acak`.
+- [x] **T23.3 (Spektrum Active Recall & Mobile Bottom-Sheet Ergonomics):** Add category filter + Active Recall blur/reveal mode in `Spektrum 3-Level`, compact 3-tab mobile card switcher (`<= 768px`), and slide-up Mobile Scenario Picker drawer (`<= 1080px`) so dialogue appears immediately at the top.
+- [x] **T23.4 [GATE — Paket A Verification]:** Browser audit on desktop (`1440×900`) and mobile (`390×844`) verifying 0 console errors, 0 404s, zero horizontal overflow, and all Paket A controls.
+
+## Phase 24: Lab Percakapan — Paket B (High-Impact Pedagogical & AI Upgrades)
+- [x] **T24.1 (Visual Uchi-Soto Diagram & Multi-Turn 2–3 Giliran Scenarios):** Add `uchi_soto` metadata and multi-turn `follow_up` conversation branches to `data/biz_scenarios.json` + render visual Uchi-Soto relationship card & turn stepper in `Simulasi Acak`.
+- [x] **T24.2 (AI Roleplay Upgrade — Reply Chips, Romaji Helper, Phrase Mining & Session Debrief):** Add contextual Reply Hint Chips, live Romaji→Kana helper (`romajiIme.js`), 1-click `+ Simpan Frasa` persisted in `store.js`, and Post-Session Debrief modal/panel.
+- [x] **T24.3 [GATE — Paket B Final Verification & SW Bump]:** Validate JSON, bump `sw.js` cache version, run dual-viewport Browser Agent verification (`1440×900` & `390×844`), and update `context/PROGRESS_LOG.md`.
+
+
+## Phase 25: Lab Percakapan — Hybrid 3-Layer, Click-to-Inspect & Scene Illustrations
+- [x] **T25.1 (Lazy-Loaded Call-and-Response Packs — `data/kaiwa/`):** Create `manifest.json` + 5 lightweight lazy-loaded category packs (80 curated real-life situations: *Pamit & Pulang*, *Kantor & Hōrensō*, *Chat & Email*, *Makan & Nongkrong*, *Maaf, Pujian & Empati*) with incoming speaker line + 3–4 register-tagged reply variations; wire lazy loader in `dataLoader.js`.
+- [x] **T25.2 (Neo-Washi SVG Scene Illustrations):** Create `src/core/kaiwaIllustrations.js` with 10 crisp, theme-adaptive inline SVG scene illustrations (~12 KB total, 100% offline).
+- [x] **T25.3 (Click-to-Inspect Master–Detail UI Redesign):** Convert *Cara Membalas*, *Spektrum 3-Level*, and *Slang & Kontraksi* to compact scannable lists where clicking an item opens the sticky Desktop Detail Inspector or Mobile Slide-Up Bottom-Sheet with SVG scene illustration, audio, Active Recall blur, and `+ Simpan Frasa`.
+- [x] **T25.4 (Layer 2 Live Tatoeba Lookup + Layer 3 On-Demand AI Reply Generator):** Add zero-bloat Tatoeba live example lookup (with graceful offline fallback) and BYOK Gemini custom situation generator with `+ Simpan ke Katalog Pribadi` persisted in `store.js`.
+- [x] **T25.5 [GATE — Phase 25 Verification & SW Bump]:** Validate all `data/kaiwa/*.json`, bump `sw.js` to `v5`, verify Desktop (`1440×900`) & Mobile (`390×844`) with 0 console errors, 0 404s, and 0 horizontal overflow, then log in `context/PROGRESS_LOG.md`.
+
+## Phase 26: Retention Loop, Weakness Clinic, Numbers/Date Drill & Linguistics Active Recall
+- [x] **T26.1 (Flashcard Frasa Tersimpan):** Add interactive Active-Recall Flashcard review mode inside the `Frasa` drawer of `kaiwa-dojo` (Indonesian prompt → flip to reveal Japanese `<ruby>`, audio, Ingat/Ulang grading, XP award).
+- [x] **T26.2 (Bank Kesalahan / Weakness Clinic):** Persist recent quiz mistakes in `store.js` (`mistakeBank`, max 30, deduplicated, auto-removed when answered correctly) and add a **"Klinik Kesalahan"** replay mode in `quiz-arena` + quick-launch callout on `dashboard`.
+- [x] **T26.3 (Studio Tulis ↔ SRS & Leech Filter):** Add `"Kanji SRS Saya"` and `"Sering Salah (Leech)"` filter options inside `kanji-writing` so handwriting practice reinforces active SRS cards.
+- [x] **T26.4 (Angka Besar/Tanggal/Harga & Uji Kilat Lab Linguistik):** Add 4th sub-tab **Angka, Harga & Tanggal (数字・日付)** (4-digit 万/億 converter + irregular dates 1–20 + quick drill) and **Uji Kilat 5 Soal** across Synonyms, Pitch Accent, and Counters in `src/modules/curriculum/linguisticsLabTab.js`.
+- [x] **T26.5 (Global Search `Ctrl+K` Expansion & Backup Reminder):** Index Saved Phrases & Lab Linguistik items in `Ctrl+K` (`src/main.js`); track `lastBackupAt` in `store.js`/`settings` and show a gentle backup reminder on `dashboard` for active users who haven't backed up in 7+ days.
+- [x] **T26.6 [GATE — Phase 26 Verification]:** Verify all Phase 26 features on local HTTP server via Browser Agent (0 console errors, 0 local 404s), check off `TASK_QUEUE.md`, and log results in `context/PROGRESS_LOG.md`.

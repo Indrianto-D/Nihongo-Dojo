@@ -39,7 +39,46 @@
         "feedback_id": "Terlalu berbelit dan salah gramatikal Keigo (お〜になる adalah Sonkeigo untuk atasan, bukan untuk tindakan diri sendiri)."
       }
     ],
-    "key_vocab": ["申し訳ございません", "確認中", "提出いたします"]
+    "key_vocab": [
+      "申し訳ございません",
+      "確認中",
+      "提出いたします"
+    ],
+    "uchi_soto": {
+      "zone": "uchi",
+      "zone_label": "Uchi (内 · Atasan / Senior Internal)",
+      "hierarchy": "up",
+      "you_label": "Anda (Bawahan / Junior)",
+      "them_label": "Tanaka-buchō (Manajer)",
+      "tip_id": "Lawan bicara atasan internal (Uchi atas): gunakan Kenjōgo untuk tindakan Anda dan Sonkeigo untuk tindakan atasan."
+    },
+    "follow_up": {
+      "npc_line_ruby": "わかった、15<ruby>時<rt>じ</rt></ruby>までに<ruby>頼<rt>たの</rt></ruby>むよ。もし<ruby>生産<rt>せいさん</rt></ruby>チームからの<ruby>返事<rt>へんじ</rt></ruby>が<ruby>遅<rt>おく</rt></ruby>れそうなら、どうする？",
+      "npc_line_id": "Baik, tolong sebelum jam 15:00 ya. Kalau balasan dari tim produksi kelihatannya bakal telat lagi, apa rencanamu?",
+      "choices": [
+        {
+          "id": "f1",
+          "text_ruby": "その<ruby>場合<rt>ばあい</rt></ruby>は14<ruby>時<rt>じ</rt></ruby>の<ruby>時点<rt>じてん</rt></ruby>で<ruby>一度<rt>いちど</rt></ruby><ruby>中間報告<rt>ちゅうかんほうこく</rt></ruby>をいたします。",
+          "politeness": "optimal",
+          "score": 100,
+          "feedback_id": "Sempurna! Dalam Hōrensō, memberikan laporan antara (中間報告) sebelum tenggat menunjukkan tanggung jawab proaktif dengan Kenjōgo (いたします)."
+        },
+        {
+          "id": "f2",
+          "text_ruby": "そしたら、<ruby>生産<rt>せいさん</rt></ruby>チームに<ruby>文句<rt>もんく</rt></ruby>を<ruby>言<rt>い</rt></ruby>います。",
+          "politeness": "too_casual",
+          "score": 25,
+          "feedback_id": "Terlalu emosional & kasual (そしたら / 文句を言います). Tidak profesional di lingkungan kerja Jepang."
+        },
+        {
+          "id": "f3",
+          "text_ruby": "<ruby>遅<rt>おく</rt></ruby>れたらまた<ruby>連絡<rt>れんらく</rt></ruby>します。",
+          "politeness": "acceptable",
+          "score": 68,
+          "feedback_id": "Sudah cukup sopan, namun kurang spesifik dibanding menyebutkan jam laporan antara (14時) dan Kenjōgo (いたします)."
+        }
+      ]
+    }
   },
   {
     "id": "biz-horenso-02",
@@ -74,7 +113,46 @@
         "feedback_id": "Isi sudah jelas, tetapi してもらえますか kurang sopan untuk atasan—lebih baik いただけますでしょうか."
       }
     ],
-    "key_vocab": ["お忙しいところ恐れ入ります", "ご相談", "案を用意いたしました"]
+    "key_vocab": [
+      "お忙しいところ恐れ入ります",
+      "ご相談",
+      "案を用意いたしました"
+    ],
+    "uchi_soto": {
+      "zone": "uchi",
+      "zone_label": "Uchi (内 · Atasan / Senior Internal)",
+      "hierarchy": "up",
+      "you_label": "Anda (Bawahan / Junior)",
+      "them_label": "Satō-kachō (Kepala Seksi)",
+      "tip_id": "Lawan bicara atasan internal (Uchi atas): gunakan Kenjōgo untuk tindakan Anda dan Sonkeigo untuk tindakan atasan."
+    },
+    "follow_up": {
+      "npc_line_ruby": "ありがとう、2つ<ruby>案<rt>あん</rt></ruby>があるんだね。ちなみに<ruby>君<rt>きみ</rt></ruby>としてはどちらの<ruby>案<rt>あん</rt></ruby>がいいと<ruby>思<rt>おも</rt></ruby>う？",
+      "npc_line_id": "Terima kasih, ada 2 opsi ya. Menurutmu sendiri, opsi mana yang lebih baik?",
+      "choices": [
+        {
+          "id": "f1",
+          "text_ruby": "<ruby>私<rt>わたくし</rt></ruby>といたしましては、<ruby>納期<rt>のうき</rt></ruby>への<ruby>影響<rt>えいきょう</rt></ruby>が<ruby>少<rt>すく</rt></ruby>ないA<ruby>案<rt>あん</rt></ruby>が<ruby>望<rt>のぞ</rt></ruby>ましいと<ruby>考<rt>かんが</rt></ruby>えております。",
+          "politeness": "optimal",
+          "score": 100,
+          "feedback_id": "Tepat sekali! Menyampaikan pendapat pribadi dengan rendah hati (私といたしましては〜と考えております) disertai alasan objektif (dampak ke tenggat)."
+        },
+        {
+          "id": "f2",
+          "text_ruby": "どっちでもいいので、<ruby>課長<rt>かちょう</rt></ruby>が<ruby>決<rt>き</rt></ruby>めてください。",
+          "politeness": "too_casual",
+          "score": 30,
+          "feedback_id": "Terlalu pasif & kasual (どっちでもいい). Atasan bertanya untuk menilai inisiatif analisis Anda."
+        },
+        {
+          "id": "f3",
+          "text_ruby": "A<ruby>案<rt>あん</rt></ruby>の<ruby>方<rt>ほう</rt></ruby>が<ruby>早<rt>はや</rt></ruby>いのでいいと<ruby>思<rt>おも</rt></ruby>います。",
+          "politeness": "acceptable",
+          "score": 76,
+          "feedback_id": "Cukup baik dengan Teineigo dan punya alasan jelas; bisa ditingkatkan dengan 考えております."
+        }
+      ]
+    }
   },
   {
     "id": "biz-horenso-03",
@@ -109,7 +187,19 @@
         "feedback_id": "Jelas dan informatif. Menggunakan 完了いたしました dan 格納しております akan membuatnya lebih natural di lingkungan kantor Jepang."
       }
     ],
-    "key_vocab": ["完了いたしました", "修正点", "格納しております"]
+    "key_vocab": [
+      "完了いたしました",
+      "修正点",
+      "格納しております"
+    ],
+    "uchi_soto": {
+      "zone": "uchi",
+      "zone_label": "Uchi (内 · Atasan / Senior Internal)",
+      "hierarchy": "up",
+      "you_label": "Anda (Bawahan / Junior)",
+      "them_label": "Tanaka-buchō (Manajer)",
+      "tip_id": "Lawan bicara atasan internal (Uchi atas): gunakan Kenjōgo untuk tindakan Anda dan Sonkeigo untuk tindakan atasan."
+    }
   },
   {
     "id": "biz-horenso-04",
@@ -144,7 +234,19 @@
         "feedback_id": "Sudah sopan, tetapi estimasi jam kedatangan sangat penting agar tim bisa menyesuaikan rapat pagi."
       }
     ],
-    "key_vocab": ["電車遅延", "到着予定", "遅刻いたします"]
+    "key_vocab": [
+      "電車遅延",
+      "到着予定",
+      "遅刻いたします"
+    ],
+    "uchi_soto": {
+      "zone": "uchi",
+      "zone_label": "Uchi (内 · Atasan / Senior Internal)",
+      "hierarchy": "up",
+      "you_label": "Anda (Bawahan / Junior)",
+      "them_label": "Satō-kachō (Kepala Seksi)",
+      "tip_id": "Lawan bicara atasan internal (Uchi atas): gunakan Kenjōgo untuk tindakan Anda dan Sonkeigo untuk tindakan atasan."
+    }
   },
   {
     "id": "biz-horenso-05",
@@ -179,7 +281,19 @@
         "feedback_id": "Data sudah jelas, tetapi jauh lebih baik jika Anda mengusulkan penahanan sementara dan memulai investigasi sambil meminta konfirmasi."
       }
     ],
-    "key_vocab": ["基準を超える", "一時保留", "原因調査"]
+    "key_vocab": [
+      "基準を超える",
+      "一時保留",
+      "原因調査"
+    ],
+    "uchi_soto": {
+      "zone": "uchi",
+      "zone_label": "Uchi (内 · Atasan / Senior Internal)",
+      "hierarchy": "up",
+      "you_label": "Anda (Bawahan / Junior)",
+      "them_label": "Yamada-buchō (Manajer Kualitas)",
+      "tip_id": "Lawan bicara atasan internal (Uchi atas): gunakan Kenjōgo untuk tindakan Anda dan Sonkeigo untuk tindakan atasan."
+    }
   },
   {
     "id": "biz-meetings-01",
@@ -214,7 +328,46 @@
         "feedback_id": "Cukup sopan untuk rapat tim internal santai, tetapi kurang formal jika ada manajer senior atau lintas divisi."
       }
     ],
-    "key_vocab": ["定刻", "開始いたします", "議題"]
+    "key_vocab": [
+      "定刻",
+      "開始いたします",
+      "議題"
+    ],
+    "uchi_soto": {
+      "zone": "uchi",
+      "zone_label": "Uchi (内 · Rekan Internal)",
+      "hierarchy": "peer",
+      "you_label": "Anda (Internal)",
+      "them_label": "Peserta Rapat Tim",
+      "tip_id": "Lawan bicara rekan/tim internal (Uchi setara): gunakan Teineigo sopan yang jelas, hindari bahasa terlalu kasual di rapat resmi."
+    },
+    "follow_up": {
+      "npc_line_ruby": "なるほど、<ruby>貴重<rt>きちょう</rt></ruby>なご<ruby>意見<rt>いけん</rt></ruby>ありがとうございます。<ruby>他<rt>ほか</rt></ruby>に<ruby>懸念点<rt>けねんてん</rt></ruby>はありますか？",
+      "npc_line_id": "Begitu ya, terima kasih atas pendapat berharganya. Apakah ada kekhawatiran lain?",
+      "choices": [
+        {
+          "id": "f1",
+          "text_ruby": "1<ruby>点<rt>てん</rt></ruby>だけ<ruby>確認<rt>かくにん</rt></ruby>させていただけますでしょうか。<ruby>予算<rt>よさん</rt></ruby>の<ruby>上限<rt>じょうげん</rt></ruby>は<ruby>変<rt>か</rt></ruby>わりありませんか。",
+          "politeness": "optimal",
+          "score": 100,
+          "feedback_id": "Sangat rapi! Menggunakan 確認させていただけますでしょうか untuk meminta izin bertanya secara sopan di rapat."
+        },
+        {
+          "id": "f2",
+          "text_ruby": "ないです。<ruby>早<rt>はや</rt></ruby>く<ruby>終<rt>お</rt></ruby>わりましょう。",
+          "politeness": "too_casual",
+          "score": 30,
+          "feedback_id": "Terlalu terburu-buru dan tidak sopan dalam suasana rapat formal."
+        },
+        {
+          "id": "f3",
+          "text_ruby": "<ruby>予算<rt>よさん</rt></ruby>は<ruby>大丈夫<rt>だいじょうぶ</rt></ruby>ですか？",
+          "politeness": "acceptable",
+          "score": 72,
+          "feedback_id": "Makna tersampaikan, tapi lebih halus bila dibuka dengan 1点だけ確認させていただけますでしょうか."
+        }
+      ]
+    }
   },
   {
     "id": "biz-meetings-02",
@@ -249,7 +402,19 @@
         "feedback_id": "Sudah cukup halus, namun lebih kuat jika dilengkapi usulan tanggal pengganti."
       }
     ],
-    "key_vocab": ["賛成なのですが", "品質確認", "いかがでしょうか"]
+    "key_vocab": [
+      "賛成なのですが",
+      "品質確認",
+      "いかがでしょうか"
+    ],
+    "uchi_soto": {
+      "zone": "uchi",
+      "zone_label": "Uchi (内 · Atasan / Senior Internal)",
+      "hierarchy": "up",
+      "you_label": "Anda (Bawahan / Junior)",
+      "them_label": "Suzuki-senpai (Senior)",
+      "tip_id": "Lawan bicara atasan internal (Uchi atas): gunakan Kenjōgo untuk tindakan Anda dan Sonkeigo untuk tindakan atasan."
+    }
   },
   {
     "id": "biz-meetings-03",
@@ -284,7 +449,19 @@
         "feedback_id": "Cukup sopan, tapi di budaya kerja Jepang pihak yang meminta reschedule sebaiknya mengajukan 2–3 opsi waktu lebih dulu."
       }
     ],
-    "key_vocab": ["大変恐縮ですが", "急遽", "ご変更は可能でしょうか"]
+    "key_vocab": [
+      "大変恐縮ですが",
+      "急遽",
+      "ご変更は可能でしょうか"
+    ],
+    "uchi_soto": {
+      "zone": "uchi",
+      "zone_label": "Uchi (内 · Rekan Internal)",
+      "hierarchy": "peer",
+      "you_label": "Anda (Internal)",
+      "them_label": "Watanabe-san (Divisi Penjualan)",
+      "tip_id": "Lawan bicara rekan/tim internal (Uchi setara): gunakan Teineigo sopan yang jelas, hindari bahasa terlalu kasual di rapat resmi."
+    }
   },
   {
     "id": "biz-meetings-04",
@@ -319,7 +496,19 @@
         "feedback_id": "Terlalu santai untuk rapat formal; tidak ada konfirmasi keputusan tertulis."
       }
     ],
-    "key_vocab": ["決定事項", "議事録", "本日中に共有いたします"]
+    "key_vocab": [
+      "決定事項",
+      "議事録",
+      "本日中に共有いたします"
+    ],
+    "uchi_soto": {
+      "zone": "uchi",
+      "zone_label": "Uchi (内 · Atasan / Senior Internal)",
+      "hierarchy": "up",
+      "you_label": "Anda (Bawahan / Junior)",
+      "them_label": "Tanaka-buchō (Manajer)",
+      "tip_id": "Lawan bicara atasan internal (Uchi atas): gunakan Kenjōgo untuk tindakan Anda dan Sonkeigo untuk tindakan atasan."
+    }
   },
   {
     "id": "biz-meetings-05",
@@ -354,7 +543,19 @@
         "feedback_id": "Cukup sopan dan jelas. Untuk level Direktur, 恐れ入ります + お伺いできますでしょうか lebih ideal."
       }
     ],
-    "key_vocab": ["音声が途切れる", "目標数値", "お伺いできますでしょうか"]
+    "key_vocab": [
+      "音声が途切れる",
+      "目標数値",
+      "お伺いできますでしょうか"
+    ],
+    "uchi_soto": {
+      "zone": "uchi",
+      "zone_label": "Uchi (内 · Atasan / Senior Internal)",
+      "hierarchy": "up",
+      "you_label": "Anda (Bawahan / Junior)",
+      "them_label": "Nakamura-shachō (Direktur)",
+      "tip_id": "Lawan bicara atasan internal (Uchi atas): gunakan Kenjōgo untuk tindakan Anda dan Sonkeigo untuk tindakan atasan."
+    }
   },
   {
     "id": "biz-apologies-01",
@@ -389,7 +590,46 @@
         "feedback_id": "Cukup sopan, tapi terhadap klien lebih baik gunakan ございません serta お送りいたします."
       }
     ],
-    "key_vocab": ["大変申し訳ございません", "確認不足", "直ちに最新版をお送りいたします"]
+    "key_vocab": [
+      "大変申し訳ございません",
+      "確認不足",
+      "直ちに最新版をお送りいたします"
+    ],
+    "uchi_soto": {
+      "zone": "soto",
+      "zone_label": "Soto (外 · Pihak Eksternal)",
+      "hierarchy": "up",
+      "you_label": "Anda & Perusahaan (Uchi 内)",
+      "them_label": "Klien (Kobayashi-sama)",
+      "tip_id": "Lawan bicara pihak luar (Soto): tinggikan mereka dengan Sonkeigo, dan rendahkan diri sendiri maupun atasan/tim sendiri (tanpa gelar 〜さん/部長) dengan Kenjōgo."
+    },
+    "follow_up": {
+      "npc_line_ruby": "そうですか……。<ruby>今回<rt>こんかい</rt></ruby>の<ruby>件<rt>けん</rt></ruby>、<ruby>再発防止策<rt>さいはつぼうしさく</rt></ruby>はいつまでに<ruby>共有<rt>きょうゆう</rt></ruby>いただけますか？",
+      "npc_line_id": "Begitu ya... Untuk kejadian ini, kapan langkah pencegahan terulangnya bisa dibagikan kepada kami?",
+      "choices": [
+        {
+          "id": "f1",
+          "text_ruby": "<ruby>明日<rt>あした</rt></ruby>の<ruby>午前中<rt>ごぜんちゅう</rt></ruby>までに<ruby>書面<rt>しょめん</rt></ruby>にてご<ruby>報告<rt>ほうこく</rt></ruby>いたします。<ruby>重<rt>かさ</rt></ruby>ねてお<ruby>詫<rt>わ</rt></ruby>び<ruby>申<rt>もう</rt></ruby>し<ruby>上<rt>あ</rt></ruby>げます。",
+          "politeness": "optimal",
+          "score": 100,
+          "feedback_id": "Luar biasa! Menjawab dengan tenggat pasti (besok pagi), format jelas (書面にて), dan menutup dengan permintaan maaf mendalam (重ねてお詫び申し上げます)."
+        },
+        {
+          "id": "f2",
+          "text_ruby": "なるべく<ruby>早<rt>はや</rt></ruby>く<ruby>送<rt>おく</rt></ruby>りますね。",
+          "politeness": "too_casual",
+          "score": 30,
+          "feedback_id": "Terlalu santai (〜ますね) dan tidak memberi kepastian waktu kepada klien yang sedang kecewa."
+        },
+        {
+          "id": "f3",
+          "text_ruby": "<ruby>明日<rt>あした</rt></ruby>までに<ruby>連絡<rt>れんらく</rt></ruby>いたします。すみませんでした。",
+          "politeness": "acceptable",
+          "score": 70,
+          "feedback_id": "Cukup baik, tetapi ke klien eksternal gunakan お詫び申し上げます / 申し訳ございません alih-alih すみませんでした."
+        }
+      ]
+    }
   },
   {
     "id": "biz-apologies-02",
@@ -424,7 +664,19 @@
         "feedback_id": "Sudah meminta maaf, tetapi kata 後で (nanti) membuat klien makin cemas. Selalu sebutkan tenggat waktu callback."
       }
     ],
-    "key_vocab": ["ご迷惑をおかけし", "至急確認", "折り返しご連絡いたします"]
+    "key_vocab": [
+      "ご迷惑をおかけし",
+      "至急確認",
+      "折り返しご連絡いたします"
+    ],
+    "uchi_soto": {
+      "zone": "soto",
+      "zone_label": "Soto (外 · Pihak Eksternal)",
+      "hierarchy": "up",
+      "you_label": "Anda & Perusahaan (Uchi 内)",
+      "them_label": "Klien (Takahashi-sama)",
+      "tip_id": "Lawan bicara pihak luar (Soto): tinggikan mereka dengan Sonkeigo, dan rendahkan diri sendiri maupun atasan/tim sendiri (tanpa gelar 〜さん/部長) dengan Kenjōgo."
+    }
   },
   {
     "id": "biz-apologies-03",
@@ -459,7 +711,19 @@
         "feedback_id": "Terlalu singkat dan tidak langsung meluruskan angka yang benar untuk peserta rapat."
       }
     ],
-    "key_vocab": ["ご指摘ありがとうございます", "正しい数値", "修正版を共有いたします"]
+    "key_vocab": [
+      "ご指摘ありがとうございます",
+      "正しい数値",
+      "修正版を共有いたします"
+    ],
+    "uchi_soto": {
+      "zone": "uchi",
+      "zone_label": "Uchi (内 · Atasan / Senior Internal)",
+      "hierarchy": "up",
+      "you_label": "Anda (Bawahan / Junior)",
+      "them_label": "Tanaka-buchō (Manajer)",
+      "tip_id": "Lawan bicara atasan internal (Uchi atas): gunakan Kenjōgo untuk tindakan Anda dan Sonkeigo untuk tindakan atasan."
+    }
   },
   {
     "id": "biz-apologies-04",
@@ -494,7 +758,19 @@
         "feedback_id": "Terlalu ringkas untuk email klien yang menunggu 2 hari."
       }
     ],
-    "key_vocab": ["返信が遅くなり", "以下のとおり", "ご回答いたします"]
+    "key_vocab": [
+      "返信が遅くなり",
+      "以下のとおり",
+      "ご回答いたします"
+    ],
+    "uchi_soto": {
+      "zone": "soto",
+      "zone_label": "Soto (外 · Pihak Eksternal)",
+      "hierarchy": "up",
+      "you_label": "Anda & Perusahaan (Uchi 内)",
+      "them_label": "Klien (Itō-sama)",
+      "tip_id": "Lawan bicara pihak luar (Soto): tinggikan mereka dengan Sonkeigo, dan rendahkan diri sendiri maupun atasan/tim sendiri (tanpa gelar 〜さん/部長) dengan Kenjōgo."
+    }
   },
   {
     "id": "biz-client-01",
@@ -529,7 +805,46 @@
         "feedback_id": "いらっしゃいませ dipakai di toko/restoran, bukan kantor B2B; さん juga kurang formal dibanding 様."
       }
     ],
-    "key_vocab": ["いつもお世話になっております", "ご案内いたします", "こちらへどうぞ"]
+    "key_vocab": [
+      "いつもお世話になっております",
+      "ご案内いたします",
+      "こちらへどうぞ"
+    ],
+    "uchi_soto": {
+      "zone": "soto",
+      "zone_label": "Soto (外 · Pihak Eksternal)",
+      "hierarchy": "up",
+      "you_label": "Anda & Perusahaan (Uchi 内)",
+      "them_label": "Yamamoto-sama (Klien)",
+      "tip_id": "Lawan bicara pihak luar (Soto): tinggikan mereka dengan Sonkeigo, dan rendahkan diri sendiri maupun atasan/tim sendiri (tanpa gelar 〜さん/部長) dengan Kenjōgo."
+    },
+    "follow_up": {
+      "npc_line_ruby": "ありがとうございます。ところで、そちらの<ruby>田中部長<rt>たなかぶちょう</rt></ruby>は<ruby>本日<rt>ほんじつ</rt></ruby>いらっしゃいますか？",
+      "npc_line_id": "Terima kasih. Ngomong-ngomong, apakah Manajer Tanaka dari perusahaan Anda ada hari ini?",
+      "choices": [
+        {
+          "id": "f1",
+          "text_ruby": "<ruby>申<rt>もう</rt></ruby>し<ruby>訳<rt>わけ</rt></ruby>ございません。<ruby>田中<rt>たなか</rt></ruby>はただいま<ruby>外出<rt>がいしゅつ</rt></ruby>しておりまして、16<ruby>時<rt>じ</rt></ruby>に<ruby>戻<rt>もど</rt></ruby>る<ruby>予定<rt>よてい</rt></ruby>でございます。",
+          "politeness": "optimal",
+          "score": 100,
+          "feedback_id": "Aturan Uchi-Soto 100% sempurna! Kepada klien (Soto), atasan kita sendiri (Uchi) disebut tanpa gelar (田中, bukan 田中部長) dan tidak diberi Sonkeigo."
+        },
+        {
+          "id": "f2",
+          "text_ruby": "<ruby>田中部長<rt>たなかぶちょう</rt></ruby>はただいまお<ruby>出<rt>で</rt></ruby>かけになっていらっしゃいます。",
+          "politeness": "over_polite",
+          "score": 35,
+          "feedback_id": "Jebakan klasik Uchi-Soto! Jangan pernah memakai gelar 部長 atau Sonkeigo (お出かけになっていらっしゃいます) untuk atasan sendiri saat berbicara dengan klien eksternal."
+        },
+        {
+          "id": "f3",
+          "text_ruby": "<ruby>田中<rt>たなか</rt></ruby>は<ruby>今<rt>いま</rt></ruby>いません。16<ruby>時<rt>じ</rt></ruby>に<ruby>帰<rt>かえ</rt></ruby>ります。",
+          "politeness": "too_casual",
+          "score": 55,
+          "feedback_id": "Menghilangkan gelar 部長 sudah benar, tapi bahasanya terlalu datar untuk klien—gunakan 外出しておりまして / 戻る予定でございます."
+        }
+      ]
+    }
   },
   {
     "id": "biz-client-02",
@@ -564,7 +879,46 @@
         "feedback_id": "Makna tersampaikan cukup sopan, tetapi pemakaian いたしかねます dan ご提案可能です membuat posisi perusahaan jauh lebih profesional."
       }
     ],
-    "key_vocab": ["対応いたしかねます", "年間契約", "ご提案可能です"]
+    "key_vocab": [
+      "対応いたしかねます",
+      "年間契約",
+      "ご提案可能です"
+    ],
+    "uchi_soto": {
+      "zone": "soto",
+      "zone_label": "Soto (外 · Pihak Eksternal)",
+      "hierarchy": "up",
+      "you_label": "Anda & Perusahaan (Uchi 内)",
+      "them_label": "Klien (Morita-sama)",
+      "tip_id": "Lawan bicara pihak luar (Soto): tinggikan mereka dengan Sonkeigo, dan rendahkan diri sendiri maupun atasan/tim sendiri (tanpa gelar 〜さん/部長) dengan Kenjōgo."
+    },
+    "follow_up": {
+      "npc_line_ruby": "では、<ruby>来週<rt>らいしゅう</rt></ruby>の<ruby>火曜日<rt>かようび</rt></ruby>14<ruby>時<rt>じ</rt></ruby>に<ruby>御社<rt>おんしゃ</rt></ruby>へお<ruby>伺<rt>うかが</rt></ruby>いしますね。",
+      "npc_line_id": "Kalau begitu, saya akan berkunjung ke perusahaan Anda Selasa depan pukul 14:00 ya.",
+      "choices": [
+        {
+          "id": "f1",
+          "text_ruby": "<ruby>承知<rt>しょうち</rt></ruby>いたしました。<ruby>当日<rt>とうじつ</rt></ruby>お<ruby>目<rt>め</rt></ruby>にかかれますことを、<ruby>社員一同<rt>しゃいんいちどう</rt></ruby><ruby>心<rt>こころ</rt></ruby>よりお<ruby>待<rt>ま</rt></ruby>ち<ruby>申<rt>もう</rt></ruby>し<ruby>上<rt>あ</rt></ruby>げております。",
+          "politeness": "optimal",
+          "score": 100,
+          "feedback_id": "Sangat elegan! 承知いたしました + お目にかかる (Kenjōgo bertemu) + お待ち申し上げております adalah standar emas penyambutan klien."
+        },
+        {
+          "id": "f2",
+          "text_ruby": "<ruby>了解<rt>りょうかい</rt></ruby>です。<ruby>会社<rt>かいしゃ</rt></ruby>で<ruby>待<rt>ま</rt></ruby>っています。",
+          "politeness": "too_casual",
+          "score": 35,
+          "feedback_id": "了解です terlalu kasual untuk klien B2B. Gunakan 承知いたしました dan お待ちしております."
+        },
+        {
+          "id": "f3",
+          "text_ruby": "かしこまりました。<ruby>火曜日<rt>かようび</rt></ruby>14<ruby>時<rt>じ</rt></ruby>にお<ruby>待<rt>ま</rt></ruby>ちしております。",
+          "politeness": "acceptable",
+          "score": 85,
+          "feedback_id": "Sudah sangat sopan dan aman dipakai di dunia kerja nyata! Menambahkan お目にかかれるのを membuatnya lebih hangat lagi."
+        }
+      ]
+    }
   },
   {
     "id": "biz-client-03",
@@ -599,7 +953,19 @@
         "feedback_id": "Menyuruh klien menelepon ulang (かけ直してください) tidak sopan. Seharusnya kita menawarkan untuk menelepon balik."
       }
     ],
-    "key_vocab": ["只今外出しております", "戻る予定です", "いかがいたしましょうか"]
+    "key_vocab": [
+      "只今外出しております",
+      "戻る予定です",
+      "いかがいたしましょうか"
+    ],
+    "uchi_soto": {
+      "zone": "soto",
+      "zone_label": "Soto (外 · Pihak Eksternal)",
+      "hierarchy": "up",
+      "you_label": "Anda & Perusahaan (Uchi 内)",
+      "them_label": "Klien (Aoki-sama)",
+      "tip_id": "Lawan bicara pihak luar (Soto): tinggikan mereka dengan Sonkeigo, dan rendahkan diri sendiri maupun atasan/tim sendiri (tanpa gelar 〜さん/部長) dengan Kenjōgo."
+    }
   },
   {
     "id": "biz-client-04",
@@ -634,7 +1000,19 @@
         "feedback_id": "Terlalu biasa untuk klien bisnis; terkesan menagih."
       }
     ],
-    "key_vocab": ["お送りいたしました", "提案書", "ご覧いただけましたでしょうか"]
+    "key_vocab": [
+      "お送りいたしました",
+      "提案書",
+      "ご覧いただけましたでしょうか"
+    ],
+    "uchi_soto": {
+      "zone": "soto",
+      "zone_label": "Soto (外 · Pihak Eksternal)",
+      "hierarchy": "up",
+      "you_label": "Anda & Perusahaan (Uchi 内)",
+      "them_label": "Klien (Fujita-sama)",
+      "tip_id": "Lawan bicara pihak luar (Soto): tinggikan mereka dengan Sonkeigo, dan rendahkan diri sendiri maupun atasan/tim sendiri (tanpa gelar 〜さん/部長) dengan Kenjōgo."
+    }
   },
   {
     "id": "biz-client-05",
@@ -669,7 +1047,19 @@
         "feedback_id": "Cukup sopan, tapi 承知いたしました dan 伺います jauh lebih alami dalam bisnis Jepang."
       }
     ],
-    "key_vocab": ["承知いたしました", "御社", "伺います"]
+    "key_vocab": [
+      "承知いたしました",
+      "御社",
+      "伺います"
+    ],
+    "uchi_soto": {
+      "zone": "soto",
+      "zone_label": "Soto (外 · Pihak Eksternal)",
+      "hierarchy": "up",
+      "you_label": "Anda & Perusahaan (Uchi 内)",
+      "them_label": "Klien (Endō-sama)",
+      "tip_id": "Lawan bicara pihak luar (Soto): tinggikan mereka dengan Sonkeigo, dan rendahkan diri sendiri maupun atasan/tim sendiri (tanpa gelar 〜さん/部長) dengan Kenjōgo."
+    }
   },
   {
     "id": "biz-client-06",
@@ -704,6 +1094,18 @@
         "feedback_id": "Ramah dan sopan, namun frasa こちらこそ + 今後ともよろしくお願いいたします lebih berkesan secara profesional."
       }
     ],
-    "key_vocab": ["こちらこそ", "大変お世話になりました", "今後ともよろしくお願いいたします"]
+    "key_vocab": [
+      "こちらこそ",
+      "大変お世話になりました",
+      "今後ともよろしくお願いいたします"
+    ],
+    "uchi_soto": {
+      "zone": "soto",
+      "zone_label": "Soto (外 · Pihak Eksternal)",
+      "hierarchy": "up",
+      "you_label": "Anda & Perusahaan (Uchi 内)",
+      "them_label": "Klien (Sakurai-buchō)",
+      "tip_id": "Lawan bicara pihak luar (Soto): tinggikan mereka dengan Sonkeigo, dan rendahkan diri sendiri maupun atasan/tim sendiri (tanpa gelar 〜さん/部長) dengan Kenjōgo."
+    }
   }
 ]

@@ -3,61 +3,78 @@
    ========================================================================== */
 
 :root {
-  /* Brand & Ink Accents */
+  /* Kōzo Washi & Aiiro-Teal — Ordered, Cohesive Japanese Palette
+     Primary: Deep Pine Teal (#0F766E) | Accent: Muted Vermilion Shu-iro (#C84B31) | Neutrals: Washi & Sumi */
   --color-primary: #0F766E;
-  --color-primary-hover: #0C5F59;
+  --color-primary-hover: #0B5E58;
   --color-primary-btn: #0F766E;
-  --color-primary-btn-hover: #0C5F59;
-  --color-primary-light: #14B8A6;
+  --color-primary-btn-hover: #0B5E58;
+  --color-primary-light: #15998E;
   --color-primary-soft: rgba(15, 118, 110, 0.11);
-  --color-primary-tint: #EFF9F7;
-  --color-ink: #0F172A;
+  --color-primary-tint: rgba(15, 118, 110, 0.065);
+  --color-ink: #161C24;
 
-  /* Layered Neo-Washi Porcelain Surfaces (Light Mode Default) */
-  --color-bg: #F6F7F4;
-  --color-surface: #FFFFFF;
-  --color-surface-subtle: #F1F4F2;
-  --color-surface-inset: #ECEFEB;
-  --color-surface-hover: #F7FAF9;
-  --color-border: rgba(15, 23, 42, 0.085);
-  --color-border-strong: rgba(15, 23, 42, 0.16);
-  --color-border-subtle: rgba(15, 23, 42, 0.05);
+  /* Layered Kōzo Washi Paper Surfaces (Light Mode) */
+  --color-bg: #F6F4EF;
+  --color-bg-mesh:
+    radial-gradient(65% 50% at 15% 0%, rgba(15, 118, 110, 0.07) 0%, transparent 62%),
+    linear-gradient(180deg, #FAF8F4 0%, #F3F0E9 100%);
+  --color-surface: rgba(255, 255, 255, 0.92);
+  --color-surface-solid: #FFFFFF;
+  --color-surface-subtle: #F2F0EB;
+  --color-surface-inset: #EAE7E0;
+  --color-surface-hover: #F2F7F6;
+  --color-border: rgba(22, 28, 36, 0.10);
+  --color-border-strong: rgba(22, 28, 36, 0.18);
+  --color-border-subtle: rgba(22, 28, 36, 0.05);
+  --color-border-glow: rgba(15, 118, 110, 0.38);
 
   /* Typography Colors (WCAG AA+ Contrast) */
-  --color-text: #0F172A;
-  --color-text-secondary: #334155;
-  --color-text-muted: #5B6777;
+  --color-text: #161C24;
+  --color-text-secondary: #374151;
+  --color-text-muted: #5F6B7A;
   --color-text-inverse: #FFFFFF;
 
-  /* Semantic Craft Accents */
-  --color-hanko: #D9483B;
-  --color-hanko-soft: rgba(217, 72, 59, 0.10);
-  --color-hanko-text: #B43227;
+  /* Ordered Semantic Accents (Strictly Primary Teal, Muted Vermilion, Warm Ochre, Slate) */
+  --color-hanko: #C84B31;
+  --color-hanko-soft: rgba(200, 75, 49, 0.10);
+  --color-hanko-text: #A63B24;
 
-  --color-success: #10B981;
-  --color-success-soft: rgba(16, 185, 129, 0.12);
-  --color-success-text: #065F46;
+  --color-success: #0F766E;
+  --color-success-soft: rgba(15, 118, 110, 0.10);
+  --color-success-text: #0B5E58;
 
-  --color-amber: #D97706;
-  --color-amber-bright: #F59E0B;
-  --color-amber-soft: rgba(217, 119, 6, 0.12);
-  --color-amber-text: #92400E;
+  --color-amber: #B46A28;
+  --color-amber-bright: #C87B34;
+  --color-amber-soft: rgba(180, 106, 40, 0.11);
+  --color-amber-text: #8C511D;
 
-  --color-danger: #DC2626;
-  --color-danger-soft: rgba(220, 38, 38, 0.10);
-  --color-danger-text: #991B1B;
+  --color-danger: #C84B31;
+  --color-danger-soft: rgba(200, 75, 49, 0.10);
+  --color-danger-text: #A63B24;
 
-  --color-info: #2563EB;
-  --color-info-soft: rgba(37, 99, 235, 0.10);
-  --color-info-text: #1E40AF;
+  --color-info: #3D5A6C;
+  --color-info-soft: rgba(61, 90, 108, 0.10);
+  --color-info-text: #2D4554;
 
-  --color-indigo: #4F46E5;
-  --color-indigo-soft: rgba(79, 70, 229, 0.10);
-  --color-indigo-text: #3730A3;
+  --color-indigo: #3D5A6C;
+  --color-indigo-soft: rgba(61, 90, 108, 0.10);
+  --color-indigo-text: #2D4554;
 
-  --color-purple: #6D28D9;
-  --color-purple-soft: rgba(109, 40, 217, 0.10);
-  --color-purple-text: #5B21B6;
+  --color-purple: #4B5563;
+  --color-purple-soft: rgba(75, 85, 99, 0.09);
+  --color-purple-text: #374151;
+
+  /* Tonal, Non-Colorful Gradients (Single Hue Luminance Shifts) */
+  --grad-primary: linear-gradient(135deg, #13857C 0%, #0F766E 55%, #0C5C56 100%);
+  --grad-xp: linear-gradient(90deg, #0C5C56 0%, #0F766E 55%, #1A9E93 100%);
+  --grad-hero:
+    radial-gradient(62% 95% at 96% 12%, rgba(15, 118, 110, 0.09) 0%, transparent 60%),
+    linear-gradient(135deg, rgba(255, 255, 255, 0.96) 0%, rgba(246, 244, 239, 0.92) 100%);
+  --card-blur: 10px;
+  --ornament-color: #0F766E;
+  --ornament-accent: #C84B31;
+  --ornament-opacity: 0.065;
 
   /* Heatmap Intensity Scale (Matcha / Deep Teal) */
   --heat-0: #E6EAE7;
@@ -83,19 +100,20 @@
   --space-8: 32px;
   --space-10: 40px;
 
-  /* Radii */
+  /* Architectural Radii */
   --radius-sm: 7px;
-  --radius-md: 11px;
-  --radius-lg: 15px;
-  --radius-xl: 20px;
+  --radius-md: 10px;
+  --radius-lg: 13px;
+  --radius-xl: 16px;
   --radius-full: 9999px;
 
-  /* Realistic Multi-Layer Soft Shadows */
-  --shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.04);
-  --shadow-sm: 0 1px 2px rgba(15, 23, 42, 0.04), 0 3px 8px -2px rgba(15, 23, 42, 0.05);
-  --shadow-md: 0 2px 4px rgba(15, 23, 42, 0.04), 0 8px 20px -4px rgba(15, 23, 42, 0.08);
-  --shadow-lg: 0 4px 10px rgba(15, 23, 42, 0.06), 0 20px 44px -8px rgba(15, 23, 42, 0.16);
-  --shadow-focus: 0 0 0 3px rgba(15, 118, 110, 0.18);
+  /* Layered Colored Depth Shadows (Light Mode) */
+  --shadow-xs: 0 1px 2px rgba(22, 28, 36, 0.04);
+  --shadow-sm: 0 3px 12px -4px rgba(22, 28, 36, 0.07), 0 1px 2px rgba(22, 28, 36, 0.04);
+  --shadow-md: 0 8px 24px -8px rgba(22, 28, 36, 0.10), 0 2px 6px -2px rgba(15, 118, 110, 0.06);
+  --shadow-lg: 0 16px 38px -12px rgba(22, 28, 36, 0.16);
+  --shadow-hover-glow: 0 8px 20px -8px rgba(15, 118, 110, 0.18), 0 0 0 1px rgba(15, 118, 110, 0.22);
+  --shadow-focus: 0 0 0 3px rgba(15, 118, 110, 0.20);
 
   /* Layout Dimensions */
   --sidebar-width: 252px;
@@ -103,81 +121,100 @@
   --topbar-height: 58px;
 
   /* Tactile Motion Curves */
-  --transition-fast: 150ms cubic-bezier(0.22, 1, 0.36, 1);
-  --transition-base: 240ms cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 160ms cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-base: 260ms cubic-bezier(0.22, 1, 0.36, 1);
   --transition-spring: 380ms cubic-bezier(0.22, 1, 0.36, 1);
 
-  /* Ultra-Faint Seigaiha (青海波) Wave Pattern (<=2.8% opacity) */
-  --seigaiha-pattern: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='28' viewBox='0 0 56 28'%3E%3Cg fill='none' stroke='%230F766E' stroke-opacity='0.045' stroke-width='1'%3E%3Ccircle cx='28' cy='28' r='22'/%3E%3Ccircle cx='28' cy='28' r='16'/%3E%3Ccircle cx='28' cy='28' r='10'/%3E%3Ccircle cx='0' cy='28' r='22'/%3E%3Ccircle cx='0' cy='28' r='16'/%3E%3Ccircle cx='0' cy='28' r='10'/%3E%3Ccircle cx='56' cy='28' r='22'/%3E%3Ccircle cx='56' cy='28' r='16'/%3E%3Ccircle cx='56' cy='28' r='10'/%3E%3Ccircle cx='14' cy='14' r='22'/%3E%3Ccircle cx='14' cy='14' r='16'/%3E%3Ccircle cx='14' cy='14' r='10'/%3E%3Ccircle cx='42' cy='14' r='22'/%3E%3Ccircle cx='42' cy='14' r='16'/%3E%3Ccircle cx='42' cy='14' r='10'/%3E%3C/g%3E%3C/svg%3E");
+  /* Traditional Japanese Seigaiha (青海波) & Asanoha (麻の葉) SVG Patterns */
+  --seigaiha-pattern: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='32' viewBox='0 0 64 32'%3E%3Cg fill='none' stroke='%230D9488' stroke-opacity='0.065' stroke-width='1'%3E%3Ccircle cx='32' cy='32' r='26'/%3E%3Ccircle cx='32' cy='32' r='19'/%3E%3Ccircle cx='32' cy='32' r='12'/%3E%3Ccircle cx='0' cy='32' r='26'/%3E%3Ccircle cx='0' cy='32' r='19'/%3E%3Ccircle cx='0' cy='32' r='12'/%3E%3Ccircle cx='64' cy='32' r='26'/%3E%3Ccircle cx='64' cy='32' r='19'/%3E%3Ccircle cx='64' cy='32' r='12'/%3E%3Ccircle cx='16' cy='16' r='26'/%3E%3Ccircle cx='16' cy='16' r='19'/%3E%3Ccircle cx='16' cy='16' r='12'/%3E%3Ccircle cx='48' cy='16' r='26'/%3E%3Ccircle cx='48' cy='16' r='19'/%3E%3Ccircle cx='48' cy='16' r='12'/%3E%3C/g%3E%3C/svg%3E");
+  --asanoha-pattern: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48' viewBox='0 0 48 48'%3E%3Cg fill='none' stroke='%230F766E' stroke-opacity='0.05' stroke-width='0.9'%3E%3Cpath d='M24 0L48 24L24 48L0 24Z'/%3E%3Cpath d='M24 0V48M0 24H48M0 0L48 48M48 0L0 48'/%3E%3C/g%3E%3C/svg%3E");
 }
 
-/* Deep Sumi Slate Dark Mode (Never harsh #000000) */
+/* Sumi & Aiiro Dark Mode — Deep Charcoal-Slate with Ordered Monochromatic Teal Depth */
 [data-theme="dark"] {
-  --color-primary: #14B8A6;
-  --color-primary-hover: #0D9488;
-  --color-primary-btn: #0D9488;
-  --color-primary-btn-hover: #0F766E;
-  --color-primary-light: #2DD4BF;
-  --color-primary-soft: rgba(45, 212, 191, 0.14);
-  --color-primary-tint: rgba(20, 184, 166, 0.11);
+  --color-primary: #2AB3A6;
+  --color-primary-hover: #1E968B;
+  --color-primary-btn: #0F766E;
+  --color-primary-btn-hover: #13857C;
+  --color-primary-light: #4CC9BD;
+  --color-primary-soft: rgba(42, 179, 166, 0.15);
+  --color-primary-tint: rgba(42, 179, 166, 0.10);
   --color-ink: #F1F5F9;
 
-  --color-bg: #0E131A;
-  --color-surface: #151C26;
-  --color-surface-subtle: #1B2431;
-  --color-surface-inset: #111720;
-  --color-surface-hover: #212C3C;
-  --color-border: rgba(226, 232, 240, 0.09);
-  --color-border-strong: rgba(226, 232, 240, 0.18);
-  --color-border-subtle: rgba(226, 232, 240, 0.05);
+  --color-bg: #0B1017;
+  --color-bg-mesh:
+    radial-gradient(62% 48% at 14% 0%, rgba(15, 118, 110, 0.14) 0%, transparent 62%),
+    linear-gradient(170deg, #0B1017 0%, #101722 60%, #131C29 100%);
+  --color-surface: rgba(20, 28, 40, 0.80);
+  --color-surface-solid: #141C28;
+  --color-surface-subtle: rgba(28, 38, 53, 0.62);
+  --color-surface-inset: rgba(14, 20, 30, 0.78);
+  --color-surface-hover: rgba(32, 44, 61, 0.82);
+  --color-border: rgba(203, 213, 225, 0.11);
+  --color-border-strong: rgba(203, 213, 225, 0.21);
+  --color-border-subtle: rgba(203, 213, 225, 0.06);
+  --color-border-glow: rgba(42, 179, 166, 0.42);
 
-  --color-text: #F1F5F9;
-  --color-text-secondary: #CBD5E1;
-  --color-text-muted: #94A3B8;
-  --color-text-inverse: #0E131A;
+  --color-text: #EDF2F7;
+  --color-text-secondary: #C5D0DC;
+  --color-text-muted: #8B9BB0;
+  --color-text-inverse: #0B1017;
 
-  --color-hanko: #F06458;
-  --color-hanko-soft: rgba(240, 100, 88, 0.16);
-  --color-hanko-text: #FCA5A5;
+  --color-hanko: #E06C53;
+  --color-hanko-soft: rgba(224, 108, 83, 0.16);
+  --color-hanko-text: #F2A08E;
 
-  --color-success: #34D399;
-  --color-success-soft: rgba(52, 211, 153, 0.15);
-  --color-success-text: #6EE7B7;
+  --color-success: #2AB3A6;
+  --color-success-soft: rgba(42, 179, 166, 0.15);
+  --color-success-text: #6AD8CE;
 
-  --color-amber: #F59E0B;
-  --color-amber-bright: #FBBF24;
-  --color-amber-soft: rgba(245, 158, 11, 0.16);
-  --color-amber-text: #FDE68A;
+  --color-amber: #D99552;
+  --color-amber-bright: #E5AA6E;
+  --color-amber-soft: rgba(217, 149, 82, 0.15);
+  --color-amber-text: #F0C699;
 
-  --color-danger: #F87171;
-  --color-danger-soft: rgba(248, 113, 113, 0.16);
-  --color-danger-text: #FCA5A5;
+  --color-danger: #E06C53;
+  --color-danger-soft: rgba(224, 108, 83, 0.16);
+  --color-danger-text: #F2A08E;
 
-  --color-info: #60A5FA;
-  --color-info-soft: rgba(96, 165, 250, 0.15);
-  --color-info-text: #93C5FD;
+  --color-info: #7DA0B5;
+  --color-info-soft: rgba(125, 160, 181, 0.15);
+  --color-info-text: #B4CBD9;
 
-  --color-indigo: #818CF8;
-  --color-indigo-soft: rgba(129, 140, 248, 0.16);
-  --color-indigo-text: #C7D2FE;
+  --color-indigo: #7DA0B5;
+  --color-indigo-soft: rgba(125, 160, 181, 0.15);
+  --color-indigo-text: #B4CBD9;
 
-  --color-purple: #A78BFA;
-  --color-purple-soft: rgba(167, 139, 250, 0.15);
-  --color-purple-text: #DDD6FE;
+  --color-purple: #94A3B8;
+  --color-purple-soft: rgba(148, 163, 184, 0.14);
+  --color-purple-text: #CBD5E1;
 
-  --heat-0: #1E2735;
-  --heat-1: #134E4A;
-  --heat-2: #0F766E;
-  --heat-3: #14B8A6;
-  --heat-4: #5EEAD4;
+  /* Ordered Tonal Gradients (Dark Mode — Zero Rainbow Clutter) */
+  --grad-primary: linear-gradient(135deg, #169488 0%, #0F766E 58%, #0C5C56 100%);
+  --grad-xp: linear-gradient(90deg, #0F766E 0%, #1FA396 60%, #4CC9BD 100%);
+  --grad-hero:
+    radial-gradient(64% 95% at 96% 10%, rgba(42, 179, 166, 0.12) 0%, transparent 58%),
+    linear-gradient(135deg, rgba(22, 31, 45, 0.90) 0%, rgba(16, 23, 34, 0.86) 100%);
+  --card-blur: 14px;
+  --ornament-color: #2AB3A6;
+  --ornament-accent: #E06C53;
+  --ornament-opacity: 0.07;
+
+  --heat-0: #1A2332;
+  --heat-1: #134643;
+  --heat-2: #0F6E67;
+  --heat-3: #1C9B8F;
+  --heat-4: #4CC9BD;
 
   --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.35);
-  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.4), 0 4px 12px -2px rgba(0, 0, 0, 0.35);
-  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.45), 0 12px 28px -6px rgba(0, 0, 0, 0.4);
-  --shadow-lg: 0 10px 28px rgba(0, 0, 0, 0.55), 0 24px 56px -10px rgba(0, 0, 0, 0.65);
-  --shadow-focus: 0 0 0 3px rgba(45, 212, 191, 0.24);
+  --shadow-sm: 0 6px 20px -6px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.04);
+  --shadow-md: 0 12px 32px -10px rgba(0, 0, 0, 0.55);
+  --shadow-lg: 0 20px 48px -12px rgba(0, 0, 0, 0.68);
+  --shadow-hover-glow: 0 10px 26px -8px rgba(42, 179, 166, 0.22);
+  --shadow-focus: 0 0 0 3px rgba(42, 179, 166, 0.26);
 
-  --seigaiha-pattern: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='28' viewBox='0 0 56 28'%3E%3Cg fill='none' stroke='%232DD4BF' stroke-opacity='0.05' stroke-width='1'%3E%3Ccircle cx='28' cy='28' r='22'/%3E%3Ccircle cx='28' cy='28' r='16'/%3E%3Ccircle cx='28' cy='28' r='10'/%3E%3Ccircle cx='0' cy='28' r='22'/%3E%3Ccircle cx='0' cy='28' r='16'/%3E%3Ccircle cx='0' cy='28' r='10'/%3E%3Ccircle cx='56' cy='28' r='22'/%3E%3Ccircle cx='56' cy='28' r='16'/%3E%3Ccircle cx='56' cy='28' r='10'/%3E%3Ccircle cx='14' cy='14' r='22'/%3E%3Ccircle cx='14' cy='14' r='16'/%3E%3Ccircle cx='14' cy='14' r='10'/%3E%3Ccircle cx='42' cy='14' r='22'/%3E%3Ccircle cx='42' cy='14' r='16'/%3E%3Ccircle cx='42' cy='14' r='10'/%3E%3C/g%3E%3C/svg%3E");
+  --seigaiha-pattern: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='32' viewBox='0 0 64 32'%3E%3Cg fill='none' stroke='%232AB3A6' stroke-opacity='0.065' stroke-width='1'%3E%3Ccircle cx='32' cy='32' r='26'/%3E%3Ccircle cx='32' cy='32' r='19'/%3E%3Ccircle cx='32' cy='32' r='12'/%3E%3Ccircle cx='0' cy='32' r='26'/%3E%3Ccircle cx='0' cy='32' r='19'/%3E%3Ccircle cx='0' cy='32' r='12'/%3E%3Ccircle cx='64' cy='32' r='26'/%3E%3Ccircle cx='64' cy='32' r='19'/%3E%3Ccircle cx='64' cy='32' r='12'/%3E%3Ccircle cx='16' cy='16' r='26'/%3E%3Ccircle cx='16' cy='16' r='19'/%3E%3Ccircle cx='16' cy='16' r='12'/%3E%3Ccircle cx='48' cy='16' r='26'/%3E%3Ccircle cx='48' cy='16' r='19'/%3E%3Ccircle cx='48' cy='16' r='12'/%3E%3C/g%3E%3C/svg%3E");
+  --asanoha-pattern: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48' viewBox='0 0 48 48'%3E%3Cg fill='none' stroke='%232AB3A6' stroke-opacity='0.055' stroke-width='0.9'%3E%3Cpath d='M24 0L48 24L24 48L0 24Z'/%3E%3Cpath d='M24 0V48M0 24H48M0 0L48 48M48 0L0 48'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 /* Base Reset */
@@ -218,9 +255,12 @@ a {
    ========================================================================== */
 .jp {
   font-family: var(--font-jp);
-  line-height: 2.0;
+  line-height: 1.95;
   letter-spacing: 0.015em;
   font-feature-settings: "palt" 1;
+  word-break: keep-all;
+  overflow-wrap: break-word;
+  line-break: strict;
 }
 
 .jp-serif {

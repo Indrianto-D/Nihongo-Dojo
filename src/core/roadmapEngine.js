@@ -83,8 +83,8 @@ export function evaluateGuidedRoadmap(state, { kanjiItems = [], grammarList = []
       stepNum: 5,
       title: `Tes Asesmen Kenaikan ${recommendedTier}`,
       desc: tierAssessment?.passed
-        ? `Lulus (${tierAssessment.pct}%) · Siap naik tingkat!`
-        : 'Cek diagnostik 12 soal (~5 mnt) · Opsional / bisa langsung coba',
+        ? `Lulus (${tierAssessment.pct}%) · Siap naik tingkat`
+        : 'Cek diagnostik 12 soal (~5 menit)',
       progressPct: tierAssessment?.passed ? 100 : (tierAssessment ? tierAssessment.pct : 0),
       done: Boolean(tierAssessment?.passed),
       action: 'assessment',
@@ -92,17 +92,17 @@ export function evaluateGuidedRoadmap(state, { kanjiItems = [], grammarList = []
     }
   ];
 
-  // Assign non-locking advisory status: first undone step is 'Direkomendasikan', others 'Opsional / Bisa Lompat'
-  let foundRecommended = false;
+  // Assign clean step status without decorative badges
+  let foundCurrent = false;
   const steps = rawSteps.map((s) => {
     if (s.done) {
-      return { ...s, status: 'done', badgeText: 'Selesai', badgeCls: 'badge-success' };
+      return { ...s, status: 'done', statusLabel: 'Selesai' };
     }
-    if (!foundRecommended) {
-      foundRecommended = true;
-      return { ...s, status: 'recommended', badgeText: 'Direkomendasikan', badgeCls: 'badge-primary' };
+    if (!foundCurrent) {
+      foundCurrent = true;
+      return { ...s, status: 'recommended', statusLabel: 'Langkah berikutnya' };
     }
-    return { ...s, status: 'optional', badgeText: 'Opsional / Bisa Lompat', badgeCls: 'badge' };
+    return { ...s, status: 'optional', statusLabel: '' };
   });
 
   return {
