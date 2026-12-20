@@ -417,8 +417,9 @@ export function injectArenaStyles() {
       to { opacity: 1; transform: translateX(0); }
     }
     @keyframes qaCashFlash {
-      0% { box-shadow: 0 0 0 0 rgba(15, 118, 110, 0.55); }
-      100% { box-shadow: 0 0 0 18px rgba(15, 118, 110, 0); }
+      0% { transform: scale(0.98); opacity: 0.72; }
+      45% { transform: scale(1.02); opacity: 1; }
+      100% { transform: scale(1); opacity: 1; }
     }
     @keyframes qaSpotlightSweep {
       0%, 60% { transform: translateX(-110%); }

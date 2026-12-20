@@ -19,7 +19,7 @@ import {
 import { icon, svgFlameAnimated } from './core/icons.js';
 import { applyKanjiFont } from './core/fontManager.js';
 import { observeCustomSelects } from './core/customSelect.js';
-import { getLinguisticsSearchIndex } from './modules/curriculum/linguisticsLabTab.js';
+import { bindAudioTriggers, triggerStateGlow } from './core/uiPrimitives.js';
 
 const TRACK_LABELS = {
   school: 'Sekolah Jepang (SD 1–6 & SMP/SMA)',
@@ -41,7 +41,7 @@ function showToast(message, variant = 'default', onClick = null) {
   setTimeout(() => {
     el.style.opacity = '0';
     el.style.transform = 'translateY(8px)';
-    el.style.transition = 'all 180ms ease';
+    el.style.transition = 'transform 180ms ease, opacity 180ms ease';
     setTimeout(() => el.remove(), 200);
   }, onClick ? 6000 : 2800);
 }
@@ -94,6 +94,7 @@ async function bootstrap() {
   const btnToggleSidebar = document.getElementById('btn-toggle-sidebar');
   const trackSwitcher = document.getElementById('track-switcher');
   const btnFurigana = document.getElementById('btn-furigana-toggle');
+  const btnThemeToggle = document.getElementById('btn-theme-toggle');
   const furiganaLabel = document.getElementById('furigana-mode-label');
   const topbarLevelBadge = document.getElementById('topbar-level-badge');
   const topbarXpFill = document.getElementById('topbar-xp-fill');
@@ -107,8 +108,9 @@ async function bootstrap() {
   document.getElementById('streak-icon-slot').innerHTML = svgFlameAnimated(16);
   document.getElementById('modal-search-icon').innerHTML = icon('search', 18);
 
-  // Enable click-to-reveal on <ruby> tags in hover mode & auto-upgrade <select> to custom dropdowns
+  // Enable click-to-reveal on <ruby> tags in hover mode, audio triggers & auto-upgrade <select>
   bindRubyTapReveal();
+  bindAudioTriggers(moduleRoot);
   observeCustomSelects(moduleRoot);
 
   // Router reference (assigned right after creation)
@@ -131,6 +133,7 @@ async function bootstrap() {
     onRouteChange: (activeId) => {
       updateSidebarActive(activeId);
       updateMobileNavActive(activeId);
+      triggerStateGlow('study', 0);
     }
   });
 
@@ -268,7 +271,14 @@ async function bootstrap() {
     const { preferences, profile } = state;
 
     // Theme & Real-World Kanji Font
-    document.documentElement.dataset.theme = preferences.theme === 'dark' ? 'dark' : 'light';
+    const isDark = preferences.theme === 'dark';
+    document.documentElement.dataset.theme = isDark ? 'dark' : 'light';
+    const metaTheme = document.querySelector('meta[name="theme-color"]');
+    if (metaTheme) metaTheme.setAttribute('content', isDark ? '#0B0D13' : '#F7F5F0');
+    if (btnThemeToggle) {
+      btnThemeToggle.innerHTML = icon(isDark ? 'sun' : 'moon', 16);
+      btnThemeToggle.title = isDark ? 'Beralih ke Mode Terang (Frosted Washi)' : 'Beralih ke Mode Gelap (Sumi Bioluminescence)';
+    }
     applyKanjiFont(preferences.kanjiFont || 'shippori-mincho');
 
     // Sidebar collapse
@@ -319,6 +329,11 @@ async function bootstrap() {
   }
 
   btnFurigana.addEventListener('click', cycleFurigana);
+  btnThemeToggle?.addEventListener('click', () => {
+    const nextTheme = store.getState().preferences.theme === 'dark' ? 'light' : 'dark';
+    store.setPreference('theme', nextTheme);
+    showToast(nextTheme === 'dark' ? 'Mode Gelap: Sumi & Bioluminescence' : 'Mode Terang: Frosted Washi');
+  });
 
   // React to Store & Gamification Events
   store.subscribe(syncChrome);
@@ -333,6 +348,7 @@ async function bootstrap() {
   });
 
   eventBus.on('xp:awarded', ({ amount, reason, leveledUp, levelInfo }) => {
+    triggerStateGlow('correct', 1000);
     const suffix = reason ? ` · ${reason}` : '';
     showToast(`+${amount} XP${suffix}`, 'xp');
     if (leveledUp) {
@@ -340,6 +356,10 @@ async function bootstrap() {
         showToast(`Naik Level ${levelInfo.level}! Peringkat: ${levelInfo.rank.title} (${levelInfo.rank.jp})`, 'level');
       }, 450);
     }
+  });
+
+  eventBus.on('answer:wrong', () => {
+    triggerStateGlow('wrong', 900);
   });
 
   eventBus.on('quest:completed', (q) => {
@@ -357,6 +377,31 @@ async function bootstrap() {
   let searchOpen = false;
   let searchItems = [];
   let selectedResultIdx = 0;
+  let cachedKanjiIndex = null;
+  let cachedLingIdx = null;
+  let searchDebounceTimer = null;
+
+  function getKanjiSearchPool(kanjiList) {
+    if (cachedKanjiIndex && cachedKanjiIndex.source === kanjiList) return cachedKanjiIndex;
+    const enrichedSorted = [...kanjiList].sort((a, b) => (b.meanings_id?.length || 0) - (a.meanings_id?.length || 0));
+    const entries = kanjiList.map((k) => ({
+      k,
+      hay: [
+        k.char,
+        k.school_tier,
+        k.jlpt,
+        ...(k.onyomi || []),
+        ...(k.kunyomi || []),
+        ...(k.meanings_id || []),
+        ...(k.meanings_en || []),
+        ...(k.tags || [])
+      ]
+        .join(' ')
+        .toLowerCase()
+    }));
+    cachedKanjiIndex = { source: kanjiList, enrichedSorted, entries };
+    return cachedKanjiIndex;
+  }
 
   async function openQuickSearch() {
     searchOpen = true;
@@ -386,28 +431,12 @@ async function bootstrap() {
 
     const groups = [];
 
-    // 1. Kanji matches (prioritize enriched Indonesian entries)
+    // 1. Kanji matches (memoized haystack, prioritize enriched Indonesian entries)
     if (router.isModuleEnabled('kanji-dojo')) {
-      const kanjiPool = kanjiData.items || [];
-      const sortedKanji = q
-        ? kanjiPool
-        : [...kanjiPool].sort((a, b) => (b.meanings_id?.length || 0) - (a.meanings_id?.length || 0));
+      const idxPool = getKanjiSearchPool(kanjiData.items || []);
       const items = [];
-      for (const k of sortedKanji) {
-        if (items.length >= 6) break;
-        const hay = [
-          k.char,
-          k.school_tier,
-          k.jlpt,
-          ...(k.onyomi || []),
-          ...(k.kunyomi || []),
-          ...(k.meanings_id || []),
-          ...(k.meanings_en || []),
-          ...(k.tags || [])
-        ]
-          .join(' ')
-          .toLowerCase();
-        if (!q || hay.includes(q)) {
+      if (!q) {
+        for (const k of idxPool.enrichedSorted.slice(0, 6)) {
           const meaning = (k.meanings_id && k.meanings_id.length ? k.meanings_id : k.meanings_en || []).slice(0, 3).join(', ');
           items.push({
             type: 'Kanji',
@@ -419,6 +448,23 @@ async function bootstrap() {
             moduleId: 'kanji-dojo',
             params: { char: k.char }
           });
+        }
+      } else {
+        for (const { k, hay } of idxPool.entries) {
+          if (items.length >= 6) break;
+          if (hay.includes(q)) {
+            const meaning = (k.meanings_id && k.meanings_id.length ? k.meanings_id : k.meanings_en || []).slice(0, 3).join(', ');
+            items.push({
+              type: 'Kanji',
+              badgeClass: `badge-jlpt-${k.jlpt}`,
+              badgeText: k.jlpt,
+              lead: `<span class="jp-serif" style="font-size: 20px; font-weight: 700; width: 32px; text-align: center; color: var(--color-primary);">${escapeHtml(k.char)}</span>`,
+              title: `${meaning || 'Kanji'}`,
+              meta: `${k.school_tier} · ${(k.onyomi || []).slice(0, 2).join(' / ') || (k.kunyomi || []).slice(0, 2).join(' / ')}`,
+              moduleId: 'kanji-dojo',
+              params: { char: k.char }
+            });
+          }
         }
       }
       if (items.length) groups.push({ label: 'Kanji Dojo', items });
@@ -492,7 +538,15 @@ async function bootstrap() {
             });
           }
         }
-        const lingIdx = getLinguisticsSearchIndex();
+        if (!cachedLingIdx) {
+          try {
+            const mod = await import('./modules/curriculum/linguisticsLabTab.js');
+            cachedLingIdx = mod.getLinguisticsSearchIndex();
+          } catch {
+            cachedLingIdx = { synonyms: [], pitch: [], counters: [] };
+          }
+        }
+        const lingIdx = cachedLingIdx;
         for (const entry of [...lingIdx.synonyms, ...lingIdx.pitch, ...lingIdx.counters]) {
           if (items.length >= 14) break;
           if (entry.hay.includes(q)) {
@@ -617,7 +671,10 @@ async function bootstrap() {
 
   searchInput.addEventListener('input', () => {
     selectedResultIdx = 0;
-    renderQuickSearchResults(searchInput.value);
+    if (searchDebounceTimer) clearTimeout(searchDebounceTimer);
+    searchDebounceTimer = setTimeout(() => {
+      renderQuickSearchResults(searchInput.value);
+    }, 80);
   });
 
   searchInput.addEventListener('keydown', (e) => {

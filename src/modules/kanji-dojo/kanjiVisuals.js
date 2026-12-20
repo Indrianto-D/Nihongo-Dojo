@@ -323,8 +323,8 @@ export function injectKanjiDojoFxStyles() {
     }
 
     @keyframes kdNodePulse {
-      0%, 100% { box-shadow: 0 0 0 2px rgba(15, 118, 110, 0.16); }
-      50% { box-shadow: 0 0 0 5px rgba(20, 184, 166, 0.28); }
+      0%, 100% { transform: scale(1); opacity: 0.92; }
+      50% { transform: scale(1.05); opacity: 1; }
     }
 
     /* 3. Illustrated Mnemonic Story Card */

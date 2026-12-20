@@ -7,16 +7,39 @@
   <meta name="description" content="Aplikasi belajar bahasa Jepang desktop-first untuk Kanji SD–SMA & JLPT N5–N1, SRS Flashcard, Quiz Arena, Kurikulum Buku Teks, dan Simulator Keigo Bisnis." />
   <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
   <link rel="apple-touch-icon" href="./assets/icon-192.png" />
-  <meta name="theme-color" content="#0F766E" />
+  <meta name="theme-color" content="#0B0D13" />
+  <script>
+    (function () {
+      try {
+        var raw = localStorage.getItem('nihongo_dojo_v1');
+        var parsed = raw ? JSON.parse(raw) : null;
+        var prefTheme = parsed && parsed.preferences && parsed.preferences.theme;
+        var theme = prefTheme === 'dark' || prefTheme === 'light'
+          ? prefTheme
+          : (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.dataset.theme = theme;
+        var meta = document.querySelector('meta[name="theme-color"]');
+        if (meta) meta.setAttribute('content', theme === 'dark' ? '#0B0D13' : '#F7F5F0');
+      } catch (e) {}
+    })();
+  </script>
   <link rel="manifest" href="./manifest.json" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Shippori+Mincho:wght@500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./src/styles/tokens.css" />
-  <link rel="stylesheet" href="./src/styles/layout.css" />
-  <link rel="stylesheet" href="./src/styles/components.css" />
+  <link rel="stylesheet" href="./src/styles/tokens.css?v=9" />
+  <link rel="stylesheet" href="./src/styles/layout.css?v=9" />
+  <link rel="stylesheet" href="./src/styles/components.css?v=9" />
 </head>
 <body data-furigana="hover">
+  <!-- Fixed Ambient Aurora Mesh (GPU transform-only drift, pointer-events: none) -->
+  <div id="aurora-backdrop" class="aurora-backdrop" aria-hidden="true">
+    <div class="aurora-orb aurora-orb-1"></div>
+    <div class="aurora-orb aurora-orb-2"></div>
+    <div class="aurora-orb aurora-orb-3"></div>
+    <div class="washi-grain"></div>
+  </div>
+
   <div id="app-shell" class="app-shell">
     <!-- Left Collapsible Sidebar -->
     <aside class="sidebar" aria-label="Navigasi Utama">
@@ -60,6 +83,8 @@
             <span id="furigana-icon-slot"></span>
             <span class="furigana-label-wrap">Furigana: <strong id="furigana-mode-label">Hover</strong></span>
           </button>
+
+          <button id="btn-theme-toggle" class="btn btn-ghost btn-icon btn-sm theme-toggle-btn" title="Ganti Mode Gelap / Terang" aria-label="Ganti Tema Gelap atau Terang"></button>
 
           <div class="topbar-xp-wrap" title="Progres Target XP Harian">
             <span id="topbar-level-badge" class="badge badge-primary">Lv.1</span>

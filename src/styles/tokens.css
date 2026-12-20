@@ -1,96 +1,113 @@
 /* ==========================================================================
-   Nihongo Dojo — Neo-Washi & Ink Design Tokens (Light-First + Sumi Dark Mode)
+   Nihongo Dojo — Luminous Neo-Washi (Raden Aurora) Design Tokens
+   Light Mode: "Frosted Washi & Soft Prism" | Dark Mode: "Sumi & Bioluminescence"
    ========================================================================== */
 
 :root {
-  /* Kōzo Washi & Aiiro-Teal — Ordered, Cohesive Japanese Palette
-     Primary: Deep Pine Teal (#0F766E) | Accent: Muted Vermilion Shu-iro (#C84B31) | Neutrals: Washi & Sumi */
-  --color-primary: #0F766E;
-  --color-primary-hover: #0B5E58;
-  --color-primary-btn: #0F766E;
-  --color-primary-btn-hover: #0B5E58;
-  --color-primary-light: #15998E;
-  --color-primary-soft: rgba(15, 118, 110, 0.11);
-  --color-primary-tint: rgba(15, 118, 110, 0.065);
-  --color-ink: #161C24;
-
-  /* Layered Kōzo Washi Paper Surfaces (Light Mode) */
-  --color-bg: #F6F4EF;
+  /* LIGHT MODE ("Frosted Washi & Soft Prism") */
+  --color-bg: #F7F5F0;
   --color-bg-mesh:
-    radial-gradient(65% 50% at 15% 0%, rgba(15, 118, 110, 0.07) 0%, transparent 62%),
-    linear-gradient(180deg, #FAF8F4 0%, #F3F0E9 100%);
-  --color-surface: rgba(255, 255, 255, 0.92);
+    radial-gradient(60% 48% at 12% 0%, rgba(79, 70, 229, 0.06) 0%, transparent 65%),
+    radial-gradient(50% 45% at 88% 8%, rgba(56, 189, 248, 0.06) 0%, transparent 62%),
+    linear-gradient(180deg, #FAF8F4 0%, #F7F5F0 100%);
+  --color-surface: rgba(255, 255, 255, 0.82);
   --color-surface-solid: #FFFFFF;
-  --color-surface-subtle: #F2F0EB;
-  --color-surface-inset: #EAE7E0;
-  --color-surface-hover: #F2F7F6;
-  --color-border: rgba(22, 28, 36, 0.10);
-  --color-border-strong: rgba(22, 28, 36, 0.18);
-  --color-border-subtle: rgba(22, 28, 36, 0.05);
-  --color-border-glow: rgba(15, 118, 110, 0.38);
+  --color-surface-subtle: rgba(244, 241, 235, 0.78);
+  --color-surface-inset: rgba(236, 232, 224, 0.72);
+  --color-surface-hover: rgba(255, 255, 255, 0.94);
 
-  /* Typography Colors (WCAG AA+ Contrast) */
-  --color-text: #161C24;
-  --color-text-secondary: #374151;
-  --color-text-muted: #5F6B7A;
+  /* Crisp Translucent Ink Borders */
+  --color-border: rgba(20, 22, 31, 0.08);
+  --color-border-strong: rgba(20, 22, 31, 0.16);
+  --color-border-subtle: rgba(20, 22, 31, 0.045);
+  --color-border-glow: rgba(79, 70, 229, 0.34);
+
+  /* High-Contrast Sumi Ink Typography (WCAG AA+ >= 4.5:1) */
+  --color-ink: #14161F;
+  --color-text: #14161F;
+  --color-text-secondary: #333A4A;
+  --color-text-muted: #576071;
   --color-text-inverse: #FFFFFF;
 
-  /* Ordered Semantic Accents (Strictly Primary Teal, Muted Vermilion, Warm Ochre, Slate) */
-  --color-hanko: #C84B31;
-  --color-hanko-soft: rgba(200, 75, 49, 0.10);
-  --color-hanko-text: #A63B24;
+  /* Primary: Soft Fuji Indigo (#4F46E5) & Sky Mist (#38BDF8) */
+  --color-primary: #4F46E5;
+  --color-primary-hover: #4338CA;
+  --color-primary-btn: #4F46E5;
+  --color-primary-btn-hover: #4338CA;
+  --color-primary-light: #38BDF8;
+  --color-primary-soft: rgba(79, 70, 229, 0.11);
+  --color-primary-tint: rgba(79, 70, 229, 0.065);
 
-  --color-success: #0F766E;
-  --color-success-soft: rgba(15, 118, 110, 0.10);
-  --color-success-text: #0B5E58;
+  /* Secondary / Streak: Sakura Quartz (#F43F5E) & Warm Peach (#FB923C) */
+  --color-hanko: #F43F5E;
+  --color-hanko-soft: rgba(244, 63, 94, 0.10);
+  --color-hanko-text: #BE123C;
 
-  --color-amber: #B46A28;
-  --color-amber-bright: #C87B34;
-  --color-amber-soft: rgba(180, 106, 40, 0.11);
-  --color-amber-text: #8C511D;
+  --color-danger: #E11D48;
+  --color-danger-soft: rgba(225, 29, 72, 0.10);
+  --color-danger-text: #BE123C;
 
-  --color-danger: #C84B31;
-  --color-danger-soft: rgba(200, 75, 49, 0.10);
-  --color-danger-text: #A63B24;
+  --color-amber: #EA580C;
+  --color-amber-bright: #FB923C;
+  --color-amber-soft: rgba(251, 146, 60, 0.13);
+  --color-amber-text: #9A3412;
 
-  --color-info: #3D5A6C;
-  --color-info-soft: rgba(61, 90, 108, 0.10);
-  --color-info-text: #2D4554;
+  /* Success / Mastery: Fresh Matcha Jade (#059669) */
+  --color-success: #059669;
+  --color-success-soft: rgba(5, 150, 105, 0.10);
+  --color-success-text: #047857;
 
-  --color-indigo: #3D5A6C;
-  --color-indigo-soft: rgba(61, 90, 108, 0.10);
-  --color-indigo-text: #2D4554;
+  /* Supporting Info & Indigo */
+  --color-info: #0284C7;
+  --color-info-soft: rgba(56, 189, 248, 0.13);
+  --color-info-text: #0369A1;
 
-  --color-purple: #4B5563;
-  --color-purple-soft: rgba(75, 85, 99, 0.09);
-  --color-purple-text: #374151;
+  --color-indigo: #4F46E5;
+  --color-indigo-soft: rgba(79, 70, 229, 0.10);
+  --color-indigo-text: #3730A3;
 
-  /* Tonal, Non-Colorful Gradients (Single Hue Luminance Shifts) */
-  --grad-primary: linear-gradient(135deg, #13857C 0%, #0F766E 55%, #0C5C56 100%);
-  --grad-xp: linear-gradient(90deg, #0C5C56 0%, #0F766E 55%, #1A9E93 100%);
+  --color-purple: #6366F1;
+  --color-purple-soft: rgba(99, 102, 241, 0.10);
+  --color-purple-text: #4338CA;
+
+  /* Diffused Prism Gradients (Reading surfaces stay clean frosted white) */
+  --grad-primary: linear-gradient(135deg, #4F46E5 0%, #6366F1 55%, #38BDF8 100%);
+  --grad-primary-hover: linear-gradient(135deg, #4338CA 0%, #4F46E5 55%, #0EA5E9 100%);
+  --grad-xp: linear-gradient(90deg, #4F46E5 0%, #6366F1 58%, #38BDF8 100%);
+  --grad-streak: linear-gradient(135deg, #F43F5E 0%, #FB923C 100%);
+  --grad-success: linear-gradient(135deg, #059669 0%, #10B981 100%);
   --grad-hero:
-    radial-gradient(62% 95% at 96% 12%, rgba(15, 118, 110, 0.09) 0%, transparent 60%),
-    linear-gradient(135deg, rgba(255, 255, 255, 0.96) 0%, rgba(246, 244, 239, 0.92) 100%);
-  --card-blur: 10px;
-  --ornament-color: #0F766E;
-  --ornament-accent: #C84B31;
-  --ornament-opacity: 0.065;
+    radial-gradient(62% 95% at 96% 12%, rgba(79, 70, 229, 0.08) 0%, transparent 62%),
+    radial-gradient(50% 80% at 8% 92%, rgba(56, 189, 248, 0.07) 0%, transparent 60%),
+    rgba(255, 255, 255, 0.86);
 
-  /* Heatmap Intensity Scale (Matcha / Deep Teal) */
-  --heat-0: #E6EAE7;
-  --heat-1: #A7E8DC;
-  --heat-2: #4ECDC4;
-  --heat-3: #0F9488;
-  --heat-4: #115E59;
+  /* Ambient Aurora Orbs (Light Mode: 12-20% soft prism aura) */
+  --aurora-orb-1: radial-gradient(circle, rgba(79, 70, 229, 0.18) 0%, rgba(56, 189, 248, 0.08) 45%, transparent 72%);
+  --aurora-orb-2: radial-gradient(circle, rgba(244, 63, 94, 0.14) 0%, rgba(251, 146, 60, 0.07) 48%, transparent 72%);
+  --aurora-orb-3: radial-gradient(circle, rgba(5, 150, 105, 0.14) 0%, rgba(56, 189, 248, 0.06) 48%, transparent 72%);
+  --aurora-opacity: 0.85;
+  --washi-grain-opacity: 0.025;
 
-  /* Expressive Typography Pairing */
-  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-  --font-jp: 'Noto Sans JP', 'Hiragino Kaku Gothic ProN', 'Yu Gothic', 'Meiryo', sans-serif;
+  --card-blur: 16px;
+  --ornament-color: #4F46E5;
+  --ornament-accent: #F43F5E;
+  --ornament-opacity: 0.055;
+
+  /* Heatmap Intensity Scale (Aiiro Indigo Dye — 藍染め) */
+  --heat-0: rgba(20, 22, 31, 0.065);
+  --heat-1: #C7D2FE;
+  --heat-2: #818CF8;
+  --heat-3: #4F46E5;
+  --heat-4: #312E81;
+
+  /* Japanese-Optimized Editorial Typography Stack */
+  --font-sans: 'Noto Sans JP', 'Hiragino Kaku Gothic ProN', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-jp: 'Noto Sans JP', 'Hiragino Kaku Gothic ProN', 'Yu Gothic', system-ui, sans-serif;
   --font-jp-serif: 'Shippori Mincho', 'Yu Mincho', 'Hiragino Mincho ProN', Georgia, serif;
   --font-kanji-active: 'Shippori Mincho', 'Yu Mincho', 'Hiragino Mincho ProN', Georgia, serif;
   --font-mono: 'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, monospace;
 
-  /* Spacing Scale */
+  /* Spacing Scale (Spatial Ma) */
   --space-1: 4px;
   --space-2: 8px;
   --space-3: 12px;
@@ -101,120 +118,151 @@
   --space-10: 40px;
 
   /* Architectural Radii */
-  --radius-sm: 7px;
-  --radius-md: 10px;
-  --radius-lg: 13px;
-  --radius-xl: 16px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
   --radius-full: 9999px;
 
-  /* Layered Colored Depth Shadows (Light Mode) */
-  --shadow-xs: 0 1px 2px rgba(22, 28, 36, 0.04);
-  --shadow-sm: 0 3px 12px -4px rgba(22, 28, 36, 0.07), 0 1px 2px rgba(22, 28, 36, 0.04);
-  --shadow-md: 0 8px 24px -8px rgba(22, 28, 36, 0.10), 0 2px 6px -2px rgba(15, 118, 110, 0.06);
-  --shadow-lg: 0 16px 38px -12px rgba(22, 28, 36, 0.16);
-  --shadow-hover-glow: 0 8px 20px -8px rgba(15, 118, 110, 0.18), 0 0 0 1px rgba(15, 118, 110, 0.22);
-  --shadow-focus: 0 0 0 3px rgba(15, 118, 110, 0.20);
+  /* Soft Ambient Shadows (Light Mode) */
+  --shadow-xs: 0 1px 2px rgba(20, 22, 31, 0.04);
+  --shadow-sm: 0 4px 16px -4px rgba(20, 22, 31, 0.06), 0 1px 2px rgba(20, 22, 31, 0.04);
+  --shadow-md: 0 10px 28px -8px rgba(20, 22, 31, 0.09), 0 2px 8px -2px rgba(79, 70, 229, 0.05);
+  --shadow-lg: 0 20px 44px -12px rgba(20, 22, 31, 0.14);
+  --shadow-hover-glow: 0 10px 26px -8px rgba(79, 70, 229, 0.16), 0 0 0 1px rgba(79, 70, 229, 0.22);
+  --shadow-focus: 0 0 0 3px rgba(79, 70, 229, 0.22);
 
   /* Layout Dimensions */
-  --sidebar-width: 252px;
-  --sidebar-collapsed: 70px;
+  --sidebar-width: 244px;
+  --sidebar-collapsed: 68px;
   --topbar-height: 58px;
 
-  /* Tactile Motion Curves */
+  /* Standardized Z-Index Scale */
+  --z-aurora: 0;
+  --z-base: 1;
+  --z-sticky: 15;
+  --z-nav: 25;
+  --z-drawer: 60;
+  --z-modal: 100;
+  --z-toast: 200;
+  --z-tooltip: 300;
+
+  /* GPU-Friendly Motion Curves */
   --transition-fast: 160ms cubic-bezier(0.22, 1, 0.36, 1);
   --transition-base: 260ms cubic-bezier(0.22, 1, 0.36, 1);
-  --transition-spring: 380ms cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-spring: 360ms cubic-bezier(0.22, 1, 0.36, 1);
 
-  /* Traditional Japanese Seigaiha (青海波) & Asanoha (麻の葉) SVG Patterns */
-  --seigaiha-pattern: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='32' viewBox='0 0 64 32'%3E%3Cg fill='none' stroke='%230D9488' stroke-opacity='0.065' stroke-width='1'%3E%3Ccircle cx='32' cy='32' r='26'/%3E%3Ccircle cx='32' cy='32' r='19'/%3E%3Ccircle cx='32' cy='32' r='12'/%3E%3Ccircle cx='0' cy='32' r='26'/%3E%3Ccircle cx='0' cy='32' r='19'/%3E%3Ccircle cx='0' cy='32' r='12'/%3E%3Ccircle cx='64' cy='32' r='26'/%3E%3Ccircle cx='64' cy='32' r='19'/%3E%3Ccircle cx='64' cy='32' r='12'/%3E%3Ccircle cx='16' cy='16' r='26'/%3E%3Ccircle cx='16' cy='16' r='19'/%3E%3Ccircle cx='16' cy='16' r='12'/%3E%3Ccircle cx='48' cy='16' r='26'/%3E%3Ccircle cx='48' cy='16' r='19'/%3E%3Ccircle cx='48' cy='16' r='12'/%3E%3C/g%3E%3C/svg%3E");
-  --asanoha-pattern: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48' viewBox='0 0 48 48'%3E%3Cg fill='none' stroke='%230F766E' stroke-opacity='0.05' stroke-width='0.9'%3E%3Cpath d='M24 0L48 24L24 48L0 24Z'/%3E%3Cpath d='M24 0V48M0 24H48M0 0L48 48M48 0L0 48'/%3E%3C/g%3E%3C/svg%3E");
+  /* Subtle Traditional Japanese Seigaiha & Asanoha SVG Patterns */
+  --seigaiha-pattern: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='32' viewBox='0 0 64 32'%3E%3Cg fill='none' stroke='%234F46E5' stroke-opacity='0.055' stroke-width='1'%3E%3Ccircle cx='32' cy='32' r='26'/%3E%3Ccircle cx='32' cy='32' r='19'/%3E%3Ccircle cx='32' cy='32' r='12'/%3E%3Ccircle cx='0' cy='32' r='26'/%3E%3Ccircle cx='0' cy='32' r='19'/%3E%3Ccircle cx='0' cy='32' r='12'/%3E%3Ccircle cx='64' cy='32' r='26'/%3E%3Ccircle cx='64' cy='32' r='19'/%3E%3Ccircle cx='64' cy='32' r='12'/%3E%3Ccircle cx='16' cy='16' r='26'/%3E%3Ccircle cx='16' cy='16' r='19'/%3E%3Ccircle cx='16' cy='16' r='12'/%3E%3Ccircle cx='48' cy='16' r='26'/%3E%3Ccircle cx='48' cy='16' r='19'/%3E%3Ccircle cx='48' cy='16' r='12'/%3E%3C/g%3E%3C/svg%3E");
+  --asanoha-pattern: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48' viewBox='0 0 48 48'%3E%3Cg fill='none' stroke='%234F46E5' stroke-opacity='0.045' stroke-width='0.9'%3E%3Cpath d='M24 0L48 24L24 48L0 24Z'/%3E%3Cpath d='M24 0V48M0 24H48M0 0L48 48M48 0L0 48'/%3E%3C/g%3E%3C/svg%3E");
 }
 
-/* Sumi & Aiiro Dark Mode — Deep Charcoal-Slate with Ordered Monochromatic Teal Depth */
+/* ==========================================================================
+   DARK MODE ("Sumi & Bioluminescence")
+   ========================================================================== */
 [data-theme="dark"] {
-  --color-primary: #2AB3A6;
-  --color-primary-hover: #1E968B;
-  --color-primary-btn: #0F766E;
-  --color-primary-btn-hover: #13857C;
-  --color-primary-light: #4CC9BD;
-  --color-primary-soft: rgba(42, 179, 166, 0.15);
-  --color-primary-tint: rgba(42, 179, 166, 0.10);
-  --color-ink: #F1F5F9;
-
-  --color-bg: #0B1017;
+  --color-bg: #0B0D13;
   --color-bg-mesh:
-    radial-gradient(62% 48% at 14% 0%, rgba(15, 118, 110, 0.14) 0%, transparent 62%),
-    linear-gradient(170deg, #0B1017 0%, #101722 60%, #131C29 100%);
-  --color-surface: rgba(20, 28, 40, 0.80);
-  --color-surface-solid: #141C28;
-  --color-surface-subtle: rgba(28, 38, 53, 0.62);
-  --color-surface-inset: rgba(14, 20, 30, 0.78);
-  --color-surface-hover: rgba(32, 44, 61, 0.82);
-  --color-border: rgba(203, 213, 225, 0.11);
-  --color-border-strong: rgba(203, 213, 225, 0.21);
-  --color-border-subtle: rgba(203, 213, 225, 0.06);
-  --color-border-glow: rgba(42, 179, 166, 0.42);
+    radial-gradient(60% 48% at 14% 0%, rgba(59, 130, 246, 0.12) 0%, transparent 64%),
+    radial-gradient(50% 44% at 88% 6%, rgba(129, 140, 248, 0.10) 0%, transparent 60%),
+    linear-gradient(175deg, #0B0D13 0%, #0F131E 60%, #111624 100%);
+  --color-surface: rgba(20, 24, 36, 0.72);
+  --color-surface-solid: #141824;
+  --color-surface-subtle: rgba(28, 34, 50, 0.64);
+  --color-surface-inset: rgba(12, 15, 24, 0.76);
+  --color-surface-hover: rgba(30, 37, 54, 0.84);
 
-  --color-text: #EDF2F7;
-  --color-text-secondary: #C5D0DC;
-  --color-text-muted: #8B9BB0;
-  --color-text-inverse: #0B1017;
+  /* Iridescent 1px Edge Borders */
+  --color-border: rgba(255, 255, 255, 0.09);
+  --color-border-strong: rgba(255, 255, 255, 0.18);
+  --color-border-subtle: rgba(255, 255, 255, 0.05);
+  --color-border-glow: rgba(129, 140, 248, 0.44);
 
-  --color-hanko: #E06C53;
-  --color-hanko-soft: rgba(224, 108, 83, 0.16);
-  --color-hanko-text: #F2A08E;
+  /* Crisp Rice White & Cool Ash Typography */
+  --color-ink: #F3F4F6;
+  --color-text: #F3F4F6;
+  --color-text-secondary: #CBD5E1;
+  --color-text-muted: #94A3B8;
+  --color-text-inverse: #0B0D13;
 
-  --color-success: #2AB3A6;
-  --color-success-soft: rgba(42, 179, 166, 0.15);
-  --color-success-text: #6AD8CE;
+  /* Primary: Deep Aiiro Indigo (#3B82F6) -> Iridescent Periwinkle (#818CF8) */
+  --color-primary: #818CF8;
+  --color-primary-hover: #6366F1;
+  --color-primary-btn: #3B82F6;
+  --color-primary-btn-hover: #2563EB;
+  --color-primary-light: #93C5FD;
+  --color-primary-soft: rgba(129, 140, 248, 0.16);
+  --color-primary-tint: rgba(59, 130, 246, 0.12);
 
-  --color-amber: #D99552;
-  --color-amber-bright: #E5AA6E;
-  --color-amber-soft: rgba(217, 149, 82, 0.15);
-  --color-amber-text: #F0C699;
+  /* Secondary / Streak: Luminous Shu-iro Vermilion (#FF4D4F -> #FF8A65) */
+  --color-hanko: #FF4D4F;
+  --color-hanko-soft: rgba(255, 77, 79, 0.16);
+  --color-hanko-text: #FFA39E;
 
-  --color-danger: #E06C53;
-  --color-danger-soft: rgba(224, 108, 83, 0.16);
-  --color-danger-text: #F2A08E;
+  --color-danger: #FF4D4F;
+  --color-danger-soft: rgba(255, 77, 79, 0.16);
+  --color-danger-text: #FFA39E;
 
-  --color-info: #7DA0B5;
-  --color-info-soft: rgba(125, 160, 181, 0.15);
-  --color-info-text: #B4CBD9;
+  --color-amber: #FF8A65;
+  --color-amber-bright: #FFB088;
+  --color-amber-soft: rgba(255, 138, 101, 0.16);
+  --color-amber-text: #FFD0B8;
 
-  --color-indigo: #7DA0B5;
-  --color-indigo-soft: rgba(125, 160, 181, 0.15);
-  --color-indigo-text: #B4CBD9;
+  /* Success / Mastery: Hisui Jade (#10B981 -> #34D399) */
+  --color-success: #10B981;
+  --color-success-soft: rgba(16, 185, 129, 0.16);
+  --color-success-text: #6EE7B7;
 
-  --color-purple: #94A3B8;
-  --color-purple-soft: rgba(148, 163, 184, 0.14);
-  --color-purple-text: #CBD5E1;
+  --color-info: #60A5FA;
+  --color-info-soft: rgba(59, 130, 246, 0.16);
+  --color-info-text: #BFDBFE;
 
-  /* Ordered Tonal Gradients (Dark Mode — Zero Rainbow Clutter) */
-  --grad-primary: linear-gradient(135deg, #169488 0%, #0F766E 58%, #0C5C56 100%);
-  --grad-xp: linear-gradient(90deg, #0F766E 0%, #1FA396 60%, #4CC9BD 100%);
+  --color-indigo: #818CF8;
+  --color-indigo-soft: rgba(129, 140, 248, 0.16);
+  --color-indigo-text: #C7D2FE;
+
+  --color-purple: #A5B4FC;
+  --color-purple-soft: rgba(165, 180, 252, 0.14);
+  --color-purple-text: #E0E7FF;
+
+  /* Bioluminescent Gradients */
+  --grad-primary: linear-gradient(135deg, #3B82F6 0%, #6366F1 52%, #818CF8 100%);
+  --grad-primary-hover: linear-gradient(135deg, #2563EB 0%, #4F46E5 52%, #6366F1 100%);
+  --grad-xp: linear-gradient(90deg, #3B82F6 0%, #818CF8 62%, #34D399 100%);
+  --grad-streak: linear-gradient(135deg, #FF4D4F 0%, #FF8A65 100%);
+  --grad-success: linear-gradient(135deg, #10B981 0%, #34D399 100%);
   --grad-hero:
-    radial-gradient(64% 95% at 96% 10%, rgba(42, 179, 166, 0.12) 0%, transparent 58%),
-    linear-gradient(135deg, rgba(22, 31, 45, 0.90) 0%, rgba(16, 23, 34, 0.86) 100%);
-  --card-blur: 14px;
-  --ornament-color: #2AB3A6;
-  --ornament-accent: #E06C53;
+    radial-gradient(64% 95% at 96% 10%, rgba(129, 140, 248, 0.14) 0%, transparent 58%),
+    radial-gradient(50% 80% at 8% 92%, rgba(16, 185, 129, 0.10) 0%, transparent 60%),
+    rgba(20, 24, 36, 0.78);
+
+  /* Ambient Aurora Orbs (Dark Mode: 15-25% subtle bioluminescence) */
+  --aurora-orb-1: radial-gradient(circle, rgba(59, 130, 246, 0.24) 0%, rgba(129, 140, 248, 0.10) 45%, transparent 72%);
+  --aurora-orb-2: radial-gradient(circle, rgba(255, 77, 79, 0.16) 0%, rgba(255, 138, 101, 0.08) 48%, transparent 72%);
+  --aurora-orb-3: radial-gradient(circle, rgba(16, 185, 129, 0.18) 0%, rgba(52, 211, 153, 0.07) 48%, transparent 72%);
+  --aurora-opacity: 0.92;
+  --washi-grain-opacity: 0.02;
+
+  --card-blur: 16px;
+  --ornament-color: #818CF8;
+  --ornament-accent: #FF8A65;
   --ornament-opacity: 0.07;
 
-  --heat-0: #1A2332;
-  --heat-1: #134643;
-  --heat-2: #0F6E67;
-  --heat-3: #1C9B8F;
-  --heat-4: #4CC9BD;
+  --heat-0: rgba(255, 255, 255, 0.06);
+  --heat-1: #1E2952;
+  --heat-2: #3730A3;
+  --heat-3: #6366F1;
+  --heat-4: #93C5FD;
 
-  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.35);
-  --shadow-sm: 0 6px 20px -6px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.04);
-  --shadow-md: 0 12px 32px -10px rgba(0, 0, 0, 0.55);
-  --shadow-lg: 0 20px 48px -12px rgba(0, 0, 0, 0.68);
-  --shadow-hover-glow: 0 10px 26px -8px rgba(42, 179, 166, 0.22);
-  --shadow-focus: 0 0 0 3px rgba(42, 179, 166, 0.26);
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.42);
+  --shadow-sm: 0 6px 20px -6px rgba(0, 0, 0, 0.48), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  --shadow-md: 0 12px 32px -10px rgba(0, 0, 0, 0.58), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  --shadow-lg: 0 22px 50px -12px rgba(0, 0, 0, 0.72);
+  --shadow-hover-glow: 0 10px 28px -8px rgba(129, 140, 248, 0.24), 0 0 0 1px rgba(129, 140, 248, 0.30);
+  --shadow-focus: 0 0 0 3px rgba(129, 140, 248, 0.30);
 
-  --seigaiha-pattern: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='32' viewBox='0 0 64 32'%3E%3Cg fill='none' stroke='%232AB3A6' stroke-opacity='0.065' stroke-width='1'%3E%3Ccircle cx='32' cy='32' r='26'/%3E%3Ccircle cx='32' cy='32' r='19'/%3E%3Ccircle cx='32' cy='32' r='12'/%3E%3Ccircle cx='0' cy='32' r='26'/%3E%3Ccircle cx='0' cy='32' r='19'/%3E%3Ccircle cx='0' cy='32' r='12'/%3E%3Ccircle cx='64' cy='32' r='26'/%3E%3Ccircle cx='64' cy='32' r='19'/%3E%3Ccircle cx='64' cy='32' r='12'/%3E%3Ccircle cx='16' cy='16' r='26'/%3E%3Ccircle cx='16' cy='16' r='19'/%3E%3Ccircle cx='16' cy='16' r='12'/%3E%3Ccircle cx='48' cy='16' r='26'/%3E%3Ccircle cx='48' cy='16' r='19'/%3E%3Ccircle cx='48' cy='16' r='12'/%3E%3C/g%3E%3C/svg%3E");
-  --asanoha-pattern: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48' viewBox='0 0 48 48'%3E%3Cg fill='none' stroke='%232AB3A6' stroke-opacity='0.055' stroke-width='0.9'%3E%3Cpath d='M24 0L48 24L24 48L0 24Z'/%3E%3Cpath d='M24 0V48M0 24H48M0 0L48 48M48 0L0 48'/%3E%3C/g%3E%3C/svg%3E");
+  --seigaiha-pattern: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='32' viewBox='0 0 64 32'%3E%3Cg fill='none' stroke='%23818CF8' stroke-opacity='0.07' stroke-width='1'%3E%3Ccircle cx='32' cy='32' r='26'/%3E%3Ccircle cx='32' cy='32' r='19'/%3E%3Ccircle cx='32' cy='32' r='12'/%3E%3Ccircle cx='0' cy='32' r='26'/%3E%3Ccircle cx='0' cy='32' r='19'/%3E%3Ccircle cx='0' cy='32' r='12'/%3E%3Ccircle cx='64' cy='32' r='26'/%3E%3Ccircle cx='64' cy='32' r='19'/%3E%3Ccircle cx='64' cy='32' r='12'/%3E%3Ccircle cx='16' cy='16' r='26'/%3E%3Ccircle cx='16' cy='16' r='19'/%3E%3Ccircle cx='16' cy='16' r='12'/%3E%3Ccircle cx='48' cy='16' r='26'/%3E%3Ccircle cx='48' cy='16' r='19'/%3E%3Ccircle cx='48' cy='16' r='12'/%3E%3C/g%3E%3C/svg%3E");
+  --asanoha-pattern: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='48' viewBox='0 0 48 48'%3E%3Cg fill='none' stroke='%23818CF8' stroke-opacity='0.055' stroke-width='0.9'%3E%3Cpath d='M24 0L48 24L24 48L0 24Z'/%3E%3Cpath d='M24 0V48M0 24H48M0 0L48 48M48 0L0 48'/%3E%3C/g%3E%3C/svg%3E");
 }
 
 /* Base Reset */
@@ -241,8 +289,8 @@ button, input, select, textarea {
 }
 
 button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
-  outline: none;
-  box-shadow: var(--shadow-focus);
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
 }
 
 a {
@@ -252,10 +300,11 @@ a {
 
 /* ==========================================================================
    Japanese Typography & Precision <ruby> Furigana Control
+   Strict WCAG AA contrast & generous line-height (1.95-2.15) to prevent clipping
    ========================================================================== */
 .jp {
   font-family: var(--font-jp);
-  line-height: 1.95;
+  line-height: 2.05;
   letter-spacing: 0.015em;
   font-feature-settings: "palt" 1;
   word-break: keep-all;
@@ -269,7 +318,7 @@ a {
 
 .jp-display {
   font-family: var(--font-jp-serif);
-  line-height: 1.15;
+  line-height: 1.2;
   font-weight: 600;
 }
 
@@ -278,6 +327,7 @@ ruby {
   ruby-align: center;
   position: relative;
   border-radius: 3px;
+  line-height: 2.05;
   transition: background-color var(--transition-fast);
 }
 
@@ -287,18 +337,18 @@ ruby rt {
   font-weight: 500;
   letter-spacing: 0;
   color: var(--color-primary);
-  line-height: 1.1;
+  line-height: 1.15;
   user-select: none;
   transition: opacity var(--transition-fast);
 }
 
 /* Always mode */
 body[data-furigana="always"] ruby rt {
-  opacity: 0.92;
+  opacity: 0.94;
   visibility: visible;
 }
 
-/* Hover/Tap mode: NO jarring dotted underline or broken kerning */
+/* Hover/Tap mode */
 body[data-furigana="hover"] ruby {
   cursor: pointer;
 }

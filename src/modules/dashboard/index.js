@@ -18,7 +18,6 @@ import { createStarterMonthlyPlan } from '../../core/store.js';
 import {
   ensureDashboardStyles,
   getRankVisualMeta,
-  svgActionIllustration,
   svgDailyGoalRing,
   svgDojoRankEmblem,
   svgMiniRadialPct,
@@ -256,12 +255,12 @@ export default {
         (!preferences.backupReminderDismissedAt || nowMs - preferences.backupReminderDismissedAt > sevenDaysMs);
 
       const miniGames = [
-        { id: 'forge', kanji: '鍛', title: 'Kanji Forge', sub: 'Rakit Radikal', grad: 'linear-gradient(135deg, #13857C, #0C5C56)' },
-        { id: 'konbini', kanji: '客', title: 'Shift Konbini', sub: 'Respon Keigo', grad: 'linear-gradient(135deg, #C84B31, #A63B24)' },
-        { id: 'defense', kanji: '防', title: 'Typing Defense', sub: 'Ketik Kana', grad: 'linear-gradient(135deg, #3D5A6C, #273C49)' },
-        { id: 'shiritori', kanji: '尻', title: 'Shiritori Duel', sub: 'Sambung Kata', grad: 'linear-gradient(135deg, #0F766E, #1E4E5A)' },
-        { id: 'detective', kanji: '助', title: 'Detektif Partikel', sub: 'Cari Salah', grad: 'linear-gradient(135deg, #2D4554, #1B2D38)' },
-        { id: 'shodo', kanji: '書', title: 'Shodō Rush', sub: 'Tulis Cepat', grad: 'linear-gradient(135deg, #B46A28, #8C511D)' }
+        { id: 'forge', kanji: '鍛', title: 'Kanji Forge', sub: 'Rakit Radikal', grad: 'linear-gradient(135deg, #4F46E5, #6366F1)' },
+        { id: 'konbini', kanji: '客', title: 'Shift Konbini', sub: 'Respon Keigo', grad: 'linear-gradient(135deg, #F43F5E, #FB923C)' },
+        { id: 'defense', kanji: '防', title: 'Typing Defense', sub: 'Ketik Kana', grad: 'linear-gradient(135deg, #3B82F6, #38BDF8)' },
+        { id: 'shiritori', kanji: '尻', title: 'Shiritori Duel', sub: 'Sambung Kata', grad: 'linear-gradient(135deg, #059669, #10B981)' },
+        { id: 'detective', kanji: '助', title: 'Detektif Partikel', sub: 'Cari Salah', grad: 'linear-gradient(135deg, #6366F1, #818CF8)' },
+        { id: 'shodo', kanji: '書', title: 'Shodō Rush', sub: 'Tulis Cepat', grad: 'linear-gradient(135deg, #EA580C, #FB923C)' }
       ];
 
       const total90Xp = heatmapDays.reduce((s, d) => s + d.xp, 0);
@@ -271,7 +270,7 @@ export default {
         <div class="dash-cc">
           ${
             !preferences.onboardingDismissed && (profile.xp || 0) === 0
-              ? `<section id="onboarding-welcome-banner" class="card mb-4 tab-stage-enter" style="border-left: 3px solid var(--color-primary);">
+              ? `<section id="onboarding-welcome-banner" class="card mb-4 tab-stage-enter">
                    <div class="flex items-start justify-between gap-4 flex-wrap">
                      <div style="flex: 1; min-width: 240px;">
                        <div class="text-xs font-bold" style="color: var(--color-primary); letter-spacing: 0.04em;">SELAMAT DATANG</div>
@@ -292,7 +291,7 @@ export default {
 
           ${
             needsBackupReminder
-              ? `<section class="card card-compact mb-4 flex items-center justify-between gap-3 flex-wrap" style="border-left: 3px solid var(--color-amber);">
+              ? `<section class="card card-compact mb-4 flex items-center justify-between gap-3 flex-wrap">
                    <div>
                      <strong style="font-size: 13.5px;">Cadangkan Progres Belajar Anda</strong>
                      <div class="text-xs text-muted">Data tersimpan lokal (${profile.xp} XP · ${trackedCount} kanji SRS). Ekspor JSON secara berkala.</div>
@@ -305,12 +304,11 @@ export default {
               : ''
           }
 
-          <!-- Living Dojo Command Hero -->
-          <section class="hero-washi mb-4 tab-stage-enter">
-            ${svgHeroOrnaments()}
-            ${svgKanjiWatermark('道')}
-            <div class="dash-hero-grid">
-              <div class="dash-hero-identity">
+          <!-- Asymmetric Top Bento Row (Spatial Ma: Primary Action Hero + Compact Daily Pulse) -->
+          <section class="dash-bento-top mb-4 tab-stage-enter" aria-label="Fokus Belajar Hari Ini">
+            <div class="hero-washi flex flex-col justify-between gap-4">
+              ${svgHeroOrnaments()}
+              <div class="dash-hero-identity" style="position: relative; z-index: 1;">
                 ${svgDojoRankEmblem(levelInfo)}
                 <div class="dash-hero-meta">
                   <div class="dash-hero-kicker">
@@ -319,8 +317,8 @@ export default {
                     <span class="dash-belt-tag">${escapeHtml(rankMeta.beltName)}</span>
                     <span>· Target JLPT ${escapeHtml(roadmap.recommendedTier)}</span>
                   </div>
-                  <h1 class="page-title" style="font-size: 24px; margin: 0;">Komando <span class="jp-serif" style="color: var(--color-primary);">日本語道場</span></h1>
-                  <div class="dash-hero-xp-bar">
+                  <h1 class="page-title" style="font-size: 23px; margin: 2px 0 0;">Komando <span class="jp-serif" style="color: var(--color-primary);">日本語道場</span></h1>
+                  <div class="dash-hero-xp-bar" style="max-width: 440px;">
                     <div class="flex justify-between text-xs text-muted mb-1">
                       <span>${levelInfo.currentLevelXp} / ${levelInfo.nextLevelXp} XP ke Lv.${levelInfo.level + 1}</span>
                       <strong>${masteredCount} kanji dikuasai · ${levelInfo.progressPct}%</strong>
@@ -332,81 +330,32 @@ export default {
                 </div>
               </div>
 
-              <div class="dash-hero-right">
-                ${svgStreakLantern(profile.streak, preferences.vacationMode)}
-                ${svgDailyGoalRing(profile.dailyXp, profile.dailyXpGoal)}
-                ${dailyGoalMet ? hankoSeal('達成', 'md') : ''}
+              <div class="flex items-center gap-2 flex-wrap" style="position: relative; z-index: 1;">
+                <button id="btn-hero-review" class="btn btn-primary">
+                  ${icon('book-open', 16)}
+                  <span>${dueCards.length > 0 ? `Review ${dueCards.length} Kartu Hari Ini` : 'Mulai Latihan Kanji'}</span>
+                </button>
+                <button id="btn-quick-session-5m" class="btn">
+                  ${icon('zap', 15)}
+                  <span>Sesi Cepat 5 Menit${dailyRemaining > 0 ? ` (+${dailyRemaining} XP)` : ''}</span>
+                </button>
+                ${dailyGoalMet ? hankoSeal('達成', 'sm') : ''}
               </div>
             </div>
-          </section>
 
-          <!-- 4-Card Visual Quick-Launch Command Bento -->
-          <section class="dash-cmd-grid mb-4 stagger-in" aria-label="Aksi Cepat Dojo">
-            <button id="btn-hero-review" class="dash-cmd-card is-primary">
-              <div class="dash-cmd-top">
-                ${svgActionIllustration('review')}
-                <span class="dash-pulse-badge ${dueCards.length > 0 ? 'alert' : ''}">
-                  ${dueCards.length > 0 ? '<span class="dash-pulse-dot"></span>' : ''}
-                  ${dueCards.length > 0 ? `${dueCards.length} jatuh tempo` : 'Siap belajar'}
-                </span>
+            <div class="card card-compact flex flex-col justify-between gap-3">
+              <div class="flex items-center justify-around gap-2">
+                ${svgStreakLantern(profile.streak, preferences.vacationMode)}
+                ${svgDailyGoalRing(profile.dailyXp, profile.dailyXpGoal)}
               </div>
-              <div class="dash-cmd-body">
-                <div class="dash-cmd-title">${dueCards.length > 0 ? 'Review Harian SRS' : 'Mulai Latihan Kanji'}</div>
-                <div class="dash-cmd-sub">${dueCards.length > 0 ? 'Segarkan ingatan kartu SRS yang jatuh tempo hari ini.' : `${trackedCount} kanji aktif di dek SRS Anda.`}</div>
-              </div>
-              <div class="dash-cmd-foot">
-                <span>Buka Kanji Dojo</span>
-                <span class="dash-cmd-arrow">→</span>
-              </div>
-            </button>
-
-            <button id="btn-quick-session-5m" class="dash-cmd-card">
-              <div class="dash-cmd-top">
-                ${svgActionIllustration('quick')}
-                <span class="dash-pulse-badge amber">${dailyRemaining > 0 ? `+${dailyRemaining} XP lagi` : 'Target tercapai'}</span>
-              </div>
-              <div class="dash-cmd-body">
-                <div class="dash-cmd-title">Sesi Cepat 5 Menit</div>
-                <div class="dash-cmd-sub">Latihan kilat campuran Kanji, Grammar & Kosakata.</div>
-              </div>
-              <div class="dash-cmd-foot">
-                <span>Mulai Sesi Kilat</span>
-                <span class="dash-cmd-arrow">→</span>
-              </div>
-            </button>
-
-            <button id="btn-cmd-weakest" class="dash-cmd-card ${weakestAction.isAlert ? 'is-alert' : ''}">
-              <div class="dash-cmd-top">
-                ${svgActionIllustration('weakest')}
-                <span class="dash-pulse-badge ${weakestAction.badgeCls}">
-                  ${weakestAction.pulse ? '<span class="dash-pulse-dot"></span>' : ''}
-                  ${escapeHtml(weakestAction.badge)}
-                </span>
-              </div>
-              <div class="dash-cmd-body">
-                <div class="dash-cmd-title">${escapeHtml(weakestAction.title)}</div>
-                <div class="dash-cmd-sub">${escapeHtml(weakestAction.sub)}</div>
-              </div>
-              <div class="dash-cmd-foot">
-                <span>${escapeHtml(weakestAction.cta)}</span>
-                <span class="dash-cmd-arrow">→</span>
-              </div>
-            </button>
-
-            <button id="btn-cmd-next-roadmap" class="dash-cmd-card">
-              <div class="dash-cmd-top">
-                ${svgActionIllustration('roadmap')}
-                <span class="dash-pulse-badge">Langkah ${nextRoadmapStep.stepNum}/${roadmap.totalSteps}</span>
-              </div>
-              <div class="dash-cmd-body">
-                <div class="dash-cmd-title">${escapeHtml(nextRoadmapStep.title)}</div>
-                <div class="dash-cmd-sub">${escapeHtml(nextRoadmapStep.desc)}</div>
-              </div>
-              <div class="dash-cmd-foot">
-                <span>${escapeHtml(nextRoadmapStep.cta)}</span>
-                <span class="dash-cmd-arrow">→</span>
-              </div>
-            </button>
+              <button id="btn-cmd-weakest" class="card-inset flex items-center justify-between gap-2" style="width: 100%; cursor: pointer; text-align: left; border-color: ${weakestAction.isAlert ? 'var(--color-hanko)' : 'var(--color-border)'};">
+                <div style="min-width: 0;">
+                  <div class="text-xs font-bold" style="color: ${weakestAction.isAlert ? 'var(--color-hanko-text)' : 'var(--color-primary)'};">${escapeHtml(weakestAction.title)} · ${escapeHtml(weakestAction.badge)}</div>
+                  <div class="text-xs text-muted" style="white-space: nowrap; overflow: hidden; text-overflow: ellipsis;">${escapeHtml(weakestAction.sub)}</div>
+                </div>
+                <span class="text-xs font-bold" style="color: var(--color-primary); flex-shrink: 0;">${escapeHtml(weakestAction.cta)} →</span>
+              </button>
+            </div>
           </section>
 
           <!-- Asymmetric 2-Column Command Grid (65% Left Focus, 35% Right Rail) -->

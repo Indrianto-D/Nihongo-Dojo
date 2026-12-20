@@ -740,12 +740,14 @@ export function injectKaiwaFxStyles() {
     .kd-approval-fill {
       height: 100%;
       border-radius: 999px;
-      transition: width 600ms cubic-bezier(0.22, 1, 0.36, 1);
+      transform-origin: left center;
+      transition: transform 600ms cubic-bezier(0.22, 1, 0.36, 1);
       animation: kd-meter-grow 580ms cubic-bezier(0.22, 1, 0.36, 1) both;
     }
 
     @keyframes kd-meter-grow {
-      from { width: 0%; }
+      from { transform: scaleX(0); }
+      to { transform: scaleX(1); }
     }
 
     .kd-recovery-card {

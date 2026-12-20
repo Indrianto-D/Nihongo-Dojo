@@ -5,7 +5,7 @@
  *   (ensures GitHub Pages updates deploy immediately online while still working 100% offline!)
  * - Cache-First for static media/icons/fonts & KanjiVG SVGs
  */
-const CACHE_NAME = 'nihongo-dojo-cache-v6';
+const CACHE_NAME = 'nihongo-dojo-cache-v9';
 
 const APP_SHELL = [
   './',
@@ -15,9 +15,10 @@ const APP_SHELL = [
   './assets/icon-192.png',
   './assets/icon-512.png',
   './src/main.js',
-  './src/styles/tokens.css',
-  './src/styles/layout.css',
-  './src/styles/components.css'
+  './src/core/uiPrimitives.js',
+  './src/styles/tokens.css?v=9',
+  './src/styles/layout.css?v=9',
+  './src/styles/components.css?v=9'
 ];
 
 self.addEventListener('install', (event) => {
@@ -60,8 +61,11 @@ self.addEventListener('fetch', (event) => {
     url.pathname.includes('/data/');
 
   if (isNetworkFirst) {
+    const netFetch = req.mode === 'navigate'
+      ? fetch(req.url, { cache: 'no-cache' })
+      : fetch(req.url, { cache: 'no-cache' });
     event.respondWith(
-      fetch(req, { cache: 'no-cache' })
+      netFetch
         .then((res) => {
           if (res && res.ok) {
             const copy = res.clone();

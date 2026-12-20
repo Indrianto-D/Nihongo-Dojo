@@ -487,8 +487,8 @@ const CURRICULUM_FX_CSS = `
 
 /* --- Keyframes --- */
 @keyframes currNodePulse {
-  0%, 100% { box-shadow: 0 0 0 3px var(--color-primary-soft), 0 0 12px var(--color-border-glow); }
-  50%      { box-shadow: 0 0 0 6px var(--color-primary-soft), 0 0 20px var(--color-border-glow); }
+  0%, 100% { transform: scale(1); opacity: 0.92; }
+  50%      { transform: scale(1.06); opacity: 1; }
 }
 
 @keyframes conjMorphPop {

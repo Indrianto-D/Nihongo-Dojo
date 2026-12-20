@@ -304,12 +304,12 @@ export default {
                 <button id="btn-toggle-picker" class="btn btn-sm ${state.pickerOpen ? 'btn-soft' : ''}">
                   ${icon('layers', 14)} ${state.pickerOpen ? 'Tutup Daftar' : `Pilih Kanji · ${escapeHtml(activeDatasetLabel)}`}
                 </button>
-                <div>
-                  <span class="jp-serif" style="font-size: 18px; font-weight: 700; color: var(--color-primary);">
+                <div class="flex items-center flex-wrap gap-2">
+                  <span class="jp-serif" style="display: inline-flex; align-items: center; justify-content: center; min-width: 34px; height: 34px; padding: 0 8px; border-radius: 9px; background: var(--color-primary-tint); border: 1px solid var(--color-border-glow); font-size: 20px; font-weight: 700; color: var(--color-text); line-height: 1;">
                     ${state.writeMode === 'blind' ? '？' : escapeHtml(kanji.char)}
                   </span>
-                  <strong style="font-size: 14px; margin-left: 6px;">${escapeHtml(getKanjiDisplayMeaning(kanji, lang))}</strong>
-                  <span class="text-xs text-muted jp" style="margin-left: 8px;">
+                  <strong style="font-size: 14px;">${escapeHtml(getKanjiDisplayMeaning(kanji, lang))}</strong>
+                  <span class="text-xs text-muted jp">
                     ${escapeHtml(kanji.school_tier)} · ${escapeHtml(kanji.jlpt)} · On: ${(kanji.onyomi || []).slice(0, 2).join(' / ') || '—'} · Kun: ${(kanji.kunyomi || []).slice(0, 2).join(' / ') || '—'}
                   </span>
                 </div>

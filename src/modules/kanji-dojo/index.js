@@ -111,6 +111,25 @@ export default {
     ]);
     const allKanji = payload.items || [];
     const kanjiByChar = new Map(allKanji.map((k) => [k.char, k]));
+    const kanjiHaystackByChar = new Map(
+      allKanji.map((k) => [
+        k.char,
+        [
+          k.char,
+          k.school_tier,
+          k.jlpt,
+          ...(k.onyomi || []),
+          ...(k.kunyomi || []),
+          ...(k.meanings_id || []),
+          ...(k.meanings_en || []),
+          ...(k.tags || [])
+        ]
+          .join(' ')
+          .toLowerCase()
+      ])
+    );
+    let filterCacheKey = '';
+    let filterCacheResult = allKanji;
 
     // Quick lookup from any kanji char -> its lookalike twins
     const lookalikesByChar = new Map();
@@ -389,8 +408,13 @@ export default {
     function getFilteredKanji() {
       const srsMap = store.getState().srs || {};
       const q = state.search.trim().toLowerCase();
+      const srsSig = state.statusFilter === 'ALL' ? '' : Object.keys(srsMap).length;
+      const cacheKey = `${state.schoolTier}|${state.jlpt}|${state.businessOnly ? 1 : 0}|${state.statusFilter}|${q}|${srsSig}`;
+      if (state.statusFilter === 'ALL' && cacheKey === filterCacheKey) {
+        return filterCacheResult;
+      }
 
-      return allKanji.filter((k) => {
+      const result = allKanji.filter((k) => {
         if (state.schoolTier !== 'ALL' && k.school_tier !== state.schoolTier) return false;
         if (state.jlpt !== 'ALL' && k.jlpt !== state.jlpt) return false;
         if (state.businessOnly && !(k.tags || []).includes('business')) return false;
@@ -406,23 +430,18 @@ export default {
         }
 
         if (q) {
-          const hay = [
-            k.char,
-            k.school_tier,
-            k.jlpt,
-            ...(k.onyomi || []),
-            ...(k.kunyomi || []),
-            ...(k.meanings_id || []),
-            ...(k.meanings_en || []),
-            ...(k.tags || [])
-          ]
-            .join(' ')
-            .toLowerCase();
+          const hay = kanjiHaystackByChar.get(k.char) || '';
           if (!hay.includes(q)) return false;
         }
 
         return true;
       });
+
+      if (state.statusFilter === 'ALL') {
+        filterCacheKey = cacheKey;
+        filterCacheResult = result;
+      }
+      return result;
     }
 
     function pickCardFont() {

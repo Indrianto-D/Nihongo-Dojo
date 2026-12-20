@@ -929,7 +929,7 @@ export function ensureDashboardStyles() {
   transform-origin: center 48px;
   animation: dashBarRise 520ms cubic-bezier(0.22, 1, 0.36, 1) both;
   animation-delay: var(--bar-delay, 0ms);
-  transition: filter var(--transition-fast);
+  transition: opacity var(--transition-fast), transform var(--transition-fast);
 }
 
 .dash-spark-bar-group {
@@ -937,12 +937,13 @@ export function ensureDashboardStyles() {
 }
 
 .dash-spark-bar-group:hover .dash-spark-bar {
-  filter: brightness(1.15);
+  opacity: 0.85;
+  transform: scaleY(1.06);
 }
 
 .dash-tooltip {
   position: fixed;
-  z-index: 9999;
+  z-index: var(--z-tooltip, 300);
   pointer-events: none;
   padding: 7px 11px;
   border-radius: var(--radius-md);

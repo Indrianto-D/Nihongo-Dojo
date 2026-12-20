@@ -12,13 +12,32 @@
   border-radius: var(--radius-lg);
   padding: 18px 20px;
   box-shadow: var(--shadow-sm);
-  transition: border-color var(--transition-fast), box-shadow var(--transition-fast), transform var(--transition-fast);
+  transition: transform var(--transition-fast), border-color var(--transition-fast), opacity var(--transition-fast);
+}
+
+.card-interactive {
+  position: relative;
+  overflow: hidden;
+}
+
+.card-interactive::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  border: 1px solid var(--color-border-glow);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity var(--transition-fast);
 }
 
 .card-interactive:hover {
   transform: translateY(-2px);
   border-color: var(--color-border-glow);
-  box-shadow: var(--shadow-hover-glow);
+}
+
+.card-interactive:hover::after {
+  opacity: 1;
 }
 
 .card-compact {
@@ -69,18 +88,6 @@
   border-radius: var(--radius-xl);
   padding: 24px 26px;
   box-shadow: var(--shadow-md);
-}
-
-.hero-washi::before {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 3px;
-  background: var(--grad-xp);
-  opacity: 0.85;
-  pointer-events: none;
 }
 
 .section-banner-asanoha {
@@ -178,13 +185,12 @@
   padding: 15px 16px;
   box-shadow: var(--shadow-sm);
   cursor: pointer;
-  transition: transform var(--transition-fast), border-color var(--transition-fast), box-shadow var(--transition-fast);
+  transition: transform var(--transition-fast), border-color var(--transition-fast), background-color var(--transition-fast);
 }
 
 .bento-tile:hover {
   transform: translateY(-2px);
   border-color: var(--color-border-glow);
-  box-shadow: var(--shadow-hover-glow);
 }
 
 .bento-tile.featured {
@@ -271,15 +277,16 @@
   font-size: 13px;
   font-weight: 600;
   cursor: pointer;
-  transition: all var(--transition-fast);
+  transition: transform var(--transition-fast), background-color var(--transition-fast), border-color var(--transition-fast), color var(--transition-fast), opacity var(--transition-fast);
   white-space: nowrap;
   line-height: 1.25;
   box-shadow: var(--shadow-xs);
 }
 
-.btn:hover:not(:disabled) {
+.btn:not(.btn-primary):not(.btn-success):not(.btn-danger):not(.btn-soft):not(.btn-ghost):hover:not(:disabled) {
   background: var(--color-surface-subtle);
-  border-color: var(--color-text-muted);
+  border-color: var(--color-border-strong);
+  color: var(--color-text);
 }
 
 .btn:active:not(:disabled),
@@ -297,10 +304,9 @@
   position: relative;
   overflow: hidden;
   background: var(--grad-primary);
-  background-size: 180% 100%;
   border-color: transparent;
   color: #FFFFFF;
-  box-shadow: 0 6px 18px -6px rgba(13, 148, 136, 0.55);
+  box-shadow: 0 6px 18px -6px rgba(79, 70, 229, 0.45);
 }
 
 .btn-primary::after {
@@ -315,8 +321,10 @@
 
 .btn-primary:hover:not(:disabled),
 .btn-primary:focus-visible {
+  background: var(--grad-primary-hover);
+  border-color: transparent;
   transform: translateY(-1px);
-  box-shadow: 0 10px 24px -6px rgba(13, 148, 136, 0.65);
+  box-shadow: 0 10px 24px -6px rgba(79, 70, 229, 0.52);
   color: #FFFFFF;
 }
 
@@ -1619,7 +1627,7 @@
   transition: border-color var(--transition-fast), background-color var(--transition-fast);
 }
 
-.social-persona-chip.mood-safe { border-color: rgba(20, 184, 166, 0.42); }
+.social-persona-chip.mood-safe { border-color: rgba(16, 185, 129, 0.42); }
 .social-persona-chip.mood-awkward { border-color: rgba(245, 158, 11, 0.42); }
 .social-persona-chip.mood-rude { border-color: rgba(244, 63, 94, 0.45); background: var(--color-hanko-soft); }
 
@@ -1653,9 +1661,26 @@
   100% { transform: translateX(125%); }
 }
 
-@keyframes xpFlow {
-  0% { background-position: 0% 50%; }
-  100% { background-position: 200% 50%; }
+.modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.modal-body {
+  padding: 18px 20px;
+}
+
+.modal-footer {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  padding: 12px 20px;
+  border-top: 1px solid var(--color-border);
 }
 
 @keyframes flameFlicker {
